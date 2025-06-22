@@ -20,7 +20,7 @@ Before deploying, you MUST set up the environment variable in Netlify:
 2. Navigate to Site settings > Environment variables
 3. Add the following environment variable:
    - **Variable name**: `GEMINI_API_KEY`
-   - **Value**: `YOUR_GEMINI_API_KEY`
+   - **Value**: `xxxxxxxxxxxxxxxxxx`
 
 #### 2. Deploy to Netlify
 
