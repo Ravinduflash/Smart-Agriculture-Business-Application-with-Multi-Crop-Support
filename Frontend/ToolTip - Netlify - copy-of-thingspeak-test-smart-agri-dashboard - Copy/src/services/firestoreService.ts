@@ -210,6 +210,34 @@ class FirestoreService {
     }
   }
 
+  // ==================== PI CONFIGS ====================
+
+  async activateCropForMonitoring(piId: string, cropProfileId: string): Promise<boolean> {
+    try {
+      const docRef = doc(db, COLLECTIONS.PI_CONFIGS, piId);
+      await setDoc(docRef, {
+        activeCropProfileId: cropProfileId,
+        lastUpdated: Timestamp.now()
+      }, { merge: true });
+      console.log(`✅ Pi config updated: ${piId} is now monitoring ${cropProfileId}`);
+      return true;
+    } catch (error) {
+      console.error('❌ Error updating Pi config:', error);
+      return false;
+    }
+  }
+
+  listenToPiConfig(piId: string, callback: (config: PiConfig | null) => void): () => void {
+    const docRef = doc(db, COLLECTIONS.PI_CONFIGS, piId);
+    return onSnapshot(docRef, (doc) => {
+      if (doc.exists()) {
+        callback(doc.data() as PiConfig);
+      } else {
+        callback(null);
+      }
+    });
+  }
+
   // ==================== SENSOR READINGS ====================
   
   /**

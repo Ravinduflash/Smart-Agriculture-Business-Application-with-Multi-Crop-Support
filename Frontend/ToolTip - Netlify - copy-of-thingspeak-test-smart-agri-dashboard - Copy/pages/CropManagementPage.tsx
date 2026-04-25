@@ -8,12 +8,23 @@ import { getCropOptimalConditions, getAICropRecommendations, generateCropImage }
 import Spinner from '../components/Spinner';
 import GeminiResponseDisplay from '../components/GeminiResponseDisplay';
 import { LanguageContext } from '../contexts/LanguageContext';
-import { fetchThingSpeakData, parseFloatSafe, ThingSpeakFeed } from '../services/thingSpeakService';
+
 import { firestoreService, CropProfile } from '../src/services/firestoreService';
 import { notificationService } from '../services/notificationService';
 
-const CropCard: React.FC<{ crop: Crop; t: (key: string) => string; onDelete: (cropId: string) => void }> = ({ crop, t, onDelete }) => (
-  <div className="bg-card rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 relative">
+const CropCard: React.FC<{ 
+  crop: Crop; 
+  t: (key: string) => string; 
+  onDelete: (cropId: string) => void;
+  onActivate: (cropId: string) => void;
+  isActive: boolean;
+}> = ({ crop, t, onDelete, onActivate, isActive }) => (
+  <div className={`bg-card rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 relative border-2 ${isActive ? 'border-green-500' : 'border-transparent'}`}>
+    {isActive && (
+      <div className="absolute top-2 left-2 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded shadow z-10">
+        Active Monitoring
+      </div>
+    )}
     <button
       onClick={() => onDelete(crop.id)}
       className="absolute top-2 right-2 bg-red-500 hover:bg-red-600 text-white p-2 rounded-full shadow-lg transition-colors z-10"
@@ -25,36 +36,49 @@ const CropCard: React.FC<{ crop: Crop; t: (key: string) => string; onDelete: (cr
     <img src={crop.imageUrl || DEFAULT_IMAGE_URL} alt={crop.name} className="w-full h-40 object-cover" 
       onError={(e) => (e.currentTarget.src = DEFAULT_IMAGE_URL)}
     />
-    <div className="p-4">
-      <h3 className="text-xl font-semibold text-textDark mb-2">{crop.name}</h3>
-      <div className="text-sm text-textMedium space-y-1">
-        <p className="flex items-center"><IconWaterDrop className="w-4 h-4 mr-2 text-primary" /> {t('cropManagement.card.water')}: {crop.waterNeeds}</p>
-        <p className="flex items-center"><IconLeaf className="w-4 h-4 mr-2 text-primary" /> {t('cropManagement.card.ph')}: {crop.optimalPh}</p>
-        <p className="flex items-center"><IconSun className="w-4 h-4 mr-2 text-primary" /> {t('cropManagement.card.sunlight')}: {crop.sunlight}</p>
+    <div className="p-4 flex flex-col h-[calc(100%-10rem)]">
+      <div className="flex-grow">
+        <h3 className="text-xl font-semibold text-textDark mb-2">{crop.name}</h3>
+        <div className="text-sm text-textMedium space-y-1">
+          <p className="flex items-center"><IconWaterDrop className="w-4 h-4 mr-2 text-primary" /> {t('cropManagement.card.water')}: {crop.waterNeeds}</p>
+          <p className="flex items-center"><IconLeaf className="w-4 h-4 mr-2 text-primary" /> {t('cropManagement.card.ph')}: {crop.optimalPh}</p>
+          <p className="flex items-center"><IconSun className="w-4 h-4 mr-2 text-primary" /> {t('cropManagement.card.sunlight')}: {crop.sunlight}</p>
+        </div>
+        {crop.lastUpdated && <p className="text-xs text-gray-400 mt-3">{t('cropManagement.card.updated')}: {crop.lastUpdated}</p>}
+         {crop.details && (
+            <div className="mt-3 pt-3 border-t border-gray-200">
+              <h4 className="text-xs font-semibold text-textMedium mb-1">{t('cropManagement.card.aiInsights')}:</h4>
+              <p className="text-xs text-gray-600">{crop.details}</p>
+            </div>
+          )}
       </div>
-      {crop.lastUpdated && <p className="text-xs text-gray-400 mt-3">{t('cropManagement.card.updated')}: {crop.lastUpdated}</p>}
-       {crop.details && (
-          <div className="mt-3 pt-3 border-t border-gray-200">
-            <h4 className="text-xs font-semibold text-textMedium mb-1">{t('cropManagement.card.aiInsights')}:</h4>
-            <p className="text-xs text-gray-600">{crop.details}</p>
-          </div>
+      <div className="mt-4 pt-3 border-t border-gray-200">
+        {!isActive ? (
+          <button
+            onClick={() => onActivate(crop.id)}
+            className="w-full bg-primary hover:bg-primary-dark text-white py-2 rounded-md transition-colors font-medium text-sm"
+          >
+            Activate for Monitoring
+          </button>
+        ) : (
+          <button
+            disabled
+            className="w-full bg-green-100 text-green-700 py-2 rounded-md font-medium text-sm border border-green-300"
+          >
+            Currently Monitoring
+          </button>
         )}
+      </div>
     </div>
   </div>
 );
 
-interface LiveSensorValues {
-    temp: number | null;
-    moisture: number | null;
-    ph: number | null; // pH will remain null from ThingSpeak as it's not directly provided by fields 1-8
-    nitrogen: number | null;
-    phosphorus: number | null;
-    potassium: number | null;
-}
+
 
 function CropManagementPage(): JSX.Element {
   const { currentLanguage, t } = useContext(LanguageContext);
   const [crops, setCrops] = useState<Crop[]>([]);
+  const [activeCropId, setActiveCropId] = useState<string | null>(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [newCropName, setNewCropName] = useState('');
   const [suggestedConditions, setSuggestedConditions] = useState<OptimalConditions | string | null>(null);
@@ -64,8 +88,7 @@ function CropManagementPage(): JSX.Element {
   const [isLoadingImage, setIsLoadingImage] = useState(false);
   const [imageError, setImageError] = useState<string | null>(null);
 
-  const [liveSensorData, setLiveSensorData] = useState<LiveSensorValues>({ temp: null, moisture: null, ph: null, nitrogen: null, phosphorus: null, potassium: null });
-  const [isLoadingLiveData, setIsLoadingLiveData] = useState(true);
+
 
   const [isRecommendationModalOpen, setIsRecommendationModalOpen] = useState(false);
   const [recommendations, setRecommendations] = useState<CropRecommendation[] | null>(null);
@@ -121,28 +144,25 @@ function CropManagementPage(): JSX.Element {
     };
 
     loadCropsFromFirestore();
-    
-    const loadLiveData = async () => {
-        setIsLoadingLiveData(true);
-        const tsData = await fetchThingSpeakData(1); // Fetch latest entry
-        if (tsData && tsData.feeds.length > 0) {
-            const latestFeed: ThingSpeakFeed = tsData.feeds[0];
-            setLiveSensorData({
-                temp: parseFloatSafe(latestFeed.field1),
-                moisture: parseFloatSafe(latestFeed.field4),
-                ph: null, // pH is not directly available from ThingSpeak fields 1-8
-                nitrogen: parseFloatSafe(latestFeed.field6),
-                phosphorus: parseFloatSafe(latestFeed.field7),
-                potassium: parseFloatSafe(latestFeed.field8)
-            });
-        } else {
-             // Keep nulls or set to some N/A indicator if preferred
-            setLiveSensorData({ temp: null, moisture: null, ph: null, nitrogen: null, phosphorus: null, potassium: null });
-        }
-        setIsLoadingLiveData(false);
+
+    // Listen to active crop configuration
+    const unsubscribe = firestoreService.listenToPiConfig('raspberry_pi_01', (config) => {
+      if (config && config.activeCropProfileId) {
+        setActiveCropId(config.activeCropProfileId);
+      }
+    });
+
+    return () => {
+      unsubscribe();
     };
-    loadLiveData();
   }, []);
+
+  const handleActivateCrop = async (cropId: string) => {
+    const success = await firestoreService.activateCropForMonitoring('raspberry_pi_01', cropId);
+    if (!success) {
+      alert('Failed to activate crop for monitoring. Please try again.');
+    }
+  };
 
   const handleAddCrop = async () => {
     if (!newCropName.trim()) return; 
@@ -407,7 +427,14 @@ function CropManagementPage(): JSX.Element {
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
           {crops.map((crop) => (
-            <CropCard key={crop.id} crop={crop} t={t} onDelete={handleDeleteClick} />
+            <CropCard 
+              key={crop.id} 
+              crop={crop} 
+              t={t} 
+              onDelete={handleDeleteClick} 
+              onActivate={handleActivateCrop}
+              isActive={crop.id === activeCropId}
+            />
           ))}
         </div>
       )}

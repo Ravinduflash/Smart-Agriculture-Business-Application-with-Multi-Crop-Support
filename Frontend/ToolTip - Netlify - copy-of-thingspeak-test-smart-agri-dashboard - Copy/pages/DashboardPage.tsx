@@ -10,7 +10,7 @@ import Spinner from '../components/Spinner';
 import { getFarmingAdvice } from '../services/geminiService';
 import GeminiResponseDisplay from '../components/GeminiResponseDisplay';
 import { LanguageContext } from '../contexts/LanguageContext';
-import { fetchThingSpeakData, mapThingSpeakDataToSensors, parseFloatSafe } from '../services/thingSpeakService';
+
 import { useTooltip } from '../hooks/useTooltip';
 import { firestoreService } from '../src/services/firestoreService';
 import { mapFirestoreReadingToSensors } from '../services/firestoreSensorMapper';
@@ -75,13 +75,15 @@ const DashboardPage: React.FC = () => {
         await notificationService.checkSensorStatusChanges(processedSensors);
       }
     } catch (error) {
-      console.error('Error loading sensor data from Firestore:', error);
-      // Fallback to ThingSpeak if Firestore fails
-      const initialSensorsBase = getMockSensors();
-      const thingSpeakData = await fetchThingSpeakData(1);
-      const processedSensors = mapThingSpeakDataToSensors(thingSpeakData, initialSensorsBase, t);
-      setSensors(processedSensors);
-      sensorsRef.current = processedSensors;
+      console.error('❌ Dashboard: Error loading sensor data from Firestore:', error);
+      // Show placeholder sensors with N/A values — Firebase is the sole data source
+      const placeholderSensors = getMockSensors().map(s => ({
+        ...s,
+        currentValue: t('common.na'),
+        historicalData: []
+      }));
+      setSensors(placeholderSensors);
+      sensorsRef.current = placeholderSensors;
     }
     if (isInitialLoad) setIsLoadingSensors(false);
   }, [t]);

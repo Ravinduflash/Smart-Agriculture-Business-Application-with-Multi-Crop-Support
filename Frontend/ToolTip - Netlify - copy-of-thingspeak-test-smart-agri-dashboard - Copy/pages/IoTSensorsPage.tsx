@@ -9,7 +9,7 @@ import ChartCard from '../components/ChartCard';
 import DashboardCard from '../components/DashboardCard'; 
 import { IconWaterDrop, IconSun, IconLeaf, IconSensor, IconChip, IconChartBar } from '../constants'; 
 import { LanguageContext } from '../contexts/LanguageContext';
-import { fetchThingSpeakData, mapThingSpeakDataToSensors } from '../services/thingSpeakService';
+
 import Spinner from '../components/Spinner';
 import { useTooltipContent } from '../hooks/useTooltipContent';
 import { firestoreService } from '../src/services/firestoreService';
@@ -143,12 +143,8 @@ const IoTSensorsPage: React.FC = () => {
       
     } catch (error) {
       console.error('❌ IoT Sensors: Error loading sensor data from Firestore:', error);
-      // Fallback to ThingSpeak if Firestore fails
-      const initialMockSensorsBase = getMockSensors();
-      const resultsToFetch = isInitialLoad ? INITIAL_HISTORICAL_RESULTS : HISTORICAL_RESULTS_ON_POLL;
-      const thingSpeakData = await fetchThingSpeakData(resultsToFetch);
-      const processedSensors = mapThingSpeakDataToSensors(thingSpeakData, initialMockSensorsBase, t);
-      setSensors(processedSensors);
+      // Show placeholder sensors with N/A values — Firebase is the sole data source
+      setSensors(placeholderSensors);
     }
     
     if (isInitialLoad) setIsLoading(false);

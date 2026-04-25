@@ -27,7 +27,12 @@ from firebase_admin import credentials, firestore
 # Path to your Firebase service account JSON file
 SERVICE_ACCOUNT_PATH = "../Credientals/gen-lang-client-0092156800-3f84a3882b65.json"
 FIRESTORE_DATABASE_ID = "sasapp"  # Your Firestore database ID
-CROP_TYPE = "amaranthus"  # Current crop being monitored
+PI_DOCUMENT_ID = "raspberry_pi_01"  # Identifier for this Pi in piConfigs
+
+# Dynamic State (updated via Firestore listener)
+config_lock = threading.Lock()
+active_crop_profile_id = None
+active_crop_name = "unknown_crop"  # Fallback
 
 # --- Local Data Logging Configuration ---
 CSV_LOG_FILE = "sensor_log.csv" # The name of the CSV file to store all sensor readings
@@ -223,24 +228,6 @@ except Exception as e:
     print(f"Could not open serial port /dev/ttyUSB0 for NPK sensor: {e}")
     ser = None
 
-# --- Hardware Initialization ---
-i2c = busio.I2C(board.SCL, board.SDA)
-ads = ADS.ADS1115(i2c, address=0x48)
-dht_sensor = adafruit_dht.DHT22(board.D17)
-
-ds18_sensor_path = find_working_ds18b20_sensor()
-if ds18_sensor_path: print(f"DS18B20 sensor found at: {ds18_sensor_path}")
-else: print("No DS18B20 sensor found")
-
-bus = SMBus(1)
-calib = read_calibration_data(bus)
-
-try:
-    ser = serial.Serial('/dev/ttyUSB0', 4800, timeout=5)
-except Exception as e:
-    print(f"Could not open serial port /dev/ttyUSB0 for NPK sensor: {e}")
-    ser = None
-
 ldr_channel = AnalogIn(ads, ADS.P0)
 mq135_channel = AnalogIn(ads, ADS.P1)
 rain_channel = AnalogIn(ads, ADS.P2)
@@ -248,6 +235,21 @@ moisture_channel = AnalogIn(ads, ADS.P3)
 
 # --- Firebase/Firestore Initialization ---
 db = None
+config_watch = None
+
+def on_config_snapshot(doc_snapshot, changes, read_time):
+    global active_crop_profile_id, active_crop_name
+    for doc in doc_snapshot:
+        config_data = doc.to_dict()
+        if config_data:
+            new_profile_id = config_data.get("activeCropProfileId")
+            
+            with config_lock:
+                if active_crop_profile_id != new_profile_id:
+                    print(f"\n[SYSTEM UPDATE] Active crop profile changed from '{active_crop_profile_id}' to '{new_profile_id}'")
+                    active_crop_profile_id = new_profile_id
+                    active_crop_name = new_profile_id if new_profile_id else "unknown_crop"
+
 try:
     # Initialize Firebase Admin SDK
     if not firebase_admin._apps:
@@ -257,6 +259,11 @@ try:
     # Initialize Firestore client with specific database
     db = firestore.client(database=FIRESTORE_DATABASE_ID)
     print(f"Successfully connected to Firestore database: {FIRESTORE_DATABASE_ID}")
+    
+    # Start Pi Config Listener
+    config_ref = db.collection('piConfigs').document(PI_DOCUMENT_ID)
+    config_watch = config_ref.on_snapshot(on_config_snapshot)
+    print(f"Started real-time listener for piConfigs/{PI_DOCUMENT_ID}")
 except Exception as e:
     print(f"Warning: Could not initialize Firestore: {e}")
     print("Sensor data will only be sent to ThingSpeak and local CSV.")
@@ -493,15 +500,22 @@ def send_to_thingspeak(api_key, sensor_data):
 
 # NEW: Function to send data to Firestore
 def send_to_firestore(sensor_data):
-    """Uploads sensor data to Firestore in real-time."""
+    """Sends collected sensor data to the Firestore database."""
+    global active_crop_profile_id, active_crop_name
     if db is None:
-        print("Firestore not initialized. Skipping Firestore upload.")
         return
-    
+
+    with config_lock:
+        current_crop_profile_id = active_crop_profile_id
+        current_crop_name = active_crop_name
+
+    if not current_crop_profile_id:
+        print("Warning: No active crop profile set. Skipping Firestore upload.")
+        return
+
     try:
-        # Parse numeric values safely
         def parse_value(val):
-            if val == 'N/A':
+            if val == "N/A" or val is None:
                 return None
             try:
                 return float(val)
@@ -511,7 +525,10 @@ def send_to_firestore(sensor_data):
         # Prepare document data with all fields
         doc_data = {
             'timestamp': sensor_data.get('timestamp', datetime.now().strftime('%Y-%m-%d %H:%M:%S')),
-            'crop_type': CROP_TYPE,
+            # crop_id: Firestore cropProfiles document ID — used by the web app to filter
+            'crop_id': current_crop_profile_id,
+            # crop_type: human-readable name kept for backward compatibility and CSV logging
+            'crop_type': current_crop_name,
             'air_temp_c': parse_value(sensor_data.get('air_temp_c')),
             'humidity_percent': parse_value(sensor_data.get('humidity_percent')),
             'water_soil_temp_c': parse_value(sensor_data.get('water_soil_temp_c')),
@@ -534,9 +551,9 @@ def send_to_firestore(sensor_data):
             'potassium_status': sensor_data.get('potassium_status')
         }
         
-        # Generate document ID based on timestamp
+        # Generate document ID: use crop_type (human name) and timestamp for readability
         timestamp_obj = datetime.strptime(doc_data['timestamp'], '%Y-%m-%d %H:%M:%S')
-        doc_id = f"{CROP_TYPE}_{timestamp_obj.strftime('%Y%m%d_%H%M%S')}"
+        doc_id = f"{current_crop_name}_{timestamp_obj.strftime('%Y%m%d_%H%M%S')}"
         
         # Upload to Firestore
         db.collection('sensorReadings').document(doc_id).set(doc_data)
@@ -604,16 +621,18 @@ def main():
         print(f"Rain Level: {data_copy.get('rain_level_raw', 'N/A')} (Status: {data_copy.get('rain_level_status', 'N/A')})")
         print(f"Nitrogen (N): {data_copy.get('nitrogen_mg_kg', 'N/A')} mg/kg (Status: {data_copy.get('nitrogen_status', 'N/A')})")
         print(f"Phosphorus (P): {data_copy.get('phosphorus_mg_kg', 'N/A')} mg/kg (Status: {data_copy.get('phosphorus_status', 'N/A')})")
-            print(f"Potassium (K): {data_copy.get('potassium_mg_kg', 'N/A')} mg/kg (Status: {data_copy.get('potassium_status', 'N/A')})")
-            print(f"CO2: {data_copy.get('co2_ppm', 'N/A')} ppm | NH3: {data_copy.get('nh3_ppm', 'N/A')} ppm | VOC: {data_copy.get('voc_ppm', 'N/A')} ppm")
-            print("-" * 50)
-            
-            # --- Send initial data to all three destinations ---
-            send_to_firestore(data_copy)  # NEW: Send to Firestore first
-            send_to_thingspeak(THINGSPEAK_API_KEY, data_copy)
-            log_to_csv(CSV_LOG_FILE, data_copy)
-            
-            print("Initial data collection complete. Starting 5-minute interval loop...")        # Continue with regular 5-minute intervals
+        print(f"Potassium (K): {data_copy.get('potassium_mg_kg', 'N/A')} mg/kg (Status: {data_copy.get('potassium_status', 'N/A')})")
+        print(f"CO2: {data_copy.get('co2_ppm', 'N/A')} ppm | NH3: {data_copy.get('nh3_ppm', 'N/A')} ppm | VOC: {data_copy.get('voc_ppm', 'N/A')} ppm")
+        print("-" * 50)
+        
+        # --- Send initial data to all three destinations ---
+        send_to_firestore(data_copy)  # NEW: Send to Firestore first
+        send_to_thingspeak(THINGSPEAK_API_KEY, data_copy)
+        log_to_csv(CSV_LOG_FILE, data_copy)
+        
+        print("Initial data collection complete. Starting 5-minute interval loop...")
+        
+        # Continue with regular 5-minute intervals
         while True:
             time.sleep(300) # Wait 5 minutes (300 seconds) before next collection
             data['timestamp'] = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
