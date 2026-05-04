@@ -11,10 +11,10 @@ from firebase_admin import credentials, firestore
 from datetime import datetime
 
 # Initialize Firebase
-cred = credentials.Certificate(r'C:\Users\User\Desktop\SAS\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\Credientals\gen-lang-client-0092156800-3f84a3882b65.json')
+cred = credentials.Certificate('raspberry_module/serviceAccountKey.json')
 firebase_admin.initialize_app(cred)
 
-db = firestore.client(database_id='sasapp')
+db = firestore.client() # Using (default) database
 
 print("=" * 70)
 print("Firestore Database Initialization")

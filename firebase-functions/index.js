@@ -32,7 +32,7 @@ exports.getPiConfig = functions.https.onCall(async (data, context) => {
     // If cropProfileId exists, fetch the crop profile details
     if (piConfig.cropProfileId) {
       const cropProfileDoc = await db.collection('cropProfiles').doc(piConfig.cropProfileId).get();
-      
+
       if (cropProfileDoc.exists) {
         piConfig.cropProfile = cropProfileDoc.data();
       }
@@ -79,8 +79,8 @@ exports.ingestSensorData = functions.https.onRequest(async (req, res) => {
     const requiredFields = ['timestamp', 'crop_type'];
     for (const field of requiredFields) {
       if (!sensorData[field]) {
-        res.status(400).send({ 
-          error: `Missing required field: ${field}` 
+        res.status(400).send({
+          error: `Missing required field: ${field}`
         });
         return;
       }
@@ -199,11 +199,11 @@ Provide accurate, research-based information for commercial farming.`;
     // Extract JSON from Gemini response
     let cropDetails;
     const responseText = geminiResponse.data.candidates[0].content.parts[0].text;
-    
+
     // Try to extract JSON from markdown code blocks
-    const jsonMatch = responseText.match(/```json\s*([\s\S]*?)\s*```/) || 
-                     responseText.match(/```\s*([\s\S]*?)\s*```/);
-    
+    const jsonMatch = responseText.match(/```json\s*([\s\S]*?)\s*```/) ||
+      responseText.match(/```\s*([\s\S]*?)\s*```/);
+
     if (jsonMatch) {
       cropDetails = JSON.parse(jsonMatch[1]);
     } else {

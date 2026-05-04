@@ -110,7 +110,7 @@ firebase deploy --only functions:ingestSensorData
 npm run serve
 
 # Functions will be available at:
-# http://localhost:5001/gen-lang-client-0092156800/us-central1/ingestSensorData
+# http://localhost:5001/sas-web-app-e7cc5/asia-southeast1/ingestSensorData
 ```
 
 ## Integration Examples
@@ -119,7 +119,7 @@ npm run serve
 ```python
 import requests
 
-FUNCTION_URL = "https://us-central1-gen-lang-client-0092156800.cloudfunctions.net/ingestSensorData"
+FUNCTION_URL = "https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/ingestSensorData"
 
 sensor_data = {
     "timestamp": datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
@@ -171,7 +171,7 @@ firebase functions:log
 ```
 
 Or in Firebase Console:
-https://console.firebase.google.com/project/gen-lang-client-0092156800/functions
+https://console.firebase.google.com/project/sas-web-app-e7cc5/functions
 
 ## Cost Optimization
 

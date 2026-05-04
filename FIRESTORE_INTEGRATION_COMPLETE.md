@@ -27,7 +27,7 @@ I've successfully implemented:
 - ✅ Added `firebase_admin` imports
 - ✅ Added Firestore configuration section (SERVICE_ACCOUNT_PATH, DATABASE_ID, CROP_TYPE)
 - ✅ Created `send_to_firestore()` function with full 21-column support
-- ✅ Firestore initialization with database='sasapp'
+- ✅ Firestore initialization with database='(default)'
 - ✅ Updated main loop to send to: Firestore → ThingSpeak → CSV
 - ✅ Maintains ThingSpeak compatibility (as requested)
 
@@ -214,8 +214,8 @@ firebase deploy --only functions
 
 You have **15,889 Amaranthus sensor readings** in Firestore:
 - **First dataset**: 8,440 records (June 19 - July 22, 2025)
-- **Third dataset part1**: 3,127 records (August 7-22, 2025)
-- **Third dataset part2**: 4,322 records (August 22-23, 2025)
+- **Third dataset part1**: 3,126 records (August 7-22, 2025) - UPLOADED 2026-05-04
+- **Third dataset part2**: 4,323 records (August 22-23, 2025) - UPLOADED 2026-05-04
 
 All data includes:
 - 21 columns with full sensor readings
@@ -351,8 +351,8 @@ function mapFirestoreDataToSensors(
 
 ## 🔗 Useful Links
 
-- **Firestore Console**: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/databases/sasapp/data
-- **Functions Console**: https://console.firebase.google.com/project/gen-lang-client-0092156800/functions
+- **Firestore Console**: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore
+- **Functions Console**: https://console.firebase.google.com/project/sas-web-app-e7cc5/functions
 - **Firestore Documentation**: https://firebase.google.com/docs/firestore
 
 ## ❓ Need Help?

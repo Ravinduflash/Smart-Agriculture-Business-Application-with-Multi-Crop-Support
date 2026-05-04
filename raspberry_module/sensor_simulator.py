@@ -22,8 +22,8 @@ import json
 # =================================================================================
 
 # --- Cloud Functions Configuration ---
-CLOUD_FUNCTION_INGEST_URL = "https://asia-south1-gen-lang-client-0092156800.cloudfunctions.net/ingest_sensor_data"
-CLOUD_FUNCTION_GET_CONFIG_URL = "https://asia-south1-gen-lang-client-0092156800.cloudfunctions.net/get_pi_config"
+CLOUD_FUNCTION_INGEST_URL = "https://asia-south1-sas-web-app-e7cc5.cloudfunctions.net/ingest_sensor_data"
+CLOUD_FUNCTION_GET_CONFIG_URL = "https://asia-south1-sas-web-app-e7cc5.cloudfunctions.net/get_pi_config"
 
 # --- Raspberry Pi Configuration ---
 PI_ID = "raspberry_pi_01"  # Unique identifier for this Raspberry Pi

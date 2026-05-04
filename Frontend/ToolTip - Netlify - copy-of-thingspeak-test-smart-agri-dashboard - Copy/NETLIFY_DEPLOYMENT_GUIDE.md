@@ -2,7 +2,7 @@
 
 ## ✅ Prerequisites Complete
 
-- ✅ Firestore database "sasapp" created
+- ✅ Firestore database "(default)" created
 - ✅ Firebase web app registered
 - ✅ Collections initialized (cropProfiles, piConfigs, chatbotKnowledgeBase)
 - ✅ Firebase configuration updated in code
@@ -67,11 +67,11 @@ Follow the prompts:
 After deployment, set environment variables:
 
 ```powershell
-netlify env:set VITE_FIREBASE_API_KEY "REDACTED_SECRET"
-netlify env:set VITE_FIREBASE_MESSAGING_SENDER_ID "126088540777"
-netlify env:set VITE_FIREBASE_APP_ID "1:126088540777:web:c47b63cb5dc2e2c57fe8f8"
-netlify env:set VITE_FIREBASE_MEASUREMENT_ID "G-PP8NFDVBFR"
-netlify env:set VITE_FIREBASE_DATABASE_ID "sasapp"
+netlify env:set VITE_FIREBASE_API_KEY "YOUR_FIREBASE_API_KEY"
+netlify env:set VITE_FIREBASE_MESSAGING_SENDER_ID "1072927979193"
+netlify env:set VITE_FIREBASE_APP_ID "1:1072927979193:web:7f5be918d06db67c944d68"
+netlify env:set VITE_FIREBASE_MEASUREMENT_ID "G-XK0LQHN7QS"
+netlify env:set VITE_FIREBASE_DATABASE_ID "(default)"
 netlify env:set GEMINI_API_KEY "REDACTED_SECRET"
 
 # Redeploy with environment variables
@@ -92,13 +92,13 @@ netlify deploy --prod --dir=dist
    | Variable Name | Value |
    |--------------|-------|
    | `VITE_FIREBASE_API_KEY` | `YOUR_FIREBASE_API_KEY` |
-   | `VITE_FIREBASE_AUTH_DOMAIN` | `gen-lang-client-0092156800.firebaseapp.com` |
-   | `VITE_FIREBASE_PROJECT_ID` | `gen-lang-client-0092156800` |
-   | `VITE_FIREBASE_STORAGE_BUCKET` | `gen-lang-client-0092156800.firebasestorage.app` |
-   | `VITE_FIREBASE_MESSAGING_SENDER_ID` | `126088540777` |
-   | `VITE_FIREBASE_APP_ID` | `1:126088540777:web:c47b63cb5dc2e2c57fe8f8` |
-   | `VITE_FIREBASE_MEASUREMENT_ID` | `G-PP8NFDVBFR` |
-   | `VITE_FIREBASE_DATABASE_ID` | `sasapp` |
+   | `VITE_FIREBASE_AUTH_DOMAIN` | `sas-web-app-e7cc5.firebaseapp.com` |
+   | `VITE_FIREBASE_PROJECT_ID` | `sas-web-app-e7cc5` |
+   | `VITE_FIREBASE_STORAGE_BUCKET` | `sas-web-app-e7cc5.firebasestorage.app` |
+   | `VITE_FIREBASE_MESSAGING_SENDER_ID` | `1072927979193` |
+   | `VITE_FIREBASE_APP_ID` | `1:1072927979193:web:7f5be918d06db67c944d68` |
+   | `VITE_FIREBASE_MEASUREMENT_ID` | `G-XK0LQHN7QS` |
+   | `VITE_FIREBASE_DATABASE_ID` | `(default)` |
    | `GEMINI_API_KEY` | `YOUR_GEMINI_API_KEY` |
 
 3. **Redeploy**:
@@ -109,14 +109,14 @@ netlify deploy --prod --dir=dist
 
 ## Step 5: Configure Firebase Security Rules (5 minutes)
 
-1. Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/rules
+1. Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/rules
 
 2. Replace with these rules:
 
 ```javascript
 rules_version = '2';
 service cloud.firestore {
-  match /databases/sasapp/documents {
+  match /databases/{database}/documents {
     
     // Helper functions
     function isAuthenticated() {
@@ -175,7 +175,7 @@ service cloud.firestore {
 
 ## Step 6: Enable Firebase Authentication (3 minutes)
 
-1. Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/authentication/providers
+1. Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/authentication/providers
 
 2. Enable **Email/Password**:
    - Click **Email/Password**
@@ -225,7 +225,7 @@ Go to **Crop Management** page:
 ### Issue: "Missing or insufficient permissions"
 **Solution**: 
 1. Publish Firestore security rules
-2. Ensure database ID is "sasapp"
+2. Ensure database ID is "(default)"
 3. Check rules allow public read for cropProfiles
 
 ### Issue: Build fails with "Module not found: firebase/analytics"
@@ -266,7 +266,7 @@ enableIndexedDbPersistence(db).catch((err) => {
 
 For better query performance, create composite indexes:
 
-1. Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/indexes
+1. Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/indexes
 2. Create index for `sensorReadings`:
    - Collection: `sensorReadings`
    - Fields: `cropProfileId` (Ascending), `timestamp` (Descending)
@@ -306,9 +306,9 @@ Now every push to `main` auto-deploys! 🚀
 ## Important URLs
 
 - **Netlify Dashboard**: https://app.netlify.com
-- **Firebase Console**: https://console.firebase.google.com/project/gen-lang-client-0092156800
-- **Firestore Database**: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/databases/sasapp
-- **Security Rules**: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/rules
+- **Firebase Console**: https://console.firebase.google.com/project/sas-web-app-e7cc5
+- **Firestore Database**: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/databases/(default)
+- **Security Rules**: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/rules
 
 ---
 

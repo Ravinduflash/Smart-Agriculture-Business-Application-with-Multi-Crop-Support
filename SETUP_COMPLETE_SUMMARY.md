@@ -3,8 +3,8 @@
 ## 🎯 What's Been Accomplished
 
 ### ✅ Database Setup (Firestore)
-- **Database ID**: `sasapp`
-- **Project ID**: `gen-lang-client-0092156800`
+- **Database ID**: `(default)`
+- **Project ID**: `sas-web-app-e7cc5`
 - **Collections Created**:
   - ✅ `cropProfiles` (2 documents: Amaranthus, Kangkong)
   - ✅ `piConfigs` (1 document: pi_unit_001)
@@ -43,7 +43,7 @@
 │  └─ Multilingual UI (English/Sinhala/Tamil)                │
 │                                                               │
 │  Backend (Google Cloud)                                      │
-│  ├─ Firestore Database: sasapp                             │
+│  ├─ Firestore Database: (default)                            │
 │  │   ├─ cropProfiles                                        │
 │  │   ├─ sensorReadings                                      │
 │  │   ├─ piConfigs                                           │
@@ -94,12 +94,12 @@ netlify deploy --prod --dir=dist
 ```
 
 ### 3. Configure Security Rules (5 minutes)
-- Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/rules
+- Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/rules
 - Copy rules from `NETLIFY_DEPLOYMENT_GUIDE.md`
 - Click **Publish**
 
 ### 4. Enable Firebase Authentication (3 minutes)
-- Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/authentication/providers
+- Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/authentication/providers
 - Enable **Email/Password**
 - Add Netlify domain to **Authorized domains**
 
@@ -119,10 +119,10 @@ Data will upload every 5 minutes to Firestore!
 | Service | URL |
 |---------|-----|
 | **Local Dev** | http://localhost:5173 |
-| **Firebase Console** | https://console.firebase.google.com/project/gen-lang-client-0092156800 |
-| **Firestore DB** | https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/databases/sasapp |
-| **Security Rules** | https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/rules |
-| **Authentication** | https://console.firebase.google.com/project/gen-lang-client-0092156800/authentication |
+| **Firebase Console** | https://console.firebase.google.com/project/sas-web-app-e7cc5 |
+| **Firestore DB** | https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore |
+| **Security Rules** | https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/rules |
+| **Authentication** | https://console.firebase.google.com/project/sas-web-app-e7cc5/authentication |
 | **Netlify Deploy** | https://app.netlify.com |
 
 ---
@@ -168,7 +168,7 @@ netlify deploy --prod --dir=dist
 netlify env:set VITE_FIREBASE_API_KEY "YOUR_FIREBASE_API_KEY"
 netlify env:set VITE_FIREBASE_APP_ID "YOUR_APP_ID"
 netlify env:set VITE_FIREBASE_MESSAGING_SENDER_ID "YOUR_SENDER_ID"
-netlify env:set VITE_FIREBASE_DATABASE_ID "sasapp"
+netlify env:set VITE_FIREBASE_DATABASE_ID "(default)"
 netlify env:set GEMINI_API_KEY "YOUR_GEMINI_API_KEY"
 ```
 
@@ -229,7 +229,7 @@ netlify env:set GEMINI_API_KEY "YOUR_GEMINI_API_KEY"
 **Solution**: 
 1. Check security rules are published
 2. Ensure user is authenticated
-3. Verify database ID is "sasapp"
+3. Verify database ID is "(default)"
 
 ### Issue: Crop profiles not loading
 **Solution**:
@@ -259,7 +259,7 @@ npm run build
 
 ## 🎯 Success Checklist
 
-- [x] Firestore database created (sasapp)
+- [x] Firestore database created ((default))
 - [x] Collections initialized with sample data
 - [x] Firebase SDK configured
 - [x] Environment variables set
@@ -287,7 +287,7 @@ Your Smart Agriculture System is fully configured and ready for deployment!
 
 ---
 
-**Last Updated**: 2025-11-01
-**Database**: sasapp
-**Project**: gen-lang-client-0092156800
+**Last Updated**: 2026-05-04
+**Database**: (default)
+**Project**: sas-web-app-e7cc5
 **Status**: 🟢 READY FOR DEPLOYMENT

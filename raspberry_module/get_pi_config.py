@@ -8,8 +8,8 @@ import json
 from datetime import datetime
 
 # Firebase Cloud Function URL
-# Replace with your actual deployed function URL
-CLOUD_FUNCTION_URL = "https://us-central1-gen-lang-client-0092156800.cloudfunctions.net/getPiConfig"
+# Replace with your actual deployed function URL (e.g. https://<region>-sas-web-app-e7cc5.cloudfunctions.net/getPiConfig)
+CLOUD_FUNCTION_URL = "https://us-central1-sas-web-app-e7cc5.cloudfunctions.net/getPiConfig"
 
 # Your Raspberry Pi ID (should match the document ID in piConfigs collection)
 PI_ID = "raspberry_pi_01"

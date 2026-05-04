@@ -8,7 +8,7 @@ from firebase_admin import credentials, firestore
 from datetime import datetime
 
 # Path to your service account key
-SERVICE_ACCOUNT_KEY = "Credientals/gen-lang-client-0092156800-3f84a3882b65.json"
+SERVICE_ACCOUNT_KEY = "raspberry_module/serviceAccountKey.json"
 
 def initialize_pi_config():
     """
@@ -24,9 +24,9 @@ def initialize_pi_config():
             firebase_admin.initialize_app(cred)
             print("✅ Firebase Admin initialized")
         
-        # Get Firestore client for sasapp database
-        db = firestore.client(database='sasapp')
-        print("✅ Connected to Firestore database: sasapp")
+        # Get Firestore client
+        db = firestore.client()
+        print("✅ Connected to Firestore database: (default)")
         
         # Pi configuration data
         pi_config = {
@@ -64,7 +64,7 @@ def initialize_pi_config():
         print("="*60)
         print(f"Document ID: raspberry_pi_01")
         print(f"Collection: piConfigs")
-        print(f"Database: sasapp")
+        print(f"Database: (default)")
         print(f"Active Crop: {pi_config['activeCropProfileId']}")
         print(f"Status: {pi_config['status']}")
         print(f"Location: {pi_config['location']}")
@@ -93,7 +93,7 @@ def verify_crop_profile_exists():
     Check if the amaranthus crop profile exists
     """
     try:
-        db = firestore.client(database='sasapp')
+        db = firestore.client()
         
         crop_ref = db.collection('cropProfiles').document('amaranthus')
         crop_doc = crop_ref.get()

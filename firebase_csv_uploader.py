@@ -97,12 +97,10 @@ if __name__ == "__main__":
     # Use relative paths or exact absolute paths
     CREDENTIALS_PATH = r'serviceAccountKey.json'
     
-    # ⚠️ WARNING: You requested to upload this to sas-web-app-e7cc5.
-    # Note that your React Web App currently reads from 'gen-lang-client-0092156800'. 
-    # If you want this data to show up on the frontend, change this back to gen-lang-client-0092156800.
+    # Active Project: sas-web-app-e7cc5
     PROJECT_ID = 'sas-web-app-e7cc5' 
     
-    CSV_FILE = r'amaranthus dataset 1 from 6 -19  to 7-22.csv'
+    CSV_FILE = r'amaranthus_3rd_part2_cleaned.csv'
     
     # The ID of the crop profile these readings belong to
     CROP_ID = 'amaranthus_001' 

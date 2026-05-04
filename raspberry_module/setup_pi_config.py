@@ -17,8 +17,8 @@ from firebase_admin import credentials, firestore
 from datetime import datetime
 
 # Configuration
-SERVICE_ACCOUNT_PATH = "c:/Users/User/Desktop/SAS/Smart-Agriculture-Business-Application-with-Multi-Crop-Support/Credientals/gen-lang-client-0092156800-3f84a3882b65.json"
-FIRESTORE_DATABASE_ID = "sasapp"
+SERVICE_ACCOUNT_PATH = "serviceAccountKey.json" # Relative path within raspberry_module
+FIRESTORE_DATABASE_ID = "(default)"
 
 # Pi Configuration Data
 PI_ID = "raspberry_pi_01"
@@ -47,7 +47,7 @@ def setup_pi_config():
         
         if not firebase_admin._apps:
             firebase_admin.initialize_app(cred, {
-                'projectId': 'gen-lang-client-0092156800'
+                'projectId': 'sas-web-app-e7cc5'
             })
         
         print("✓ Firebase Admin SDK initialized")

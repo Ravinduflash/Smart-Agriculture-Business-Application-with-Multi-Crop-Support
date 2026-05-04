@@ -1,0 +1,998 @@
+{
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\check_categorical_shifts.py": {
+    "mtime": 1777127306.0380926,
+    "hash": "e8171b1de3ca866d61b7c4bee33c52c2"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\check_npk_logic.py": {
+    "mtime": 1777127525.2181008,
+    "hash": "4d4e064f4508f46113623eda9eb64613"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\cleanup_and_reupload_firestore.py": {
+    "mtime": 1762005767.6142604,
+    "hash": "6e832827bc61e52181c859bd7688ea17"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\clean_amaranthus_datasets.py": {
+    "mtime": 1777130046.951451,
+    "hash": "d0854cddd81f12c37a8b2e91573d5c86"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\comprehensive_test.py": {
+    "mtime": 1761736512.7543764,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\detect_misalignment.py": {
+    "mtime": 1777126593.7854404,
+    "hash": "7f7aaa7e71cea8b0b74e0640b3c470d9"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\diagnose_csv.py": {
+    "mtime": 1762005768.5136316,
+    "hash": "529f418349bfef4a1206799ec38fa629"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\diagnose_shifts.py": {
+    "mtime": 1777126068.5920742,
+    "hash": "636648ba08b02b80c7e2f2572c3b3498"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\find_shift.py": {
+    "mtime": 1777126456.3853793,
+    "hash": "86853ff9f53a795663a40bf184c203cb"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase_csv_uploader.py": {
+    "mtime": 1777124335.9753797,
+    "hash": "c81fa71b6a75ceb6e019fb5bbf0e7cfa"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\fix_local_csv_alignment.py": {
+    "mtime": 1762005768.6686735,
+    "hash": "ccc18c06269f4d89f546f0c23544edcd"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\initialize_firestore.py": {
+    "mtime": 1762005765.7686899,
+    "hash": "287a50b2d9db45da28157a68a5b4c12e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\initialize_pi_config.py": {
+    "mtime": 1762105455.8517413,
+    "hash": "e873261384ced303a0d5d503bd7f0e4c"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\setup_check.py": {
+    "mtime": 1761736512.8962348,
+    "hash": "fa1107d205ee1c157f486347d30d062b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\test_adafruit.py": {
+    "mtime": 1761736512.897234,
+    "hash": "8c2644c63dc6cde48364d433a641be96"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\test_firestore_connection.py": {
+    "mtime": 1762005766.1620328,
+    "hash": "43cbf1cc1ae78fc28888b56229a12e14"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\test_imports.py": {
+    "mtime": 1761736512.8982334,
+    "hash": "c3a0d2c82ec9af729726c21cce5acce4"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\test_minimalmodbus.py": {
+    "mtime": 1761736512.899234,
+    "hash": "7ba14ebba3dc355bcb934a409fe95e93"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_amaranthus_3rd_datasets.py": {
+    "mtime": 1762005776.1952705,
+    "hash": "6e6c33f940417de86d6ac05f26787ebe"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_amaranthus_correct.py": {
+    "mtime": 1762005767.7491043,
+    "hash": "dcb48f9491b6af331ad432f9fd4c4da4"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_amaranthus_CORRECT_INDEX.py": {
+    "mtime": 1762005768.386134,
+    "hash": "e88d6ec05c1314f8cb469dd4037fe9c6"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_amaranthus_final.py": {
+    "mtime": 1762005767.9071138,
+    "hash": "1d7b29a0fe5790e806635c7395aa9315"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_amaranthus_FINAL_FIX.py": {
+    "mtime": 1762005768.0746531,
+    "hash": "a0db271d7698146acd7fd1822d629aa3"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_amaranthus_fixed.py": {
+    "mtime": 1762005767.2520833,
+    "hash": "d88fd56b23b28059d460307b262cc03e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_amaranthus_realigned.py": {
+    "mtime": 1762005768.2202053,
+    "hash": "66f197d8b2d4011fd20e63ad98c67e3c"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_amaranthus_SOLUTION.py": {
+    "mtime": 1762005774.260869,
+    "hash": "c70293d98c6ef060df35f3f6b52ce851"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_amaranthus_to_firestore.py": {
+    "mtime": 1762005767.4230242,
+    "hash": "afad7cdf5c7a3616953ef9a3bc3c6b8d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_knowledge_base_to_firestore.py": {
+    "mtime": 1762051988.0021062,
+    "hash": "2367402912cb9451fe8d4903c3cb1995"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\upload_sensor_data_to_firestore.py": {
+    "mtime": 1762005767.005285,
+    "hash": "2582ff05f330ebedd762caa1ed6726f9"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions\\index.js": {
+    "mtime": 1777882859.9963007,
+    "hash": "ec561c7a4e7e8fd9a81cf72723c4508e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\deploy.ps1": {
+    "mtime": 1762123114.3023083,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\enable-apis.ps1": {
+    "mtime": 1762123114.3023083,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\main.py": {
+    "mtime": 1762123114.3023083,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\App.tsx": {
+    "mtime": 1761736512.5893064,
+    "hash": "b993bc50ce22670dd8df570b29659e3f"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\constants.tsx": {
+    "mtime": 1761736512.6022978,
+    "hash": "773c5b5ea318f72508ddba81fee814f3"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\index.tsx": {
+    "mtime": 1761736512.604383,
+    "hash": "70add5d46a0704eb6636b9821791cb7f"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\settingsPage.tsx": {
+    "mtime": 1761736512.692181,
+    "hash": "2d7dfb1b549196fe5579ff319e0fcb0f"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\types.ts": {
+    "mtime": 1761736512.6941798,
+    "hash": "002a632c8041d288e5fa92c336e1b210"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\vite.config.ts": {
+    "mtime": 1761736512.695178,
+    "hash": "a56fa038af21139a1d9a2ce80a73eaac"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\components\\ChartCard.tsx": {
+    "mtime": 1761736512.591302,
+    "hash": "6a2cb610ebe495dc4a97966ef4f1e5c5"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\components\\DashboardCard.tsx": {
+    "mtime": 1761736512.592299,
+    "hash": "34e6eac013d574efba364472c4d750a9"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\components\\GeminiResponseDisplay.tsx": {
+    "mtime": 1761736512.5932963,
+    "hash": "c77d5eb4b62e0eb025ce2211f1cbfa64"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\components\\Header.tsx": {
+    "mtime": 1761736512.5942955,
+    "hash": "8fb4b4b63071708e41ac9a5e0f2bede8"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\components\\Modal.tsx": {
+    "mtime": 1761736512.5942955,
+    "hash": "c7ba85f0db19e54e09d50e2ce337154d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\components\\NotificationItem.tsx": {
+    "mtime": 1761736512.5952978,
+    "hash": "4f544ba0c27150411a227e11ebb95787"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\components\\Sidebar.tsx": {
+    "mtime": 1761736512.5962963,
+    "hash": "1fd89ef7e60c6c6f20ff28b29357995f"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\components\\Spinner.tsx": {
+    "mtime": 1761736512.600294,
+    "hash": "38d085eef68f910628a20f4373896666"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\contexts\\LanguageContext.tsx": {
+    "mtime": 1761736512.604383,
+    "hash": "c9912056fa496770d092ab6c4b14eae2"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\hooks\\useTranslations.ts": {
+    "mtime": 1761736512.604383,
+    "hash": "34fefe4b002338f0f7f995c26754a485"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\pages\\AnalyticsPage.tsx": {
+    "mtime": 1761736512.620916,
+    "hash": "fd9b30adee17433cba08f38fb1a1c89d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\pages\\CropManagementPage.tsx": {
+    "mtime": 1762051985.4551535,
+    "hash": "45775f46e36e7777a6f85b2423cd8dbd"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\pages\\DashboardPage.tsx": {
+    "mtime": 1762051986.6998854,
+    "hash": "c577cc7dbf254cf7516eda0c32178d44"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\pages\\IoTSensorsPage.tsx": {
+    "mtime": 1761736512.6709814,
+    "hash": "69002682296ac7523983a19895822305"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\pages\\MLModelsPage.tsx": {
+    "mtime": 1761736514.9210076,
+    "hash": "efaf67c526d3882afc2ce11d4fb4da17"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\pages\\NotificationsPage.tsx": {
+    "mtime": 1761736512.6709814,
+    "hash": "45f9b26288adb56bb37d5e6e39741263"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\pages\\SettingsPage.tsx": {
+    "mtime": 1761736512.6709814,
+    "hash": "8bdfa2155f8588878f8f7e9adf271d88"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\services\\geminiService.ts": {
+    "mtime": 1761736512.6881788,
+    "hash": "f62636f652c4992d70bcfc7ab32a3a27"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\services\\mockDataService.ts": {
+    "mtime": 1761736512.6901798,
+    "hash": "c2efee864263d88e0737d51a4c974ed6"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\services\\thingSpeakService.ts": {
+    "mtime": 1765194670.0445282,
+    "hash": "fd7a143d3b5b70dff29a96e7b907fb1b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\App.tsx": {
+    "mtime": 1761736512.3043103,
+    "hash": "d65389716e208424b8dfe9f8577969bd"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\constants.tsx": {
+    "mtime": 1761736512.320953,
+    "hash": "773c5b5ea318f72508ddba81fee814f3"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\index.tsx": {
+    "mtime": 1761736512.3891287,
+    "hash": "70add5d46a0704eb6636b9821791cb7f"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\settingsPage.tsx": {
+    "mtime": 1762051985.7398527,
+    "hash": "69480189e0244eeb2293329ede492eb2"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\types.ts": {
+    "mtime": 1761736512.571129,
+    "hash": "002a632c8041d288e5fa92c336e1b210"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\vite.config.ts": {
+    "mtime": 1761736512.571129,
+    "hash": "bafa410ffec1c54ccacdd830ce2c9ad7"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\components\\ChartCard.tsx": {
+    "mtime": 1761736512.320953,
+    "hash": "38cced12d31d3b3129eaa51abfcfa144"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\components\\DashboardCard.tsx": {
+    "mtime": 1761736512.320953,
+    "hash": "6594f7c9913ee74d6ae74cfc08b0d36a"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\components\\GeminiResponseDisplay.tsx": {
+    "mtime": 1761736512.320953,
+    "hash": "c77d5eb4b62e0eb025ce2211f1cbfa64"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\components\\Header.tsx": {
+    "mtime": 1761736512.320953,
+    "hash": "8b7b4c18d30f232c9e269c09ea37dd1d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\components\\Modal.tsx": {
+    "mtime": 1761736512.320953,
+    "hash": "c7ba85f0db19e54e09d50e2ce337154d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\components\\NotificationItem.tsx": {
+    "mtime": 1761736512.320953,
+    "hash": "1cd06288dc14980d0296d9a6427568ca"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\components\\Sidebar.tsx": {
+    "mtime": 1761736512.320953,
+    "hash": "2a0dc5f696c292bcd6194c21de9a2d33"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\components\\Spinner.tsx": {
+    "mtime": 1761736512.320953,
+    "hash": "38d085eef68f910628a20f4373896666"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\contexts\\LanguageContext.tsx": {
+    "mtime": 1761736512.320953,
+    "hash": "c9912056fa496770d092ab6c4b14eae2"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\hooks\\useTranslations.ts": {
+    "mtime": 1761736512.320953,
+    "hash": "34fefe4b002338f0f7f995c26754a485"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\pages\\AnalyticsPage.tsx": {
+    "mtime": 1761736512.4892364,
+    "hash": "5935628d5613bebdc677ab6a7430877d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\pages\\CropManagementPage.tsx": {
+    "mtime": 1762051985.342546,
+    "hash": "8f3037f0ca97e4641c2cca820bdb8e2d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\pages\\DashboardPage.tsx": {
+    "mtime": 1762051986.5069592,
+    "hash": "8c954eb881c8da7b52fdb1b891e7b2fd"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\pages\\IoTSensorsPage.tsx": {
+    "mtime": 1761736512.4932396,
+    "hash": "76012418ce48db39a41cf106444278dc"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\pages\\MLModelsPage.tsx": {
+    "mtime": 1761736514.9043071,
+    "hash": "d49d66ba24b0c51044899f497dd70801"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\pages\\NotificationsPage.tsx": {
+    "mtime": 1761736512.4962409,
+    "hash": "a9c1f9e76fc1b8e3a3a72c2d7a13325c"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\pages\\SettingsPage.tsx": {
+    "mtime": 1761736512.4972372,
+    "hash": "2eee86b646de12d11345de10d3e9ba9e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\services\\firestoreSensorAdapter.ts": {
+    "mtime": 1762005780.6903245,
+    "hash": "aecb7f9a6eaaa383afa8eb3fcdf2e88d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\services\\geminiService.ts": {
+    "mtime": 1761736512.5022388,
+    "hash": "f62636f652c4992d70bcfc7ab32a3a27"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\services\\mockDataService.ts": {
+    "mtime": 1761736512.5035884,
+    "hash": "c2efee864263d88e0737d51a4c974ed6"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\services\\thingSpeakService.ts": {
+    "mtime": 1765194670.0173323,
+    "hash": "fd7a143d3b5b70dff29a96e7b907fb1b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\App.tsx": {
+    "mtime": 1762086460.1992126,
+    "hash": "80a97c2669feb1c8d07e55bae553f6bd"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\App_Simple.tsx": {
+    "mtime": 1762051980.6217237,
+    "hash": "b72b99ff630ca33d8570dd559b8eac9a"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\constants.tsx": {
+    "mtime": 1762051982.3474324,
+    "hash": "e8ffb45b514b32744b8270496a468734"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\example_add_forecast.ts": {
+    "mtime": 1762086462.800661,
+    "hash": "00452472595ff5bf5b3a31ec34f5e31b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\EXAMPLE_KNOWLEDGE_ITEMS.js": {
+    "mtime": 1762051981.9439402,
+    "hash": "578f68b03ef60aeafb29c433d434547d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\index-minimal.tsx": {
+    "mtime": 1752671744.053586,
+    "hash": "c23168aaf90e67171d6716f3e37d3064"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\index.tsx": {
+    "mtime": 1762086459.7861598,
+    "hash": "a436dc808e7ace1987ea8b1ef0398649"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\MinimalApp.tsx": {
+    "mtime": 1752671744.0525863,
+    "hash": "0dfa781cfeea573b5dab488876a44bc4"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\settingsPage.tsx": {
+    "mtime": 1762051985.583066,
+    "hash": "69480189e0244eeb2293329ede492eb2"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\test-ai-integration.js": {
+    "mtime": 1762051983.492606,
+    "hash": "a27a0889afd46202f595448803c5889f"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\test-build.js": {
+    "mtime": 1752671742.0364852,
+    "hash": "e8ea7be2df7fafed123e224d84d1136b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\test-tooltips.js": {
+    "mtime": 1762051984.6189854,
+    "hash": "4081a0967b63ba7c94ab6dddc3915d56"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\types.ts": {
+    "mtime": 1762129897.3815608,
+    "hash": "d1cd3f2133915f114a952b5d4ae701fe"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\vite.config.ts": {
+    "mtime": 1750674447.0134027,
+    "hash": "bafa410ffec1c54ccacdd830ce2c9ad7"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\ChartCard.tsx": {
+    "mtime": 1762051984.7424834,
+    "hash": "afe7d8cba5f94db0c97a1eb6c0b5a5d3"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\DashboardCard.tsx": {
+    "mtime": 1752671742.0205288,
+    "hash": "ef1616bcf328525c10279f923c97f174"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\ErrorBoundary.tsx": {
+    "mtime": 1752671743.8550117,
+    "hash": "0ccb5ab365997bbac091a87c4f7d70ae"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\GeminiResponseDisplay.tsx": {
+    "mtime": 1762051984.8599834,
+    "hash": "0cb681a4e494c1c041efe99099b29027"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\Header.tsx": {
+    "mtime": 1762086460.685451,
+    "hash": "906e180b8fea9fb7ab16cb7f573c1950"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\Modal.tsx": {
+    "mtime": 1750048505.514426,
+    "hash": "c7ba85f0db19e54e09d50e2ce337154d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\NotificationItem.tsx": {
+    "mtime": 1762129897.599228,
+    "hash": "bff57c1f5e027b6c076d1281af52c86d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\Sidebar.tsx": {
+    "mtime": 1762051978.712206,
+    "hash": "962bc97711d989379e7f7c84641dde9f"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\Sidebar_Fixed.tsx": {
+    "mtime": 1762051981.027212,
+    "hash": "e3f16a7d52058dfc996380b6f5c5e106"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\SmartHelpDesk.tsx": {
+    "mtime": 1762051979.4757655,
+    "hash": "1d895c7492445ff7e3edab127a7a81db"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\SmartHelpDesk_Simple.tsx": {
+    "mtime": 1762051979.6020825,
+    "hash": "5071a406026ec7e90f1b328ef45b65f6"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\SmartHelpDesk_Trained.tsx": {
+    "mtime": 1762051981.5749106,
+    "hash": "48007ac2f835e4d6f09b731933e34b0e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\SmartHelpDesk_Trained_Multilingual.tsx": {
+    "mtime": 1762051986.2094097,
+    "hash": "e4609e85003774ec38699210f905e481"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\SmartTooltip.tsx": {
+    "mtime": 1762051984.1912992,
+    "hash": "cc66d28388e635c8bffc9ed184f692ed"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\Spinner.tsx": {
+    "mtime": 1750048505.5164216,
+    "hash": "38d085eef68f910628a20f4373896666"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\Tooltip.tsx": {
+    "mtime": 1752671742.017537,
+    "hash": "3768aecdc2af47d7fcbd9f59e63aeafc"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\TooltipExample.tsx": {
+    "mtime": 1762051984.0486274,
+    "hash": "554316a40fb362914b606461e510e379"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\components\\TrainingManager.tsx": {
+    "mtime": 1762051981.7222064,
+    "hash": "4b5e41bb0bcc5b7ca2dbea84bfc50216"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\constants\\tooltipContent.ts": {
+    "mtime": 1762051983.6779566,
+    "hash": "ef7cfe9c2098803af7deccf1ed92de62"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\contexts\\HelpModeContext.tsx": {
+    "mtime": 1762051979.176259,
+    "hash": "2615da43823d9850ff88ee0a4561d0c5"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\contexts\\LanguageContext.tsx": {
+    "mtime": 1752671743.8550117,
+    "hash": "7b4f0223b240bdabd3c2f016c5c8d22a"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\contexts\\NavigationContext.tsx": {
+    "mtime": 1762051979.056854,
+    "hash": "8f63f7929f0c1064bae536b99a3aee7a"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\contexts\\TooltipContext.tsx": {
+    "mtime": 1752671743.8550117,
+    "hash": "be1fe736330b7410314e7855718577c6"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\hooks\\useCustomNavigate.ts": {
+    "mtime": 1762051978.8089776,
+    "hash": "dfcfe4a9ddedc15c1aaab8dff4bab5c3"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\hooks\\useHelpableElement.ts": {
+    "mtime": 1752671743.8550117,
+    "hash": "d0dce5e3bbe026394aedb8ae63734c9e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\hooks\\useTooltip.ts": {
+    "mtime": 1762051983.857313,
+    "hash": "ef00787772dbdce7e61dccc3cb995033"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\hooks\\useTooltipContent.ts": {
+    "mtime": 1762051984.4897933,
+    "hash": "3a8134949e8d1f4e46652ad9fece42be"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\hooks\\useTooltipManager.ts": {
+    "mtime": 1752671743.8550117,
+    "hash": "7dca323f537b9f099031d7d5f55d7c29"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\hooks\\useTranslations.ts": {
+    "mtime": 1750048505.5194948,
+    "hash": "34fefe4b002338f0f7f995c26754a485"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\pages\\AnalyticsPage.tsx": {
+    "mtime": 1765181096.962963,
+    "hash": "b06676ee6165e8e856d1b1c46566e9d3"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\pages\\CropManagementPage.tsx": {
+    "mtime": 1777120422.238786,
+    "hash": "ac923f807eaa676ed32bcf815f0c49a7"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\pages\\DashboardPage.tsx": {
+    "mtime": 1776731603.3148465,
+    "hash": "7fcaea75c6fd5727d6713f5fe8c6d6c8"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\pages\\IoTSensorsPage.tsx": {
+    "mtime": 1777130169.6058998,
+    "hash": "54c0326ad31f76a0319412a914b22a5b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\pages\\LoginPage.tsx": {
+    "mtime": 1762086464.8342836,
+    "hash": "ea9775765406140dcad61f12cbc08ca8"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\pages\\MLModelsPage.tsx": {
+    "mtime": 1765181096.962963,
+    "hash": "2c462d6f3d990f204fe8e7aa209507a5"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\pages\\NotificationsPage.tsx": {
+    "mtime": 1762129896.7476044,
+    "hash": "8f33dabdc9e171b9a06ce80f3035dba4"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\pages\\SettingsPage.tsx": {
+    "mtime": 1762051985.091037,
+    "hash": "a977e7201e077148f16f51dfc668c526"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\pages\\SignUpPage.tsx": {
+    "mtime": 1762086464.1173067,
+    "hash": "6b7cdb39ad16c686df62dedecd0f5df7"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\services\\appKnowledgeBase.ts": {
+    "mtime": 1762051981.487357,
+    "hash": "49df046c6b47ee7a8181af7b18fe4db6"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\services\\firestoreSensorMapper.ts": {
+    "mtime": 1762129896.2653317,
+    "hash": "2b975d927dd8ff1289d0a4d112be31ac"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\services\\geminiService.ts": {
+    "mtime": 1762131878.042153,
+    "hash": "073af216f0be90139892d97745813722"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\services\\helpContentService.ts": {
+    "mtime": 1762051982.8886762,
+    "hash": "d3ecdd2d26a78abed9a05c86baaf7205"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\services\\mockDataService.ts": {
+    "mtime": 1750048505.539533,
+    "hash": "c2efee864263d88e0737d51a4c974ed6"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\services\\notificationService.ts": {
+    "mtime": 1762129896.487018,
+    "hash": "d99e439f3b6d9e0fff27b9101636a1a5"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\src\\components\\ProtectedRoute.tsx": {
+    "mtime": 1762086465.2201822,
+    "hash": "504f21ec01c8ea64ab4c223033ae1261"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\src\\config\\firebase.ts": {
+    "mtime": 1777125320.2984216,
+    "hash": "85407b4f3f725ec9517793714c4b3621"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\src\\contexts\\AuthContext.tsx": {
+    "mtime": 1762086463.7245438,
+    "hash": "66c71ab92fc870ccd0b7992adabaa8cb"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\src\\services\\authService.ts": {
+    "mtime": 1762086463.431532,
+    "hash": "2c975a214c0c9a78e05b06d9a0e439a1"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\src\\services\\cloudFunctionsService.ts": {
+    "mtime": 1762123114.3023083,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\src\\services\\firestoreService.ts": {
+    "mtime": 1777120378.7058585,
+    "hash": "ae43574c30701cc72c17a7ac6131d9e7"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\src\\utils\\addSampleForecast.ts": {
+    "mtime": 1762086463.1160893,
+    "hash": "747cd413cc897cc1138922fd9d16cd97"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\src\\utils\\testAuth.ts": {
+    "mtime": 1762086465.5993333,
+    "hash": "6168d52125ea210dcbcacb9d20cd7f33"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\utils\\navigationDebug.ts": {
+    "mtime": 1762051979.0996013,
+    "hash": "322048d548b8971174510f517be41b2f"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\utils\\tooltipManager.ts": {
+    "mtime": 1752671743.8550117,
+    "hash": "9ee727448e2900732815baa675c7b8c9"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\all_sensors_script_mock.py": {
+    "mtime": 1761736512.7709973,
+    "hash": "3284d59d1c6b4562ab7aa4ea1cab8aa7"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\all_sensors_script_new.py": {
+    "mtime": 1777125332.0466447,
+    "hash": "768b873f8b43734874880b9c57ab76dc"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\bmp180sensor.py": {
+    "mtime": 1761736512.7709973,
+    "hash": "3b4fd839dbdff8078fed00443a396adf"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\config.py": {
+    "mtime": 1749106705.1989772,
+    "hash": "20439c9a5c8e046e17cd66c95136e187"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\dht22sensors.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "fe5fa7ef33a1cfa0d3d55034b6508816"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\ds18b20_temp_sensor.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "03ec42dff0841adb41bcf38d42a51431"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\ds18b20_temp_sensor_mock.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "8911fa4fd3dc3f6c19d5e934ae13630b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\get_pi_config.py": {
+    "mtime": 1762105454.9969685,
+    "hash": "8989060bd996c6640cb1a89c001a9868"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\hw080_soilmoisture_sensor.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "3d14705b1b11de28b9dabe664af786e2"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\kangkong_all_sensors_script.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "0f84f299ffa94a167a64aaa0a5d74586"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\ldrsensor.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "937a7581d968d123494b2b6118bad513"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\ldrsensor_mock.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\mq135gas_sensor.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "30a61f867faabcf65251ba82f2de502c"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\mq135gas_sensor_clean.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\mq135gas_sensor_corrupted_backup.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "3661a97e70286f2c247d22bf3338cbcf"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\npksensor.py": {
+    "mtime": 1761736512.8714147,
+    "hash": "a2d5e4c91975b157453aaf1df187e35c"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\npksensor_corrupted_backup.py": {
+    "mtime": 1761736512.8868937,
+    "hash": "3c0986d16b233309550d85e721dcd937"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\rainsensor.py": {
+    "mtime": 1761736512.888237,
+    "hash": "b0e368ade780bdd6fd291618cf3de6fb"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\raspberry_pi_firestore_client.py": {
+    "mtime": 1777882859.997301,
+    "hash": "89d1f08d86769be4105d73bb70c2ac6c"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\sensor_simulator.py": {
+    "mtime": 1777882859.9713483,
+    "hash": "a24a366a3375f87f3a0b4c75c32d7b7a"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\setup_pi_config.py": {
+    "mtime": 1762125115.7046223,
+    "hash": "d406974a0805dd4376edcf28b7abdcf4"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\scratch\\analyze_dates.py": {
+    "mtime": 1777129060.575922,
+    "hash": "35e4b146ceb6efb8b04cc85debd4715b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\scratch\\check_col_counts.py": {
+    "mtime": 1777128979.649155,
+    "hash": "8d165fe52bccd588df4ca20ae248933f"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\CLOUD_FUNCTIONS_INTEGRATION_GUIDE.md": {
+    "mtime": 1762125115.5556347,
+    "hash": "4e36a06eb166cd066fe0c8f3a3a0ba0d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\CLOUD_FUNCTION_INTEGRATION_COMPLETE.md": {
+    "mtime": 1762123114.3023083,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\CROP_MANAGEMENT_FIRESTORE_UPDATE.md": {
+    "mtime": 1762005766.8295121,
+    "hash": "808a5ec379621a9c63cb70fe61f7d762"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\FIREBASE_UPLOAD_GUIDE.md": {
+    "mtime": 1761986845.892176,
+    "hash": "37ac53cf63f32f07a2535969db9eec9f"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\FIRESTORE_INTEGRATION_COMPLETE.md": {
+    "mtime": 1765194284.8636405,
+    "hash": "9aef9a18633ead9ea21153cdb4d8a49b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\FIRESTORE_REAL_TIME_INTEGRATION_COMPLETE.md": {
+    "mtime": 1762005782.1164553,
+    "hash": "0135b677313b76033533984efa67719e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\FIRESTORE_SETUP_STEPS.md": {
+    "mtime": 1762005765.9451752,
+    "hash": "39dc516b0f9ebedbb9a8b4153067d0be"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\GET_PI_CONFIG_GUIDE.md": {
+    "mtime": 1762105456.3015099,
+    "hash": "c9de6116f3b0b7195a8b1d8f48414a43"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\INSTALLATION_SUMMARY.md": {
+    "mtime": 1761736512.70425,
+    "hash": "623dad083809153770cb4131cd862921"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\QUICK_START_FIRESTORE.md": {
+    "mtime": 1762005765.5856142,
+    "hash": "7a70d2a3266e4712d68fe6cd1aea9e84"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\README.md": {
+    "mtime": 1761736512.70425,
+    "hash": "7b31ca0196149acf60c6ae6d341a7f46"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\requirements.txt": {
+    "mtime": 1761736512.894233,
+    "hash": "da18b129b601eae9a72e34159e514440"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\SETUP_COMPLETE_SUMMARY.md": {
+    "mtime": 1765194284.417656,
+    "hash": "10a311268374868add53960f284770cc"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\VIRTUAL_ENVIRONMENT_GUIDE.md": {
+    "mtime": 1752584062.4813201,
+    "hash": "e8d79aab201cecf1bdbac5e22d61988a"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Credientals\\firebase web app api details.txt": {
+    "mtime": 1761989553.085943,
+    "hash": "47b64be5de201f932064d7101f154be9"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions\\DEPLOYMENT_GUIDE.md": {
+    "mtime": 1762105455.3172119,
+    "hash": "31171fec0fc9f8817af3a8c31baefa2b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions\\README.md": {
+    "mtime": 1765194285.0057836,
+    "hash": "2994cb760fdf58a503e2683b3b305834"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\ARCHITECTURE.md": {
+    "mtime": 1762123114.325974,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\DEPLOYMENT_CHECKLIST.md": {
+    "mtime": 1762123114.3194506,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\DEPLOYMENT_GUIDE.md": {
+    "mtime": 1762123114.3023083,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\IMPLEMENTATION_SUMMARY.md": {
+    "mtime": 1762123114.3023083,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\INDEX.md": {
+    "mtime": 1762123114.3269744,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\QUICK_START.md": {
+    "mtime": 1762123114.3023083,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\README.md": {
+    "mtime": 1762123114.3023083,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\firebase-functions-python\\requirements.txt": {
+    "mtime": 1762123114.3023083,
+    "hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\index.html": {
+    "mtime": 1761736512.604383,
+    "hash": "ec8c314806f76018c6d0742bedbb1c5b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\copy-of-thingspeak-test-smart-agri-dashboard\\README.md": {
+    "mtime": 1761736512.5902965,
+    "hash": "fff146e6966f4f9f15b9ceab102bc833"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\DEPLOYMENT_GUIDE.md": {
+    "mtime": 1761736512.3043103,
+    "hash": "2b91f5e7beaf1f5a81e8fa1fe4230030"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\index.html": {
+    "mtime": 1761736512.3545969,
+    "hash": "4a30e301d4040bcf38bc3af84f0ecc61"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\MOBILE_RESPONSIVENESS_FIXES.md": {
+    "mtime": 1761736512.3043103,
+    "hash": "e012986a7e9c469f17a538417bd4084b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\NETLIFY_DEPLOYMENT.md": {
+    "mtime": 1761736512.3202264,
+    "hash": "518f118f76200410d960863abba36213"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\README.md": {
+    "mtime": 1761736512.320953,
+    "hash": "fff146e6966f4f9f15b9ceab102bc833"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\Netlify - copy-of-thingspeak-test-smart-agri-dashboard\\TECHNICAL_RESEARCH_DOCUMENTATION.md": {
+    "mtime": 1750946656.622695,
+    "hash": "0fce61261efe7252c61402e5c2ea6cc9"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\AI_TRAINING_SYSTEM_GUIDE.md": {
+    "mtime": 1762051983.0965917,
+    "hash": "01f5986edb1f3e134caa998b55916b96"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\AUTHENTICATION_GUIDE.md": {
+    "mtime": 1762086465.9287212,
+    "hash": "96249c6c68a458386a41cefd1cbe2db7"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\CHATBOT_IMPLEMENTATION_COMPLETE.md": {
+    "mtime": 1762051982.10727,
+    "hash": "5105064c6a65d6fce89ede645a51e827"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\CHATBOT_RESTORED.md": {
+    "mtime": 1762051981.340493,
+    "hash": "51855dd484e7159e4a9e9c5b11eba0d6"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\CHATBOT_TRAINING_GUIDE.md": {
+    "mtime": 1762051981.8731017,
+    "hash": "75642ae1c4cf1eb03818ac808d7cb624"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\CROP_RECOMMENDATIONS_KNOWLEDGE_UPDATE.md": {
+    "mtime": 1762051982.248749,
+    "hash": "60390ee52589a968f3466bc0f559e153"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\DEPLOYMENT_GUIDE.md": {
+    "mtime": 1750581246.0111501,
+    "hash": "2b91f5e7beaf1f5a81e8fa1fe4230030"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\DEPLOYMENT_SUCCESS.md": {
+    "mtime": 1762051982.1796007,
+    "hash": "38797564cab8695c0b0634e0ad69ec8b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\DISEASE_DETECTION_AI_GUIDE.md": {
+    "mtime": 1762131878.26273,
+    "hash": "7cac5803c703070505c8829480b00365"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\EXAMPLE_KNOWLEDGE_ITEMS.md": {
+    "mtime": 1762051982.0116963,
+    "hash": "74d85129b8836fad53cbbba9f0ab423d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\FIREBASE_AUTH_SETUP.md": {
+    "mtime": 1762086466.2705717,
+    "hash": "b173791ed51d96366f4c635db14c4795"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\HELP_MODE_NAVIGATION_SOLUTION.md": {
+    "mtime": 1762051980.2236445,
+    "hash": "2a22d31092723369b8562f74ee647c37"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\index.html": {
+    "mtime": 1762051986.0335388,
+    "hash": "05890bdcfaa3353b820c8b8f0828f95d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\migrate_harvest_cycles.html": {
+    "mtime": 1762086462.4238095,
+    "hash": "7dedc9279611a73440a4cb385baa4513"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\ML_MODELS_TRAINING_GUIDE.md": {
+    "mtime": 1762051982.69368,
+    "hash": "b79d0caa8fa625d4d98e18b4e042c6ab"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\MOBILE_RESPONSIVENESS_FIXES.md": {
+    "mtime": 1750674447.033145,
+    "hash": "e012986a7e9c469f17a538417bd4084b"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\MULTI_LANGUAGE_TOOLTIP_GUIDE.md": {
+    "mtime": 1762051984.3753958,
+    "hash": "2c4ece2bdecc73be35096b0a09ea04aa"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\NAVIGATION_COMPLETELY_FIXED.md": {
+    "mtime": 1762051981.1991785,
+    "hash": "a3d9c0f1abb7ae0d590233d8e443b1f4"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\NAVIGATION_FIXED_FINAL.md": {
+    "mtime": 1762051980.840358,
+    "hash": "e6e2d491de0f4bbd52ca3fe9494d1403"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\NAVIGATION_FIX_COMPLETE.md": {
+    "mtime": 1762051979.9903283,
+    "hash": "950d5d3f949af2dd3fb7754182196dfe"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\NAVIGATION_FIX_TESTING.md": {
+    "mtime": 1762051979.368655,
+    "hash": "d687588895fb4a10372e458813d9c41a"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\NAVIGATION_SOLUTION_COMPLETE.md": {
+    "mtime": 1762051979.7087824,
+    "hash": "141f6dce1f8545479585fee793a0a381"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\NETLIFY_DEPLOYMENT.md": {
+    "mtime": 1750674447.0124054,
+    "hash": "518f118f76200410d960863abba36213"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\NETLIFY_DEPLOYMENT_GUIDE.md": {
+    "mtime": 1765194670.0190916,
+    "hash": "bf5a068fbd3bf9193e131387dd028c68"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\NOTIFICATION_SYSTEM_GUIDE.md": {
+    "mtime": 1762129897.064989,
+    "hash": "c22247be267654d0ef2c86e64865116d"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\README.md": {
+    "mtime": 1750048505.507885,
+    "hash": "fff146e6966f4f9f15b9ceab102bc833"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\SMARTHELPDESK_FIX_COMPLETE.md": {
+    "mtime": 1762051980.418643,
+    "hash": "a0efb98d2e1665629588688eaa63fb02"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\TECHNICAL_RESEARCH_DOCUMENTATION.md": {
+    "mtime": 1750946656.622695,
+    "hash": "0fce61261efe7252c61402e5c2ea6cc9"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\Frontend\\ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy\\test.html": {
+    "mtime": 1752671744.0525863,
+    "hash": "d6f79c2d65d79c1f5eecd62a36cafbe0"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\HTML templates\\Analytics & Reports.html": {
+    "mtime": 1761736512.696182,
+    "hash": "c277e7cb7506ddc78d7f89ea21283057"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\HTML templates\\crop management.html": {
+    "mtime": 1761736512.6981847,
+    "hash": "7f49c86b45241e6a8643cbe5e59ea091"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\HTML templates\\iot-sensors.html": {
+    "mtime": 1761736512.7001805,
+    "hash": "06e40c127be8c157d122b5b986aaf197"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\HTML templates\\ml-models.html": {
+    "mtime": 1761736512.7011805,
+    "hash": "05fad76cadd6b794db286b7ee6a69a25"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\HTML templates\\notifications.html": {
+    "mtime": 1761736512.7021809,
+    "hash": "6935237b1829dd35c9c73b3ae5667282"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\HTML templates\\SAS.html": {
+    "mtime": 1761736512.6971874,
+    "hash": "6cef1ad08d3ac420d9ef0b39bb9a37cb"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\HTML templates\\settings.html": {
+    "mtime": 1761736512.70425,
+    "hash": "cb02bc49116016ea923d77bbb36f327a"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\sensor_node.md": {
+    "mtime": 1750997036.4463346,
+    "hash": "a27731759de755c957bac649db8a2638"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\raspberry_module\\SIMULATOR_GUIDE.md": {
+    "mtime": 1762105457.2194552,
+    "hash": "04bd9459a8f53d76ba4d26edeabcabd3"
+  },
+  "D:\\lectures\\Research\\SAS\\SAS\\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\\thingspeak\\data.txt": {
+    "mtime": 1765194306.7850757,
+    "hash": "1912dea1eec5710dce8fa7376414fbac"
+  }
+}

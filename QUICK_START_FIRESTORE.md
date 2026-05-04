@@ -1,7 +1,7 @@
 # 🚀 Quick Start Guide - Firestore Integration
 
 ## Prerequisites Checklist
-- [ ] Firebase project created (`gen-lang-client-0092156800`)
+- [ ] Firebase project created (`sas-web-app-e7cc5`)
 - [ ] Cloud Firestore enabled in Firebase Console
 - [ ] Service account key downloaded (already in `Credientals/` folder)
 - [ ] Node.js and npm installed
@@ -12,7 +12,7 @@
 ## Part 1: Firebase Console Setup (15 minutes)
 
 ### Step 1: Enable Firestore
-1. Go to [Firebase Console](https://console.firebase.google.com/u/0/project/gen-lang-client-0092156800)
+1. Go to [Firebase Console](https://console.firebase.google.com/u/0/project/sas-web-app-e7cc5)
 2. Click **Firestore Database** in left menu
 3. Click **Create database**
 4. Choose **Start in test mode** (we'll secure it later)
@@ -35,7 +35,7 @@
 ### Step 4: Create Admin User
 1. Go to **Authentication** → **Users** tab
 2. Click **Add user**
-3. Email: `admin@sasapp.com`
+3. Email: `admin@sas-web-app.com`
 4. Password: Create a strong password
 5. Click **Add user**
 
@@ -50,9 +50,9 @@
 ```typescript
 const firebaseConfig = {
   apiKey: "YOUR_API_KEY_FROM_CONSOLE",
-  authDomain: "gen-lang-client-0092156800.firebaseapp.com",
-  projectId: "gen-lang-client-0092156800",
-  storageBucket: "gen-lang-client-0092156800.appspot.com",
+  authDomain: "sas-web-app-e7cc5.firebaseapp.com",
+  projectId: "sas-web-app-e7cc5",
+  storageBucket: "sas-web-app-e7cc5.firebasestorage.app",
   messagingSenderId: "YOUR_SENDER_ID",
   appId: "YOUR_APP_ID"
 };
@@ -206,7 +206,7 @@ pip install firebase-admin google-cloud-firestore
 ### Step 2: Transfer Service Account Key
 ```bash
 # From your PC to Raspberry Pi
-scp "C:\Users\User\Desktop\SAS\...\Credientals\gen-lang-client-0092156800-3f84a3882b65.json" pi@raspberrypi.local:/home/pi/
+scp "raspberry_module/serviceAccountKey.json" pi@raspberrypi.local:/home/pi/
 ```
 
 ### Step 3: Transfer Python Script

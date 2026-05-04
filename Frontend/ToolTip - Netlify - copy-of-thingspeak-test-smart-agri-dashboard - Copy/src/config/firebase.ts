@@ -7,14 +7,14 @@ import { getAnalytics } from 'firebase/analytics';
 // Project: sas-web-app-e7cc5
 // Database: (default)
 const firebaseConfig = {
-  apiKey: process.env.REACT_APP_FIREBASE_API_KEY || "YOUR_FIREBASE_API_KEY",
-  authDomain: "sas-web-app-e7cc5.firebaseapp.com",
-  databaseURL: "https://sas-web-app-e7cc5-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "sas-web-app-e7cc5",
-  storageBucket: "sas-web-app-e7cc5.firebasestorage.app",
-  messagingSenderId: "1072927979193",
-  appId: "1:1072927979193:web:7f5be918d06db67c944d68",
-  measurementId: "G-XK0LQHN7QS"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  databaseURL: import.meta.env.VITE_FIREBASE_DATABASE_URL,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase

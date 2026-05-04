@@ -21,7 +21,7 @@ cd firebase-functions
 firebase init functions
 ```
 Select:
-- Existing project: gen-lang-client-0092156800
+- Existing project: sas-web-app-e7cc5
 - Language: JavaScript
 - Use ESLint: No (or Yes, your choice)
 - Install dependencies: Yes
@@ -56,7 +56,7 @@ firebase functions:log
 
 **URL Format**: 
 ```
-https://us-central1-gen-lang-client-0092156800.cloudfunctions.net/getPiConfig
+https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/getPiConfig
 ```
 
 **Request Format**:
@@ -96,7 +96,7 @@ https://us-central1-gen-lang-client-0092156800.cloudfunctions.net/getPiConfig
 ### 1. Test from Terminal (curl)
 ```bash
 curl -X POST \
-  https://us-central1-gen-lang-client-0092156800.cloudfunctions.net/getPiConfig \
+  https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/getPiConfig \
   -H "Content-Type: application/json" \
   -d '{"data":{"piId":"raspberry_pi_01"}}'
 ```
@@ -150,7 +150,7 @@ Testing Cloud Function Connection
 
 ### Using Firebase Console
 1. Go to Firestore Database
-2. Select database: `sasapp`
+2. Select database: `(default)`
 3. Create collection: `piConfigs`
 4. Add document with ID: `raspberry_pi_01`
 5. Add fields as shown above
@@ -164,7 +164,7 @@ import firebase_admin
 cred = firebase_admin.credentials.Certificate('path/to/serviceAccountKey.json')
 firebase_admin.initialize_app(cred)
 
-db = firestore.client(database='sasapp')
+db = firestore.client(database='(default)')
 
 # Create Pi config
 db.collection('piConfigs').document('raspberry_pi_01').set({
@@ -212,7 +212,7 @@ firebase deploy --only functions
 **Solution**: Already handled in the function code with proper CORS headers
 
 ### Error: Timeout
-**Solution**: Check if Firestore database ID is correct (`sasapp`)
+**Solution**: Check if Firestore database ID is correct (`(default)`)
 
 ### Error: Document not found
 **Solution**: Create the piConfigs document in Firestore first
@@ -223,8 +223,8 @@ firebase deploy --only functions
 
 After deployment, you'll get URLs like:
 ```
-✔  functions[getPiConfig(us-central1)]: Successful create operation.
-Function URL: https://us-central1-gen-lang-client-0092156800.cloudfunctions.net/getPiConfig
+✔  functions[getPiConfig(asia-southeast1)]: Successful create operation.
+Function URL: https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/getPiConfig
 ```
 
 **Important**: Copy this URL and update it in `get_pi_config.py`:
