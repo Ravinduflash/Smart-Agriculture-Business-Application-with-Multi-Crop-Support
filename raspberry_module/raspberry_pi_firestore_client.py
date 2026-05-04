@@ -51,7 +51,7 @@ class SmartAgriculturePiClient:
             cred = credentials.Certificate(service_account_path)
             firebase_admin.initialize_app(cred)
             
-            self.db = firestore.client(database_id='sasapp')
+            self.db = firestore.client(database='(default)')
             logger.info(f"✓ Firebase Admin SDK initialized for Pi: {pi_id}")
             
             # Fetch initial crop configuration
@@ -382,8 +382,8 @@ class SmartAgriculturePiClient:
 # Main execution
 if __name__ == "__main__":
     # Configuration
-    SERVICE_ACCOUNT_PATH = r'C:\Users\User\Desktop\SAS\Smart-Agriculture-Business-Application-with-Multi-Crop-Support\Credientals\gen-lang-client-0092156800-3f84a3882b65.json'
-    PI_ID = 'pi_unit_001'
+    SERVICE_ACCOUNT_PATH = 'serviceAccountKey.json'
+    PI_ID = 'raspberry_pi_01'
     INTERVAL = 300  # 5 minutes
     
     print("=" * 70)

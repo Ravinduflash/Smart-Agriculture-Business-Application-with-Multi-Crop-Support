@@ -42,6 +42,7 @@ const IoTSensorsPage: React.FC = () => {
   const { getChartTooltip, getSensorTooltip } = useTooltipContent();
   const [sensors, setSensors] = useState<Sensor[]>([]); 
   const [isLoading, setIsLoading] = useState<boolean>(true);
+  const [activeCropId, setActiveCropId] = useState<string>('amaranthus'); // Fallback default
   
   const chartCardRefs = useRef<Record<string, HTMLDivElement | null>>({});
   const [searchParams] = useSearchParams(); 
@@ -110,7 +111,7 @@ const IoTSensorsPage: React.FC = () => {
       const resultsToFetch = isInitialLoad ? INITIAL_HISTORICAL_RESULTS : HISTORICAL_RESULTS_ON_POLL;
       
       // Fetch from Firestore using correct crop ID from sensor_simulator
-      const readings = await firestoreService.getLatestSensorReadings('crop_1762085977354', resultsToFetch);
+      const readings = await firestoreService.getLatestSensorReadings(activeCropId, resultsToFetch);
       
       console.log('📡 IoT Sensors: Firestore readings fetched:', readings.length);
       
@@ -148,7 +149,20 @@ const IoTSensorsPage: React.FC = () => {
     }
     
     if (isInitialLoad) setIsLoading(false);
-  }, [t, sensors.length]); // Added sensors.length to deps for initial placeholder logic
+  }, [t, activeCropId]);
+
+  // Listen to Pi configuration to get the active crop ID dynamically
+  useEffect(() => {
+    console.log('📡 IoT Sensors: Starting Pi config listener for dynamic crop updates');
+    const unsubscribe = firestoreService.subscribeToPiConfig('raspberry_pi_01', (config) => {
+      if (config && config.activeCropProfileId) {
+        console.log('📡 IoT Sensors: Active crop updated from Pi config:', config.activeCropProfileId);
+        setActiveCropId(config.activeCropProfileId);
+      }
+    });
+
+    return () => unsubscribe();
+  }, []);
 
   useEffect(() => {
     // Only start loading when translation function is ready

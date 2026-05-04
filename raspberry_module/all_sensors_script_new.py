@@ -25,8 +25,8 @@ from firebase_admin import credentials, firestore
 
 # --- Firebase/Firestore Configuration ---
 # Path to your Firebase service account JSON file
-SERVICE_ACCOUNT_PATH = "../Credientals/gen-lang-client-0092156800-3f84a3882b65.json"
-FIRESTORE_DATABASE_ID = "sasapp"  # Your Firestore database ID
+SERVICE_ACCOUNT_PATH = "serviceAccountKey.json" # Please place the sas-web-app-e7cc5 key here
+FIRESTORE_DATABASE_ID = "(default)"  # Your Firestore database ID
 PI_DOCUMENT_ID = "raspberry_pi_01"  # Identifier for this Pi in piConfigs
 
 # Dynamic State (updated via Firestore listener)
