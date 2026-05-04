@@ -9,7 +9,7 @@
       "source_file": "check_categorical_shifts.py",
       "source_location": "L1",
       "id": "check_categorical_shifts_py",
-      "community": 42,
+      "community": 45,
       "norm_label": "check_categorical_shifts.py"
     },
     {
@@ -18,7 +18,7 @@
       "source_file": "check_categorical_shifts.py",
       "source_location": "L4",
       "id": "smart_agriculture_business_application_with_multi_crop_support_check_categorical_shifts_is_numeric",
-      "community": 42,
+      "community": 45,
       "norm_label": "is_numeric()"
     },
     {
@@ -27,7 +27,7 @@
       "source_file": "check_categorical_shifts.py",
       "source_location": "L11",
       "id": "smart_agriculture_business_application_with_multi_crop_support_check_categorical_shifts_check_file",
-      "community": 42,
+      "community": 45,
       "norm_label": "check_file()"
     },
     {
@@ -36,7 +36,7 @@
       "source_file": "check_npk_logic.py",
       "source_location": "L1",
       "id": "check_npk_logic_py",
-      "community": 53,
+      "community": 54,
       "norm_label": "check_npk_logic.py"
     },
     {
@@ -45,71 +45,8 @@
       "source_file": "check_npk_logic.py",
       "source_location": "L3",
       "id": "smart_agriculture_business_application_with_multi_crop_support_check_npk_logic_check_npk_logic",
-      "community": 53,
+      "community": 54,
       "norm_label": "check_npk_logic()"
-    },
-    {
-      "label": "cleanup_and_reupload_firestore.py",
-      "file_type": "code",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L1",
-      "id": "cleanup_and_reupload_firestore_py",
-      "community": 24,
-      "norm_label": "cleanup_and_reupload_firestore.py"
-    },
-    {
-      "label": "delete_all_sensor_readings()",
-      "file_type": "code",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L15",
-      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_delete_all_sensor_readings",
-      "community": 24,
-      "norm_label": "delete_all_sensor_readings()"
-    },
-    {
-      "label": "upload_corrected_data()",
-      "file_type": "code",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L47",
-      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_upload_corrected_data",
-      "community": 24,
-      "norm_label": "upload_corrected_data()"
-    },
-    {
-      "label": "main()",
-      "file_type": "code",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L173",
-      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_main",
-      "community": 24,
-      "norm_label": "main()"
-    },
-    {
-      "label": "Delete all sensor readings from Firestore and re-upload with correct column mapp",
-      "file_type": "rationale",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L1",
-      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_1",
-      "community": 24,
-      "norm_label": "delete all sensor readings from firestore and re-upload with correct column mapp"
-    },
-    {
-      "label": "Delete all documents from sensorReadings collection",
-      "file_type": "rationale",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L16",
-      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_16",
-      "community": 24,
-      "norm_label": "delete all documents from sensorreadings collection"
-    },
-    {
-      "label": "Upload sensor data with CORRECT column mapping",
-      "file_type": "rationale",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L48",
-      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_48",
-      "community": 24,
-      "norm_label": "upload sensor data with correct column mapping"
     },
     {
       "label": "clean_amaranthus_datasets.py",
@@ -117,7 +54,7 @@
       "source_file": "clean_amaranthus_datasets.py",
       "source_location": "L1",
       "id": "clean_amaranthus_datasets_py",
-      "community": 54,
+      "community": 55,
       "norm_label": "clean_amaranthus_datasets.py"
     },
     {
@@ -126,7 +63,7 @@
       "source_file": "clean_amaranthus_datasets.py",
       "source_location": "L5",
       "id": "smart_agriculture_business_application_with_multi_crop_support_clean_amaranthus_datasets_clean_dataset",
-      "community": 54,
+      "community": 55,
       "norm_label": "clean_dataset()"
     },
     {
@@ -135,7 +72,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_clean.py",
       "source_location": "L1",
       "id": "comprehensive_test_py",
-      "community": 68,
+      "community": 71,
       "norm_label": "comprehensive_test.py"
     },
     {
@@ -144,7 +81,7 @@
       "source_file": "detect_misalignment.py",
       "source_location": "L1",
       "id": "detect_misalignment_py",
-      "community": 55,
+      "community": 56,
       "norm_label": "detect_misalignment.py"
     },
     {
@@ -153,7 +90,7 @@
       "source_file": "detect_misalignment.py",
       "source_location": "L4",
       "id": "smart_agriculture_business_application_with_multi_crop_support_detect_misalignment_detect_misalignment",
-      "community": 55,
+      "community": 56,
       "norm_label": "detect_misalignment()"
     },
     {
@@ -162,7 +99,7 @@
       "source_file": "diagnose_csv.py",
       "source_location": "L1",
       "id": "diagnose_csv_py",
-      "community": 56,
+      "community": 57,
       "norm_label": "diagnose_csv.py"
     },
     {
@@ -171,7 +108,7 @@
       "source_file": "diagnose_csv.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_diagnose_csv_rationale_1",
-      "community": 56,
+      "community": 57,
       "norm_label": "csv structure diagnostic - find out why uploads are failing"
     },
     {
@@ -180,7 +117,7 @@
       "source_file": "diagnose_shifts.py",
       "source_location": "L1",
       "id": "diagnose_shifts_py",
-      "community": 57,
+      "community": 58,
       "norm_label": "diagnose_shifts.py"
     },
     {
@@ -189,7 +126,7 @@
       "source_file": "diagnose_shifts.py",
       "source_location": "L4",
       "id": "smart_agriculture_business_application_with_multi_crop_support_diagnose_shifts_check_shifts",
-      "community": 57,
+      "community": 58,
       "norm_label": "check_shifts()"
     },
     {
@@ -198,7 +135,7 @@
       "source_file": "find_shift.py",
       "source_location": "L1",
       "id": "find_shift_py",
-      "community": 58,
+      "community": 59,
       "norm_label": "find_shift.py"
     },
     {
@@ -207,7 +144,7 @@
       "source_file": "find_shift.py",
       "source_location": "L4",
       "id": "smart_agriculture_business_application_with_multi_crop_support_find_shift_find_shift",
-      "community": 58,
+      "community": 59,
       "norm_label": "find_shift()"
     },
     {
@@ -216,34 +153,34 @@
       "source_file": "firebase_csv_uploader.py",
       "source_location": "L1",
       "id": "firebase_csv_uploader_py",
-      "community": 19,
+      "community": 16,
       "norm_label": "firebase_csv_uploader.py"
     },
     {
       "label": "FirestoreDataUploader",
       "file_type": "code",
       "source_file": "firebase_csv_uploader.py",
-      "source_location": "L22",
+      "source_location": "L23",
       "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_firestoredatauploader",
-      "community": 19,
+      "community": 16,
       "norm_label": "firestoredatauploader"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "firebase_csv_uploader.py",
-      "source_location": "L27",
+      "source_location": "L28",
       "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_firestoredatauploader_init",
-      "community": 19,
+      "community": 16,
       "norm_label": ".__init__()"
     },
     {
       "label": ".upload_with_batch_processing()",
       "file_type": "code",
       "source_file": "firebase_csv_uploader.py",
-      "source_location": "L44",
+      "source_location": "L45",
       "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_firestoredatauploader_upload_with_batch_processing",
-      "community": 19,
+      "community": 16,
       "norm_label": ".upload_with_batch_processing()"
     },
     {
@@ -252,34 +189,34 @@
       "source_file": "firebase_csv_uploader.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_1",
-      "community": 19,
+      "community": 16,
       "norm_label": "complete guide: upload historical csv data to cloud firestore author: smart agri"
     },
     {
       "label": "Handles uploading historical CSV data directly into Cloud Firestore",
       "file_type": "rationale",
       "source_file": "firebase_csv_uploader.py",
-      "source_location": "L23",
-      "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_23",
-      "community": 19,
+      "source_location": "L24",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_24",
+      "community": 16,
       "norm_label": "handles uploading historical csv data directly into cloud firestore"
     },
     {
       "label": "Initialize Firebase Firestore connection",
       "file_type": "rationale",
       "source_file": "firebase_csv_uploader.py",
-      "source_location": "L28",
-      "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_28",
-      "community": 19,
+      "source_location": "L29",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_29",
+      "community": 16,
       "norm_label": "initialize firebase firestore connection"
     },
     {
       "label": "Upload CSV data to Firestore using batched writes.         Firestore supports a",
       "file_type": "rationale",
       "source_file": "firebase_csv_uploader.py",
-      "source_location": "L45",
-      "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_45",
-      "community": 19,
+      "source_location": "L46",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_46",
+      "community": 16,
       "norm_label": "upload csv data to firestore using batched writes.         firestore supports a"
     },
     {
@@ -288,7 +225,7 @@
       "source_file": "fix_local_csv_alignment.py",
       "source_location": "L1",
       "id": "fix_local_csv_alignment_py",
-      "community": 36,
+      "community": 37,
       "norm_label": "fix_local_csv_alignment.py"
     },
     {
@@ -297,7 +234,7 @@
       "source_file": "fix_local_csv_alignment.py",
       "source_location": "L42",
       "id": "smart_agriculture_business_application_with_multi_crop_support_fix_local_csv_alignment_realign_row",
-      "community": 36,
+      "community": 37,
       "norm_label": "realign_row()"
     },
     {
@@ -306,7 +243,7 @@
       "source_file": "fix_local_csv_alignment.py",
       "source_location": "L87",
       "id": "smart_agriculture_business_application_with_multi_crop_support_fix_local_csv_alignment_main",
-      "community": 36,
+      "community": 37,
       "norm_label": "main()"
     },
     {
@@ -315,7 +252,7 @@
       "source_file": "fix_local_csv_alignment.py",
       "source_location": "L43",
       "id": "smart_agriculture_business_application_with_multi_crop_support_fix_local_csv_alignment_rationale_43",
-      "community": 36,
+      "community": 37,
       "norm_label": "return a row with values aligned to expected_columns.      the source rows con"
     },
     {
@@ -324,7 +261,7 @@
       "source_file": "initialize_firestore.py",
       "source_location": "L1",
       "id": "initialize_firestore_py",
-      "community": 59,
+      "community": 60,
       "norm_label": "initialize_firestore.py"
     },
     {
@@ -333,7 +270,7 @@
       "source_file": "initialize_firestore.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_initialize_firestore_rationale_1",
-      "community": 59,
+      "community": 60,
       "norm_label": "initialize firestore collections run this once to set up your database structur"
     },
     {
@@ -486,7 +423,7 @@
       "source_file": "test_adafruit.py",
       "source_location": "L1",
       "id": "test_adafruit_py",
-      "community": 60,
+      "community": 61,
       "norm_label": "test_adafruit.py"
     },
     {
@@ -495,7 +432,7 @@
       "source_file": "test_adafruit.py",
       "source_location": "L6",
       "id": "smart_agriculture_business_application_with_multi_crop_support_test_adafruit_test_adafruit_packages",
-      "community": 60,
+      "community": 61,
       "norm_label": "test_adafruit_packages()"
     },
     {
@@ -504,7 +441,7 @@
       "source_file": "test_firestore_connection.py",
       "source_location": "L1",
       "id": "test_firestore_connection_py",
-      "community": 43,
+      "community": 46,
       "norm_label": "test_firestore_connection.py"
     },
     {
@@ -513,7 +450,7 @@
       "source_file": "test_firestore_connection.py",
       "source_location": "L13",
       "id": "smart_agriculture_business_application_with_multi_crop_support_test_firestore_connection_test_firestore",
-      "community": 43,
+      "community": 46,
       "norm_label": "test_firestore()"
     },
     {
@@ -522,7 +459,7 @@
       "source_file": "test_firestore_connection.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_test_firestore_connection_rationale_1",
-      "community": 43,
+      "community": 46,
       "norm_label": "quick firestore connection test run this to verify firebase setup is working"
     },
     {
@@ -531,7 +468,7 @@
       "source_file": "test_imports.py",
       "source_location": "L1",
       "id": "test_imports_py",
-      "community": 69,
+      "community": 72,
       "norm_label": "test_imports.py"
     },
     {
@@ -540,484 +477,547 @@
       "source_file": "test_minimalmodbus.py",
       "source_location": "L1",
       "id": "test_minimalmodbus_py",
-      "community": 70,
+      "community": 73,
       "norm_label": "test_minimalmodbus.py"
+    },
+    {
+      "label": "cleanup_and_reupload_firestore.py",
+      "file_type": "code",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L1",
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_py",
+      "community": 22,
+      "norm_label": "cleanup_and_reupload_firestore.py"
+    },
+    {
+      "label": "delete_all_sensor_readings()",
+      "file_type": "code",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L15",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_delete_all_sensor_readings",
+      "community": 22,
+      "norm_label": "delete_all_sensor_readings()"
+    },
+    {
+      "label": "upload_corrected_data()",
+      "file_type": "code",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L47",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_upload_corrected_data",
+      "community": 22,
+      "norm_label": "upload_corrected_data()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L173",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_main",
+      "community": 22,
+      "norm_label": "main()"
+    },
+    {
+      "label": "Delete all sensor readings from Firestore and re-upload with correct column mapp",
+      "file_type": "rationale",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L1",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_1",
+      "community": 22,
+      "norm_label": "delete all sensor readings from firestore and re-upload with correct column mapp"
+    },
+    {
+      "label": "Delete all documents from sensorReadings collection",
+      "file_type": "rationale",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L16",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_16",
+      "community": 22,
+      "norm_label": "delete all documents from sensorreadings collection"
+    },
+    {
+      "label": "Upload sensor data with CORRECT column mapping",
+      "file_type": "rationale",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L48",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_48",
+      "community": 22,
+      "norm_label": "upload sensor data with correct column mapping"
     },
     {
       "label": "upload_amaranthus_3rd_datasets.py",
       "file_type": "code",
-      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L1",
-      "id": "upload_amaranthus_3rd_datasets_py",
-      "community": 28,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_py",
+      "community": 27,
       "norm_label": "upload_amaranthus_3rd_datasets.py"
     },
     {
       "label": "locate_service_account()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L30",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_locate_service_account",
-      "community": 28,
+      "community": 27,
       "norm_label": "locate_service_account()"
     },
     {
       "label": "parse_float_safe()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L39",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_parse_float_safe",
-      "community": 28,
+      "community": 27,
       "norm_label": "parse_float_safe()"
     },
     {
       "label": "upload_csv_file()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L48",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_upload_csv_file",
-      "community": 28,
+      "community": 27,
       "norm_label": "upload_csv_file()"
     },
     {
       "label": "main()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L160",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_main",
-      "community": 28,
+      "community": 27,
       "norm_label": "main()"
     },
     {
       "label": "Upload a single CSV file and return (uploaded, skipped) counts.",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L49",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_rationale_49",
-      "community": 28,
+      "community": 27,
       "norm_label": "upload a single csv file and return (uploaded, skipped) counts."
     },
     {
       "label": "upload_amaranthus_correct.py",
       "file_type": "code",
-      "source_file": "upload_amaranthus_correct.py",
+      "source_file": "archive/upload_amaranthus_correct.py",
       "source_location": "L1",
-      "id": "upload_amaranthus_correct_py",
-      "community": 25,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_py",
+      "community": 23,
       "norm_label": "upload_amaranthus_correct.py"
     },
     {
       "label": "parse_float()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_correct.py",
+      "source_file": "archive/upload_amaranthus_correct.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_float",
-      "community": 25,
+      "community": 23,
       "norm_label": "parse_float()"
     },
     {
       "label": "parse_string()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_correct.py",
+      "source_file": "archive/upload_amaranthus_correct.py",
       "source_location": "L25",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_string",
-      "community": 25,
+      "community": 23,
       "norm_label": "parse_string()"
     },
     {
       "label": "upload_correct_data()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_correct.py",
+      "source_file": "archive/upload_amaranthus_correct.py",
       "source_location": "L31",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_upload_correct_data",
-      "community": 25,
+      "community": 23,
       "norm_label": "upload_correct_data()"
     },
     {
       "label": "Upload Amaranthus data with proper CSV parsing Skips the malformed first row an",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_correct.py",
+      "source_file": "archive/upload_amaranthus_correct.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_rationale_1",
-      "community": 25,
+      "community": 23,
       "norm_label": "upload amaranthus data with proper csv parsing skips the malformed first row an"
     },
     {
       "label": "Safely parse float value",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_correct.py",
+      "source_file": "archive/upload_amaranthus_correct.py",
       "source_location": "L17",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_rationale_17",
-      "community": 25,
+      "community": 23,
       "norm_label": "safely parse float value"
     },
     {
       "label": "Safely parse string value",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_correct.py",
+      "source_file": "archive/upload_amaranthus_correct.py",
       "source_location": "L26",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_rationale_26",
-      "community": 25,
+      "community": 23,
       "norm_label": "safely parse string value"
     },
     {
       "label": "upload_amaranthus_CORRECT_INDEX.py",
       "file_type": "code",
-      "source_file": "upload_amaranthus_CORRECT_INDEX.py",
+      "source_file": "archive/upload_amaranthus_CORRECT_INDEX.py",
       "source_location": "L1",
-      "id": "upload_amaranthus_correct_index_py",
-      "community": 44,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_index_py",
+      "community": 38,
       "norm_label": "upload_amaranthus_correct_index.py"
     },
     {
       "label": "parse_float_safe()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_CORRECT_INDEX.py",
+      "source_file": "archive/upload_amaranthus_CORRECT_INDEX.py",
       "source_location": "L71",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_index_parse_float_safe",
-      "community": 44,
+      "community": 38,
       "norm_label": "parse_float_safe()"
     },
     {
       "label": "Convert value to float, return None for invalid values",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_CORRECT_INDEX.py",
+      "source_file": "archive/upload_amaranthus_CORRECT_INDEX.py",
       "source_location": "L72",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_index_rationale_72",
-      "community": 44,
+      "community": 38,
       "norm_label": "convert value to float, return none for invalid values"
     },
     {
       "label": "upload_amaranthus_final.py",
       "file_type": "code",
-      "source_file": "upload_amaranthus_final.py",
+      "source_file": "archive/upload_amaranthus_final.py",
       "source_location": "L1",
-      "id": "upload_amaranthus_final_py",
-      "community": 45,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_py",
+      "community": 43,
       "norm_label": "upload_amaranthus_final.py"
     },
     {
       "label": "upload_with_correct_mapping()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_final.py",
+      "source_file": "archive/upload_amaranthus_final.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_upload_with_correct_mapping",
-      "community": 45,
+      "community": 43,
       "norm_label": "upload_with_correct_mapping()"
     },
     {
       "label": "Upload Amaranthus data with DATA-AWARE column mapping The CSV header is correct",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_final.py",
+      "source_file": "archive/upload_amaranthus_final.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_rationale_1",
-      "community": 45,
+      "community": 43,
       "norm_label": "upload amaranthus data with data-aware column mapping the csv header is correct"
     },
     {
       "label": "upload_amaranthus_FINAL_FIX.py",
       "file_type": "code",
-      "source_file": "upload_amaranthus_FINAL_FIX.py",
+      "source_file": "archive/upload_amaranthus_FINAL_FIX.py",
       "source_location": "L1",
-      "id": "upload_amaranthus_final_fix_py",
-      "community": 46,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_fix_py",
+      "community": 44,
       "norm_label": "upload_amaranthus_final_fix.py"
     },
     {
       "label": "upload_data()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_FINAL_FIX.py",
+      "source_file": "archive/upload_amaranthus_FINAL_FIX.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_fix_upload_data",
-      "community": 46,
+      "community": 44,
       "norm_label": "upload_data()"
     },
     {
       "label": "Final upload - Simply skip the first TWO rows (header + bad first data row) The",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_FINAL_FIX.py",
+      "source_file": "archive/upload_amaranthus_FINAL_FIX.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_fix_rationale_1",
-      "community": 46,
+      "community": 44,
       "norm_label": "final upload - simply skip the first two rows (header + bad first data row) the"
     },
     {
       "label": "upload_amaranthus_fixed.py",
       "file_type": "code",
-      "source_file": "upload_amaranthus_fixed.py",
+      "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L1",
-      "id": "upload_amaranthus_fixed_py",
-      "community": 29,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_py",
+      "community": 28,
       "norm_label": "upload_amaranthus_fixed.py"
     },
     {
       "label": "parse_value()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_fixed.py",
+      "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_parse_value",
-      "community": 29,
+      "community": 28,
       "norm_label": "parse_value()"
     },
     {
       "label": "upload_sensor_data_to_firestore()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_fixed.py",
+      "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L25",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_upload_sensor_data_to_firestore",
-      "community": 29,
+      "community": 28,
       "norm_label": "upload_sensor_data_to_firestore()"
     },
     {
       "label": "Upload Amaranthus Sensor Data CSV to Firestore (Fixed Column Mapping) Handles m",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_fixed.py",
+      "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_rationale_1",
-      "community": 29,
+      "community": 28,
       "norm_label": "upload amaranthus sensor data csv to firestore (fixed column mapping) handles m"
     },
     {
       "label": "Parse value handling N/A and converting to appropriate type",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_fixed.py",
+      "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L17",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_rationale_17",
-      "community": 29,
+      "community": 28,
       "norm_label": "parse value handling n/a and converting to appropriate type"
     },
     {
       "label": "Upload sensor data from CSV to Firestore with correct column mapping",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_fixed.py",
+      "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L26",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_rationale_26",
-      "community": 29,
+      "community": 28,
       "norm_label": "upload sensor data from csv to firestore with correct column mapping"
     },
     {
       "label": "upload_amaranthus_realigned.py",
       "file_type": "code",
-      "source_file": "upload_amaranthus_realigned.py",
+      "source_file": "archive/upload_amaranthus_realigned.py",
       "source_location": "L1",
-      "id": "upload_amaranthus_realigned_py",
-      "community": 26,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_py",
+      "community": 24,
       "norm_label": "upload_amaranthus_realigned.py"
     },
     {
       "label": "safe_float()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_realigned.py",
+      "source_file": "archive/upload_amaranthus_realigned.py",
       "source_location": "L29",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_float",
-      "community": 26,
+      "community": 24,
       "norm_label": "safe_float()"
     },
     {
       "label": "safe_string()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_realigned.py",
+      "source_file": "archive/upload_amaranthus_realigned.py",
       "source_location": "L38",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_string",
-      "community": 26,
+      "community": 24,
       "norm_label": "safe_string()"
     },
     {
       "label": "upload_amaranthus_data()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_realigned.py",
+      "source_file": "archive/upload_amaranthus_realigned.py",
       "source_location": "L44",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_upload_amaranthus_data",
-      "community": 26,
+      "community": 24,
       "norm_label": "upload_amaranthus_data()"
     },
     {
       "label": "Upload Amaranthus CSV to Firestore with CORRECT column mapping Based on all_sen",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_realigned.py",
+      "source_file": "archive/upload_amaranthus_realigned.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_rationale_1",
-      "community": 26,
+      "community": 24,
       "norm_label": "upload amaranthus csv to firestore with correct column mapping based on all_sen"
     },
     {
       "label": "Convert to float, handling N/A and invalid values",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_realigned.py",
+      "source_file": "archive/upload_amaranthus_realigned.py",
       "source_location": "L30",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_rationale_30",
-      "community": 26,
+      "community": 24,
       "norm_label": "convert to float, handling n/a and invalid values"
     },
     {
       "label": "Convert to string, handling N/A and invalid values",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_realigned.py",
+      "source_file": "archive/upload_amaranthus_realigned.py",
       "source_location": "L39",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_rationale_39",
-      "community": 26,
+      "community": 24,
       "norm_label": "convert to string, handling n/a and invalid values"
     },
     {
       "label": "upload_amaranthus_SOLUTION.py",
       "file_type": "code",
-      "source_file": "upload_amaranthus_SOLUTION.py",
+      "source_file": "archive/upload_amaranthus_SOLUTION.py",
       "source_location": "L1",
-      "id": "upload_amaranthus_solution_py",
-      "community": 37,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_py",
+      "community": 33,
       "norm_label": "upload_amaranthus_solution.py"
     },
     {
       "label": "locate_service_account()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_SOLUTION.py",
+      "source_file": "archive/upload_amaranthus_SOLUTION.py",
       "source_location": "L25",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_locate_service_account",
-      "community": 37,
+      "community": 33,
       "norm_label": "locate_service_account()"
     },
     {
       "label": "parse_float_safe()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_SOLUTION.py",
+      "source_file": "archive/upload_amaranthus_SOLUTION.py",
       "source_location": "L34",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_parse_float_safe",
-      "community": 37,
+      "community": 33,
       "norm_label": "parse_float_safe()"
     },
     {
       "label": "main()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_SOLUTION.py",
+      "source_file": "archive/upload_amaranthus_SOLUTION.py",
       "source_location": "L43",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_main",
-      "community": 37,
+      "community": 33,
       "norm_label": "main()"
     },
     {
       "label": "upload_amaranthus_to_firestore.py",
       "file_type": "code",
-      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L1",
-      "id": "upload_amaranthus_to_firestore_py",
-      "community": 30,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_py",
+      "community": 29,
       "norm_label": "upload_amaranthus_to_firestore.py"
     },
     {
       "label": "parse_value()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_parse_value",
-      "community": 30,
+      "community": 29,
       "norm_label": "parse_value()"
     },
     {
       "label": "upload_sensor_data_to_firestore()",
       "file_type": "code",
-      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L25",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_upload_sensor_data_to_firestore",
-      "community": 30,
+      "community": 29,
       "norm_label": "upload_sensor_data_to_firestore()"
     },
     {
       "label": "Upload Amaranthus Sensor Data CSV to Firestore Fixed version that handles the a",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_rationale_1",
-      "community": 30,
+      "community": 29,
       "norm_label": "upload amaranthus sensor data csv to firestore fixed version that handles the a"
     },
     {
       "label": "Parse value handling N/A and converting to appropriate type",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L17",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_rationale_17",
-      "community": 30,
+      "community": 29,
       "norm_label": "parse value handling n/a and converting to appropriate type"
     },
     {
       "label": "Upload sensor data from CSV to Firestore",
       "file_type": "rationale",
-      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L26",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_rationale_26",
-      "community": 30,
+      "community": 29,
       "norm_label": "upload sensor data from csv to firestore"
     },
     {
       "label": "upload_knowledge_base_to_firestore.py",
       "file_type": "code",
-      "source_file": "upload_knowledge_base_to_firestore.py",
+      "source_file": "archive/upload_knowledge_base_to_firestore.py",
       "source_location": "L1",
-      "id": "upload_knowledge_base_to_firestore_py",
-      "community": 61,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_knowledge_base_to_firestore_py",
+      "community": 47,
       "norm_label": "upload_knowledge_base_to_firestore.py"
     },
     {
       "label": "main()",
       "file_type": "code",
-      "source_file": "upload_knowledge_base_to_firestore.py",
+      "source_file": "archive/upload_knowledge_base_to_firestore.py",
       "source_location": "L197",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_knowledge_base_to_firestore_main",
-      "community": 61,
+      "community": 47,
       "norm_label": "main()"
     },
     {
       "label": "upload_sensor_data_to_firestore.py",
       "file_type": "code",
-      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L1",
-      "id": "upload_sensor_data_to_firestore_py",
-      "community": 31,
+      "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_py",
+      "community": 30,
       "norm_label": "upload_sensor_data_to_firestore.py"
     },
     {
       "label": "parse_value()",
       "file_type": "code",
-      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_parse_value",
-      "community": 31,
+      "community": 30,
       "norm_label": "parse_value()"
     },
     {
       "label": "upload_sensor_data_to_firestore()",
       "file_type": "code",
-      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L27",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_upload_sensor_data_to_firestore",
-      "community": 31,
+      "community": 30,
       "norm_label": "upload_sensor_data_to_firestore()"
     },
     {
       "label": "Upload Amaranthus Sensor Data CSV to Firestore Uploads historical sensor readin",
       "file_type": "rationale",
-      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_rationale_1",
-      "community": 31,
+      "community": 30,
       "norm_label": "upload amaranthus sensor data csv to firestore uploads historical sensor readin"
     },
     {
       "label": "Parse value handling N/A and converting to appropriate type",
       "file_type": "rationale",
-      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L17",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_rationale_17",
-      "community": 31,
+      "community": 30,
       "norm_label": "parse value handling n/a and converting to appropriate type"
     },
     {
       "label": "Upload sensor data from CSV to Firestore",
       "file_type": "rationale",
-      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L28",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_rationale_28",
-      "community": 31,
+      "community": 30,
       "norm_label": "upload sensor data from csv to firestore"
     },
     {
@@ -1026,7 +1026,7 @@
       "source_file": "firebase-functions/index.js",
       "source_location": "L1",
       "id": "firebase_functions_index_js",
-      "community": 71,
+      "community": 74,
       "norm_label": "index.js"
     },
     {
@@ -1035,7 +1035,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/App.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_app_tsx",
-      "community": 72,
+      "community": 75,
       "norm_label": "app.tsx"
     },
     {
@@ -1224,7 +1224,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/index.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_index_tsx",
-      "community": 73,
+      "community": 76,
       "norm_label": "index.tsx"
     },
     {
@@ -1233,7 +1233,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/settingsPage.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_settingspage_tsx",
-      "community": 74,
+      "community": 77,
       "norm_label": "settingspage.tsx"
     },
     {
@@ -1242,7 +1242,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/types.ts",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_types_ts",
-      "community": 75,
+      "community": 78,
       "norm_label": "types.ts"
     },
     {
@@ -1251,7 +1251,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/vite.config.ts",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_vite_config_ts",
-      "community": 76,
+      "community": 79,
       "norm_label": "vite.config.ts"
     },
     {
@@ -1260,7 +1260,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/components/ChartCard.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_chartcard_tsx",
-      "community": 38,
+      "community": 39,
       "norm_label": "chartcard.tsx"
     },
     {
@@ -1269,7 +1269,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ChartCard.tsx",
       "source_location": "L15",
       "id": "components_chartcard_chartcard",
-      "community": 38,
+      "community": 39,
       "norm_label": "chartcard()"
     },
     {
@@ -1278,7 +1278,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/components/DashboardCard.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_dashboardcard_tsx",
-      "community": 47,
+      "community": 48,
       "norm_label": "dashboardcard.tsx"
     },
     {
@@ -1287,7 +1287,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/DashboardCard.tsx",
       "source_location": "L22",
       "id": "components_dashboardcard_dashboardcard",
-      "community": 47,
+      "community": 48,
       "norm_label": "dashboardcard()"
     },
     {
@@ -1296,7 +1296,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/GeminiResponseDisplay.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_geminiresponsedisplay_tsx",
-      "community": 77,
+      "community": 80,
       "norm_label": "geminiresponsedisplay.tsx"
     },
     {
@@ -1395,7 +1395,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Sidebar.tsx",
       "source_location": "L17",
       "id": "components_sidebar_navitem",
-      "community": 4,
+      "community": 1,
       "norm_label": "navitem()"
     },
     {
@@ -1404,7 +1404,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Spinner.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_spinner_tsx",
-      "community": 78,
+      "community": 81,
       "norm_label": "spinner.tsx"
     },
     {
@@ -1647,7 +1647,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/pages/SettingsPage.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_pages_settingspage_tsx",
-      "community": 79,
+      "community": 82,
       "norm_label": "settingspage.tsx"
     },
     {
@@ -1971,7 +1971,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/App.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_app_tsx",
-      "community": 80,
+      "community": 83,
       "norm_label": "app.tsx"
     },
     {
@@ -1980,7 +1980,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/settingsPage.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_settingspage_tsx",
-      "community": 81,
+      "community": 84,
       "norm_label": "settingspage.tsx"
     },
     {
@@ -1989,7 +1989,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/vite.config.ts",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_vite_config_ts",
-      "community": 82,
+      "community": 85,
       "norm_label": "vite.config.ts"
     },
     {
@@ -1998,7 +1998,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/ChartCard.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_components_chartcard_tsx",
-      "community": 38,
+      "community": 39,
       "norm_label": "chartcard.tsx"
     },
     {
@@ -2007,7 +2007,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/DashboardCard.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_components_dashboardcard_tsx",
-      "community": 47,
+      "community": 48,
       "norm_label": "dashboardcard.tsx"
     },
     {
@@ -2034,7 +2034,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/Sidebar.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_components_sidebar_tsx",
-      "community": 4,
+      "community": 1,
       "norm_label": "sidebar.tsx"
     },
     {
@@ -2079,7 +2079,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/pages/MLModelsPage.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_pages_mlmodelspage_tsx",
-      "community": 83,
+      "community": 86,
       "norm_label": "mlmodelspage.tsx"
     },
     {
@@ -2097,7 +2097,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/pages/SettingsPage.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_pages_settingspage_tsx",
-      "community": 84,
+      "community": 87,
       "norm_label": "settingspage.tsx"
     },
     {
@@ -2223,7 +2223,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/App.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_app_tsx",
-      "community": 85,
+      "community": 88,
       "norm_label": "app.tsx"
     },
     {
@@ -2232,7 +2232,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/App_Simple.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_app_simple_tsx",
-      "community": 86,
+      "community": 89,
       "norm_label": "app_simple.tsx"
     },
     {
@@ -2493,7 +2493,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/example_add_forecast.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_example_add_forecast_ts",
-      "community": 40,
+      "community": 41,
       "norm_label": "example_add_forecast.ts"
     },
     {
@@ -2502,7 +2502,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/example_add_forecast.ts",
       "source_location": "L11",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_example_add_forecast_addforecastexample",
-      "community": 40,
+      "community": 41,
       "norm_label": "addforecastexample()"
     },
     {
@@ -2511,7 +2511,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/example_add_forecast.ts",
       "source_location": "L44",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_example_add_forecast_getforecasts",
-      "community": 40,
+      "community": 41,
       "norm_label": "getforecasts()"
     },
     {
@@ -2520,7 +2520,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/example_add_forecast.ts",
       "source_location": "L57",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_example_add_forecast_getlatestforecast",
-      "community": 40,
+      "community": 41,
       "norm_label": "getlatestforecast()"
     },
     {
@@ -2529,7 +2529,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/EXAMPLE_KNOWLEDGE_ITEMS.js",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_example_knowledge_items_js",
-      "community": 87,
+      "community": 90,
       "norm_label": "example_knowledge_items.js"
     },
     {
@@ -2538,7 +2538,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/index-minimal.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_index_minimal_tsx",
-      "community": 88,
+      "community": 91,
       "norm_label": "index-minimal.tsx"
     },
     {
@@ -2592,7 +2592,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/test-build.js",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_test_build_js",
-      "community": 89,
+      "community": 92,
       "norm_label": "test-build.js"
     },
     {
@@ -2610,7 +2610,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/types.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_types_ts",
-      "community": 90,
+      "community": 93,
       "norm_label": "types.ts"
     },
     {
@@ -2619,7 +2619,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ChartCard.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_chartcard_tsx",
-      "community": 38,
+      "community": 39,
       "norm_label": "chartcard.tsx"
     },
     {
@@ -2646,7 +2646,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ErrorBoundary.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_errorboundary_tsx",
-      "community": 39,
+      "community": 40,
       "norm_label": "errorboundary.tsx"
     },
     {
@@ -2655,7 +2655,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ErrorBoundary.tsx",
       "source_location": "L14",
       "id": "components_errorboundary_constructor",
-      "community": 39,
+      "community": 40,
       "norm_label": "constructor()"
     },
     {
@@ -2664,7 +2664,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ErrorBoundary.tsx",
       "source_location": "L19",
       "id": "components_errorboundary_getderivedstatefromerror",
-      "community": 39,
+      "community": 40,
       "norm_label": "getderivedstatefromerror()"
     },
     {
@@ -2673,7 +2673,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ErrorBoundary.tsx",
       "source_location": "L23",
       "id": "components_errorboundary_componentdidcatch",
-      "community": 39,
+      "community": 40,
       "norm_label": "componentdidcatch()"
     },
     {
@@ -2979,7 +2979,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/TrainingManager.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_trainingmanager_tsx",
-      "community": 33,
+      "community": 34,
       "norm_label": "trainingmanager.tsx"
     },
     {
@@ -2988,7 +2988,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/TrainingManager.tsx",
       "source_location": "L38",
       "id": "components_trainingmanager_handlesubmit",
-      "community": 33,
+      "community": 34,
       "norm_label": "handlesubmit()"
     },
     {
@@ -2997,7 +2997,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/TrainingManager.tsx",
       "source_location": "L76",
       "id": "components_trainingmanager_handleedit",
-      "community": 33,
+      "community": 34,
       "norm_label": "handleedit()"
     },
     {
@@ -3006,7 +3006,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/TrainingManager.tsx",
       "source_location": "L90",
       "id": "components_trainingmanager_handledelete",
-      "community": 33,
+      "community": 34,
       "norm_label": "handledelete()"
     },
     {
@@ -3015,7 +3015,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/TrainingManager.tsx",
       "source_location": "L100",
       "id": "components_trainingmanager_exportknowledge",
-      "community": 33,
+      "community": 34,
       "norm_label": "exportknowledge()"
     },
     {
@@ -3096,7 +3096,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/NavigationContext.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_contexts_navigationcontext_tsx",
-      "community": 22,
+      "community": 25,
       "norm_label": "navigationcontext.tsx"
     },
     {
@@ -3105,7 +3105,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/NavigationContext.tsx",
       "source_location": "L89",
       "id": "contexts_navigationcontext_usenavigation",
-      "community": 22,
+      "community": 25,
       "norm_label": "usenavigation()"
     },
     {
@@ -3114,7 +3114,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/TooltipContext.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_contexts_tooltipcontext_tsx",
-      "community": 48,
+      "community": 49,
       "norm_label": "tooltipcontext.tsx"
     },
     {
@@ -3123,7 +3123,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/TooltipContext.tsx",
       "source_location": "L10",
       "id": "contexts_tooltipcontext_usetooltip",
-      "community": 48,
+      "community": 49,
       "norm_label": "usetooltip()"
     },
     {
@@ -3132,7 +3132,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/TooltipContext.tsx",
       "source_location": "L22",
       "id": "contexts_tooltipcontext_tooltipprovider",
-      "community": 48,
+      "community": 49,
       "norm_label": "tooltipprovider()"
     },
     {
@@ -3141,7 +3141,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/hooks/useCustomNavigate.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_hooks_usecustomnavigate_ts",
-      "community": 22,
+      "community": 25,
       "norm_label": "usecustomnavigate.ts"
     },
     {
@@ -3150,7 +3150,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/hooks/useCustomNavigate.ts",
       "source_location": "L3",
       "id": "hooks_usecustomnavigate_usecustomnavigate",
-      "community": 22,
+      "community": 25,
       "norm_label": "usecustomnavigate()"
     },
     {
@@ -3501,7 +3501,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/SettingsPage.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_pages_settingspage_tsx",
-      "community": 91,
+      "community": 94,
       "norm_label": "settingspage.tsx"
     },
     {
@@ -4005,7 +4005,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/config/firebase.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_src_config_firebase_ts",
-      "community": 92,
+      "community": 95,
       "norm_label": "firebase.ts"
     },
     {
@@ -4491,7 +4491,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/utils/addSampleForecast.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_src_utils_addsampleforecast_ts",
-      "community": 49,
+      "community": 50,
       "norm_label": "addsampleforecast.ts"
     },
     {
@@ -4500,7 +4500,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/utils/addSampleForecast.ts",
       "source_location": "L9",
       "id": "utils_addsampleforecast_addsampleforecast",
-      "community": 49,
+      "community": 50,
       "norm_label": "addsampleforecast()"
     },
     {
@@ -4509,7 +4509,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/utils/addSampleForecast.ts",
       "source_location": "L50",
       "id": "utils_addsampleforecast_addmultiplesampleforecasts",
-      "community": 49,
+      "community": 50,
       "norm_label": "addmultiplesampleforecasts()"
     },
     {
@@ -4572,7 +4572,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/utils/navigationDebug.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_utils_navigationdebug_ts",
-      "community": 22,
+      "community": 25,
       "norm_label": "navigationdebug.ts"
     },
     {
@@ -4581,7 +4581,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/utils/navigationDebug.ts",
       "source_location": "L2",
       "id": "utils_navigationdebug_debugnavigation",
-      "community": 22,
+      "community": 25,
       "norm_label": "debugnavigation()"
     },
     {
@@ -4590,7 +4590,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/utils/navigationDebug.ts",
       "source_location": "L9",
       "id": "utils_navigationdebug_forcenavigationrefresh",
-      "community": 22,
+      "community": 25,
       "norm_label": "forcenavigationrefresh()"
     },
     {
@@ -4599,7 +4599,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/utils/navigationDebug.ts",
       "source_location": "L15",
       "id": "utils_navigationdebug_setupnavigationlisteners",
-      "community": 22,
+      "community": 25,
       "norm_label": "setupnavigationlisteners()"
     },
     {
@@ -5121,7 +5121,7 @@
       "source_file": "raspberry_module/bmp180sensor.py",
       "source_location": "L1",
       "id": "raspberry_module_bmp180sensor_py",
-      "community": 17,
+      "community": 18,
       "norm_label": "bmp180sensor.py"
     },
     {
@@ -5130,7 +5130,7 @@
       "source_file": "raspberry_module/bmp180sensor.py",
       "source_location": "L16",
       "id": "raspberry_module_bmp180sensor_read_calibration_data",
-      "community": 17,
+      "community": 18,
       "norm_label": "read_calibration_data()"
     },
     {
@@ -5139,7 +5139,7 @@
       "source_file": "raspberry_module/bmp180sensor.py",
       "source_location": "L31",
       "id": "raspberry_module_bmp180sensor_read_signed_16bit",
-      "community": 17,
+      "community": 18,
       "norm_label": "read_signed_16bit()"
     },
     {
@@ -5148,7 +5148,7 @@
       "source_file": "raspberry_module/bmp180sensor.py",
       "source_location": "L42",
       "id": "raspberry_module_bmp180sensor_read_unsigned_16bit",
-      "community": 17,
+      "community": 18,
       "norm_label": "read_unsigned_16bit()"
     },
     {
@@ -5157,7 +5157,7 @@
       "source_file": "raspberry_module/bmp180sensor.py",
       "source_location": "L53",
       "id": "raspberry_module_bmp180sensor_read_raw_temp",
-      "community": 17,
+      "community": 18,
       "norm_label": "read_raw_temp()"
     },
     {
@@ -5166,7 +5166,7 @@
       "source_file": "raspberry_module/bmp180sensor.py",
       "source_location": "L60",
       "id": "raspberry_module_bmp180sensor_read_raw_pressure",
-      "community": 17,
+      "community": 18,
       "norm_label": "read_raw_pressure()"
     },
     {
@@ -5175,7 +5175,7 @@
       "source_file": "raspberry_module/bmp180sensor.py",
       "source_location": "L67",
       "id": "raspberry_module_bmp180sensor_calculate_true_values",
-      "community": 17,
+      "community": 18,
       "norm_label": "calculate_true_values()"
     },
     {
@@ -5184,7 +5184,7 @@
       "source_file": "raspberry_module/bmp180sensor.py",
       "source_location": "L95",
       "id": "raspberry_module_bmp180sensor_calculate_altitude",
-      "community": 17,
+      "community": 18,
       "norm_label": "calculate_altitude()"
     },
     {
@@ -5193,7 +5193,7 @@
       "source_file": "raspberry_module/bmp180sensor.py",
       "source_location": "L105",
       "id": "raspberry_module_bmp180sensor_read_sensor",
-      "community": 17,
+      "community": 18,
       "norm_label": "read_sensor()"
     },
     {
@@ -5202,7 +5202,7 @@
       "source_file": "raspberry_module/bmp180sensor.py",
       "source_location": "L96",
       "id": "raspberry_module_bmp180sensor_rationale_96",
-      "community": 17,
+      "community": 18,
       "norm_label": "calculate altitude based on the pressure reading.     :param pressure: measured"
     },
     {
@@ -5211,7 +5211,7 @@
       "source_file": "raspberry_module/config.py",
       "source_location": "L1",
       "id": "raspberry_module_config_py",
-      "community": 93,
+      "community": 96,
       "norm_label": "config.py"
     },
     {
@@ -5220,7 +5220,7 @@
       "source_file": "raspberry_module/dht22sensors.py",
       "source_location": "L1",
       "id": "raspberry_module_dht22sensors_py",
-      "community": 50,
+      "community": 51,
       "norm_label": "dht22sensors.py"
     },
     {
@@ -5229,7 +5229,7 @@
       "source_file": "raspberry_module/dht22sensors.py",
       "source_location": "L25",
       "id": "raspberry_module_dht22sensors_read_sensor",
-      "community": 50,
+      "community": 51,
       "norm_label": "read_sensor()"
     },
     {
@@ -5238,7 +5238,7 @@
       "source_file": "raspberry_module/dht22sensors.py",
       "source_location": "L26",
       "id": "raspberry_module_dht22sensors_rationale_26",
-      "community": 50,
+      "community": 51,
       "norm_label": "reads sensor data, applies calibration, and prints the results."
     },
     {
@@ -5247,7 +5247,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L1",
       "id": "raspberry_module_ds18b20_temp_sensor_py",
-      "community": 27,
+      "community": 31,
       "norm_label": "ds18b20_temp_sensor.py"
     },
     {
@@ -5256,7 +5256,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L9",
       "id": "raspberry_module_ds18b20_temp_sensor_find_working_sensor",
-      "community": 27,
+      "community": 31,
       "norm_label": "find_working_sensor()"
     },
     {
@@ -5265,7 +5265,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L71",
       "id": "raspberry_module_ds18b20_temp_sensor_read_temperature",
-      "community": 27,
+      "community": 31,
       "norm_label": "read_temperature()"
     },
     {
@@ -5274,7 +5274,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L119",
       "id": "raspberry_module_ds18b20_temp_sensor_interpret_temperature",
-      "community": 27,
+      "community": 31,
       "norm_label": "interpret_temperature()"
     },
     {
@@ -5283,7 +5283,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L10",
       "id": "raspberry_module_ds18b20_temp_sensor_rationale_10",
-      "community": 27,
+      "community": 31,
       "norm_label": "find the first working ds18b20 sensor"
     },
     {
@@ -5292,7 +5292,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L72",
       "id": "raspberry_module_ds18b20_temp_sensor_rationale_72",
-      "community": 27,
+      "community": 31,
       "norm_label": "read temperature from ds18b20 using the linux 1-wire interface."
     },
     {
@@ -5301,7 +5301,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L120",
       "id": "raspberry_module_ds18b20_temp_sensor_rationale_120",
-      "community": 27,
+      "community": 31,
       "norm_label": "interpret temperature based on thresholds."
     },
     {
@@ -5310,7 +5310,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor_mock.py",
       "source_location": "L1",
       "id": "raspberry_module_ds18b20_temp_sensor_mock_py",
-      "community": 34,
+      "community": 35,
       "norm_label": "ds18b20_temp_sensor_mock.py"
     },
     {
@@ -5319,7 +5319,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor_mock.py",
       "source_location": "L15",
       "id": "raspberry_module_ds18b20_temp_sensor_mock_read_temperature",
-      "community": 34,
+      "community": 35,
       "norm_label": "read_temperature()"
     },
     {
@@ -5328,7 +5328,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor_mock.py",
       "source_location": "L23",
       "id": "raspberry_module_ds18b20_temp_sensor_mock_interpret_temperature",
-      "community": 34,
+      "community": 35,
       "norm_label": "interpret_temperature()"
     },
     {
@@ -5337,7 +5337,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor_mock.py",
       "source_location": "L16",
       "id": "raspberry_module_ds18b20_temp_sensor_mock_rationale_16",
-      "community": 34,
+      "community": 35,
       "norm_label": "simulate ds18b20 temperature reading for testing purposes."
     },
     {
@@ -5346,7 +5346,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor_mock.py",
       "source_location": "L24",
       "id": "raspberry_module_ds18b20_temp_sensor_mock_rationale_24",
-      "community": 34,
+      "community": 35,
       "norm_label": "interpret temperature based on thresholds."
     },
     {
@@ -5355,7 +5355,7 @@
       "source_file": "raspberry_module/get_pi_config.py",
       "source_location": "L1",
       "id": "raspberry_module_get_pi_config_py",
-      "community": 23,
+      "community": 26,
       "norm_label": "get_pi_config.py"
     },
     {
@@ -5364,7 +5364,7 @@
       "source_file": "raspberry_module/get_pi_config.py",
       "source_location": "L18",
       "id": "raspberry_module_get_pi_config_get_pi_config",
-      "community": 23,
+      "community": 26,
       "norm_label": "get_pi_config()"
     },
     {
@@ -5373,7 +5373,7 @@
       "source_file": "raspberry_module/get_pi_config.py",
       "source_location": "L84",
       "id": "raspberry_module_get_pi_config_get_active_crop_id",
-      "community": 23,
+      "community": 26,
       "norm_label": "get_active_crop_id()"
     },
     {
@@ -5382,7 +5382,7 @@
       "source_file": "raspberry_module/get_pi_config.py",
       "source_location": "L100",
       "id": "raspberry_module_get_pi_config_test_connection",
-      "community": 23,
+      "community": 26,
       "norm_label": "test_connection()"
     },
     {
@@ -5391,7 +5391,7 @@
       "source_file": "raspberry_module/get_pi_config.py",
       "source_location": "L1",
       "id": "raspberry_module_get_pi_config_rationale_1",
-      "community": 23,
+      "community": 26,
       "norm_label": "raspberry pi config fetcher calls firebase cloud function to get the current cr"
     },
     {
@@ -5400,7 +5400,7 @@
       "source_file": "raspberry_module/get_pi_config.py",
       "source_location": "L19",
       "id": "raspberry_module_get_pi_config_rationale_19",
-      "community": 23,
+      "community": 26,
       "norm_label": "call the getpiconfig cloud function to get current crop configuration"
     },
     {
@@ -5409,7 +5409,7 @@
       "source_file": "raspberry_module/get_pi_config.py",
       "source_location": "L85",
       "id": "raspberry_module_get_pi_config_rationale_85",
-      "community": 23,
+      "community": 26,
       "norm_label": "get just the active crop id (simplified version)          returns:         st"
     },
     {
@@ -5418,7 +5418,7 @@
       "source_file": "raspberry_module/get_pi_config.py",
       "source_location": "L101",
       "id": "raspberry_module_get_pi_config_rationale_101",
-      "community": 23,
+      "community": 26,
       "norm_label": "test the cloud function connection"
     },
     {
@@ -5427,7 +5427,7 @@
       "source_file": "raspberry_module/hw080_soilmoisture_sensor.py",
       "source_location": "L1",
       "id": "raspberry_module_hw080_soilmoisture_sensor_py",
-      "community": 51,
+      "community": 52,
       "norm_label": "hw080_soilmoisture_sensor.py"
     },
     {
@@ -5436,7 +5436,7 @@
       "source_file": "raspberry_module/hw080_soilmoisture_sensor.py",
       "source_location": "L36",
       "id": "raspberry_module_hw080_soilmoisture_sensor_interpret_soil_moisture",
-      "community": 51,
+      "community": 52,
       "norm_label": "interpret_soil_moisture()"
     },
     {
@@ -5445,7 +5445,7 @@
       "source_file": "raspberry_module/hw080_soilmoisture_sensor.py",
       "source_location": "L37",
       "id": "raspberry_module_hw080_soilmoisture_sensor_rationale_37",
-      "community": 51,
+      "community": 52,
       "norm_label": "interpret soil moisture based on calibrated raw adc values.     - dry: value >"
     },
     {
@@ -5697,7 +5697,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L1",
       "id": "raspberry_module_mq135gas_sensor_py",
-      "community": 16,
+      "community": 17,
       "norm_label": "mq135gas_sensor.py"
     },
     {
@@ -5706,7 +5706,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L42",
       "id": "raspberry_module_mq135gas_sensor_calculate_resistance",
-      "community": 16,
+      "community": 17,
       "norm_label": "calculate_resistance()"
     },
     {
@@ -5715,7 +5715,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L48",
       "id": "raspberry_module_mq135gas_sensor_calculate_concentration",
-      "community": 16,
+      "community": 17,
       "norm_label": "calculate_concentration()"
     },
     {
@@ -5724,7 +5724,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L57",
       "id": "raspberry_module_mq135gas_sensor_interpret_agriculture_impact",
-      "community": 16,
+      "community": 17,
       "norm_label": "interpret_agriculture_impact()"
     },
     {
@@ -5733,7 +5733,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L72",
       "id": "raspberry_module_mq135gas_sensor_recommend_crops",
-      "community": 16,
+      "community": 17,
       "norm_label": "recommend_crops()"
     },
     {
@@ -5742,7 +5742,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L80",
       "id": "raspberry_module_mq135gas_sensor_main",
-      "community": 16,
+      "community": 17,
       "norm_label": "main()"
     },
     {
@@ -5751,7 +5751,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L43",
       "id": "raspberry_module_mq135gas_sensor_rationale_43",
-      "community": 16,
+      "community": 17,
       "norm_label": "convert voltage to sensor resistance (rs)."
     },
     {
@@ -5760,7 +5760,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L49",
       "id": "raspberry_module_mq135gas_sensor_rationale_49",
-      "community": 16,
+      "community": 17,
       "norm_label": "convert resistance ratio to gas concentration in ppm."
     },
     {
@@ -5769,7 +5769,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L58",
       "id": "raspberry_module_mq135gas_sensor_rationale_58",
-      "community": 16,
+      "community": 17,
       "norm_label": "interpret gas concentration for agricultural impact."
     },
     {
@@ -5778,7 +5778,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L73",
       "id": "raspberry_module_mq135gas_sensor_rationale_73",
-      "community": 16,
+      "community": 17,
       "norm_label": "recommend suitable crops based on gas levels."
     },
     {
@@ -5787,7 +5787,7 @@
       "source_file": "raspberry_module/mq135gas_sensor.py",
       "source_location": "L81",
       "id": "raspberry_module_mq135gas_sensor_rationale_81",
-      "community": 16,
+      "community": 17,
       "norm_label": "main function to read mq135 sensor and display results."
     },
     {
@@ -5796,7 +5796,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_corrupted_backup.py",
       "source_location": "L1",
       "id": "raspberry_module_mq135gas_sensor_corrupted_backup_py",
-      "community": 18,
+      "community": 19,
       "norm_label": "mq135gas_sensor_corrupted_backup.py"
     },
     {
@@ -5805,7 +5805,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_corrupted_backup.py",
       "source_location": "L40",
       "id": "raspberry_module_mq135gas_sensor_corrupted_backup_calculate_resistance",
-      "community": 18,
+      "community": 19,
       "norm_label": "calculate_resistance()"
     },
     {
@@ -5814,7 +5814,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_corrupted_backup.py",
       "source_location": "L46",
       "id": "raspberry_module_mq135gas_sensor_corrupted_backup_calculate_concentration",
-      "community": 18,
+      "community": 19,
       "norm_label": "calculate_concentration()"
     },
     {
@@ -5823,7 +5823,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_corrupted_backup.py",
       "source_location": "L55",
       "id": "raspberry_module_mq135gas_sensor_corrupted_backup_interpret_agriculture_impact",
-      "community": 18,
+      "community": 19,
       "norm_label": "interpret_agriculture_impact()"
     },
     {
@@ -5832,7 +5832,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_corrupted_backup.py",
       "source_location": "L70",
       "id": "raspberry_module_mq135gas_sensor_corrupted_backup_recommend_crops",
-      "community": 18,
+      "community": 19,
       "norm_label": "recommend_crops()"
     },
     {
@@ -5841,7 +5841,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_corrupted_backup.py",
       "source_location": "L41",
       "id": "raspberry_module_mq135gas_sensor_corrupted_backup_rationale_41",
-      "community": 18,
+      "community": 19,
       "norm_label": "convert voltage to sensor resistance (rs)."
     },
     {
@@ -5850,7 +5850,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_corrupted_backup.py",
       "source_location": "L47",
       "id": "raspberry_module_mq135gas_sensor_corrupted_backup_rationale_47",
-      "community": 18,
+      "community": 19,
       "norm_label": "convert resistance ratio to gas concentration in ppm."
     },
     {
@@ -5859,7 +5859,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_corrupted_backup.py",
       "source_location": "L56",
       "id": "raspberry_module_mq135gas_sensor_corrupted_backup_rationale_56",
-      "community": 18,
+      "community": 19,
       "norm_label": "interpret gas concentration for agricultural impact."
     },
     {
@@ -5868,7 +5868,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_corrupted_backup.py",
       "source_location": "L71",
       "id": "raspberry_module_mq135gas_sensor_corrupted_backup_rationale_71",
-      "community": 18,
+      "community": 19,
       "norm_label": "recommend suitable crops based on gas levels."
     },
     {
@@ -5877,7 +5877,7 @@
       "source_file": "raspberry_module/npksensor.py",
       "source_location": "L1",
       "id": "raspberry_module_npksensor_py",
-      "community": 35,
+      "community": 36,
       "norm_label": "npksensor.py"
     },
     {
@@ -5886,7 +5886,7 @@
       "source_file": "raspberry_module/npksensor.py",
       "source_location": "L15",
       "id": "raspberry_module_npksensor_calculate_crc",
-      "community": 35,
+      "community": 36,
       "norm_label": "calculate_crc()"
     },
     {
@@ -5895,7 +5895,7 @@
       "source_file": "raspberry_module/npksensor.py",
       "source_location": "L34",
       "id": "raspberry_module_npksensor_get_nutrient_status",
-      "community": 35,
+      "community": 36,
       "norm_label": "get_nutrient_status()"
     },
     {
@@ -5904,7 +5904,7 @@
       "source_file": "raspberry_module/npksensor.py",
       "source_location": "L43",
       "id": "raspberry_module_npksensor_main",
-      "community": 35,
+      "community": 36,
       "norm_label": "main()"
     },
     {
@@ -5913,7 +5913,7 @@
       "source_file": "raspberry_module/npksensor.py",
       "source_location": "L35",
       "id": "raspberry_module_npksensor_rationale_35",
-      "community": 35,
+      "community": 36,
       "norm_label": "get nutrient status based on value"
     },
     {
@@ -5940,7 +5940,7 @@
       "source_file": "raspberry_module/rainsensor.py",
       "source_location": "L1",
       "id": "raspberry_module_rainsensor_py",
-      "community": 52,
+      "community": 53,
       "norm_label": "rainsensor.py"
     },
     {
@@ -5949,7 +5949,7 @@
       "source_file": "raspberry_module/rainsensor.py",
       "source_location": "L43",
       "id": "raspberry_module_rainsensor_interpret_rain_level",
-      "community": 52,
+      "community": 53,
       "norm_label": "interpret_rain_level()"
     },
     {
@@ -5958,7 +5958,7 @@
       "source_file": "raspberry_module/rainsensor.py",
       "source_location": "L44",
       "id": "raspberry_module_rainsensor_rationale_44",
-      "community": 52,
+      "community": 53,
       "norm_label": "interpret adc reading into rainfall intensity categories."
     },
     {
@@ -6381,7 +6381,7 @@
       "source_file": "raspberry_module/setup_pi_config.py",
       "source_location": "L1",
       "id": "raspberry_module_setup_pi_config_py",
-      "community": 41,
+      "community": 42,
       "norm_label": "setup_pi_config.py"
     },
     {
@@ -6390,7 +6390,7 @@
       "source_file": "raspberry_module/setup_pi_config.py",
       "source_location": "L37",
       "id": "raspberry_module_setup_pi_config_setup_pi_config",
-      "community": 41,
+      "community": 42,
       "norm_label": "setup_pi_config()"
     },
     {
@@ -6399,7 +6399,7 @@
       "source_file": "raspberry_module/setup_pi_config.py",
       "source_location": "L1",
       "id": "raspberry_module_setup_pi_config_rationale_1",
-      "community": 41,
+      "community": 42,
       "norm_label": "setup script: create piconfigs collection in firestore ========================"
     },
     {
@@ -6408,7 +6408,7 @@
       "source_file": "raspberry_module/setup_pi_config.py",
       "source_location": "L38",
       "id": "raspberry_module_setup_pi_config_rationale_38",
-      "community": 41,
+      "community": 42,
       "norm_label": "create piconfigs document in firestore"
     },
     {
@@ -6417,7 +6417,7 @@
       "source_file": "scratch/analyze_dates.py",
       "source_location": "L1",
       "id": "scratch_analyze_dates_py",
-      "community": 94,
+      "community": 97,
       "norm_label": "analyze_dates.py"
     },
     {
@@ -6426,8 +6426,197 @@
       "source_file": "scratch/check_col_counts.py",
       "source_location": "L1",
       "id": "scratch_check_col_counts_py",
-      "community": 95,
+      "community": 98,
       "norm_label": "check_col_counts.py"
+    },
+    {
+      "label": "check_data_distribution.py",
+      "file_type": "code",
+      "source_file": "scratch/check_data_distribution.py",
+      "source_location": "L1",
+      "id": "scratch_check_data_distribution_py",
+      "community": 68,
+      "norm_label": "check_data_distribution.py"
+    },
+    {
+      "label": "check_distribution()",
+      "file_type": "code",
+      "source_file": "scratch/check_data_distribution.py",
+      "source_location": "L5",
+      "id": "scratch_check_data_distribution_check_distribution",
+      "community": 68,
+      "norm_label": "check_distribution()"
+    },
+    {
+      "label": "count_docs.py",
+      "file_type": "code",
+      "source_file": "scratch/count_docs.py",
+      "source_location": "L1",
+      "id": "scratch_count_docs_py",
+      "community": 69,
+      "norm_label": "count_docs.py"
+    },
+    {
+      "label": "count_docs()",
+      "file_type": "code",
+      "source_file": "scratch/count_docs.py",
+      "source_location": "L5",
+      "id": "scratch_count_docs_count_docs",
+      "community": 69,
+      "norm_label": "count_docs()"
+    },
+    {
+      "label": "verify_migration_data.py",
+      "file_type": "code",
+      "source_file": "scratch/verify_migration_data.py",
+      "source_location": "L1",
+      "id": "scratch_verify_migration_data_py",
+      "community": 70,
+      "norm_label": "verify_migration_data.py"
+    },
+    {
+      "label": "verify_sas_migration()",
+      "file_type": "code",
+      "source_file": "scratch/verify_migration_data.py",
+      "source_location": "L5",
+      "id": "scratch_verify_migration_data_verify_sas_migration",
+      "community": 70,
+      "norm_label": "verify_sas_migration()"
+    },
+    {
+      "label": "Handles uploading historical CSV data directly into Cloud Firestore",
+      "file_type": "rationale",
+      "source_file": "firebase_csv_uploader.py",
+      "source_location": "L23",
+      "community": 16,
+      "norm_label": "handles uploading historical csv data directly into cloud firestore",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_23"
+    },
+    {
+      "label": "Initialize Firebase Firestore connection",
+      "file_type": "rationale",
+      "source_file": "firebase_csv_uploader.py",
+      "source_location": "L28",
+      "community": 16,
+      "norm_label": "initialize firebase firestore connection",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_28"
+    },
+    {
+      "label": "Upload CSV data to Firestore using batched writes.         Firestore supports a",
+      "file_type": "rationale",
+      "source_file": "firebase_csv_uploader.py",
+      "source_location": "L45",
+      "community": 16,
+      "norm_label": "upload csv data to firestore using batched writes.         firestore supports a",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_45"
+    },
+    {
+      "label": "cleanup_and_reupload_firestore.py",
+      "file_type": "code",
+      "source_file": "cleanup_and_reupload_firestore.py",
+      "source_location": "L1",
+      "community": 22,
+      "norm_label": "cleanup_and_reupload_firestore.py",
+      "id": "cleanup_and_reupload_firestore_py"
+    },
+    {
+      "label": "upload_amaranthus_3rd_datasets.py",
+      "file_type": "code",
+      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_location": "L1",
+      "community": 27,
+      "norm_label": "upload_amaranthus_3rd_datasets.py",
+      "id": "upload_amaranthus_3rd_datasets_py"
+    },
+    {
+      "label": "upload_amaranthus_correct.py",
+      "file_type": "code",
+      "source_file": "upload_amaranthus_correct.py",
+      "source_location": "L1",
+      "community": 23,
+      "norm_label": "upload_amaranthus_correct.py",
+      "id": "upload_amaranthus_correct_py"
+    },
+    {
+      "label": "upload_amaranthus_CORRECT_INDEX.py",
+      "file_type": "code",
+      "source_file": "upload_amaranthus_CORRECT_INDEX.py",
+      "source_location": "L1",
+      "community": 38,
+      "norm_label": "upload_amaranthus_correct_index.py",
+      "id": "upload_amaranthus_correct_index_py"
+    },
+    {
+      "label": "upload_amaranthus_final.py",
+      "file_type": "code",
+      "source_file": "upload_amaranthus_final.py",
+      "source_location": "L1",
+      "community": 43,
+      "norm_label": "upload_amaranthus_final.py",
+      "id": "upload_amaranthus_final_py"
+    },
+    {
+      "label": "upload_amaranthus_FINAL_FIX.py",
+      "file_type": "code",
+      "source_file": "upload_amaranthus_FINAL_FIX.py",
+      "source_location": "L1",
+      "community": 44,
+      "norm_label": "upload_amaranthus_final_fix.py",
+      "id": "upload_amaranthus_final_fix_py"
+    },
+    {
+      "label": "upload_amaranthus_fixed.py",
+      "file_type": "code",
+      "source_file": "upload_amaranthus_fixed.py",
+      "source_location": "L1",
+      "community": 28,
+      "norm_label": "upload_amaranthus_fixed.py",
+      "id": "upload_amaranthus_fixed_py"
+    },
+    {
+      "label": "upload_amaranthus_realigned.py",
+      "file_type": "code",
+      "source_file": "upload_amaranthus_realigned.py",
+      "source_location": "L1",
+      "community": 24,
+      "norm_label": "upload_amaranthus_realigned.py",
+      "id": "upload_amaranthus_realigned_py"
+    },
+    {
+      "label": "upload_amaranthus_SOLUTION.py",
+      "file_type": "code",
+      "source_file": "upload_amaranthus_SOLUTION.py",
+      "source_location": "L1",
+      "community": 33,
+      "norm_label": "upload_amaranthus_solution.py",
+      "id": "upload_amaranthus_solution_py"
+    },
+    {
+      "label": "upload_amaranthus_to_firestore.py",
+      "file_type": "code",
+      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_location": "L1",
+      "community": 29,
+      "norm_label": "upload_amaranthus_to_firestore.py",
+      "id": "upload_amaranthus_to_firestore_py"
+    },
+    {
+      "label": "upload_knowledge_base_to_firestore.py",
+      "file_type": "code",
+      "source_file": "upload_knowledge_base_to_firestore.py",
+      "source_location": "L1",
+      "community": 47,
+      "norm_label": "upload_knowledge_base_to_firestore.py",
+      "id": "upload_knowledge_base_to_firestore_py"
+    },
+    {
+      "label": "upload_sensor_data_to_firestore.py",
+      "file_type": "code",
+      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_location": "L1",
+      "community": 30,
+      "norm_label": "upload_sensor_data_to_firestore.py",
+      "id": "upload_sensor_data_to_firestore_py"
     }
   ],
   "links": [
@@ -6471,88 +6660,6 @@
       "confidence_score": 1.0,
       "source": "check_npk_logic_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_check_npk_logic_check_npk_logic"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L15",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "cleanup_and_reupload_firestore_py",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_delete_all_sensor_readings"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L47",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "cleanup_and_reupload_firestore_py",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_upload_corrected_data"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L173",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "cleanup_and_reupload_firestore_py",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_main"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_1",
-      "target": "cleanup_and_reupload_firestore_py"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L194",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_main",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_delete_all_sensor_readings"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L16",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_16",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_delete_all_sensor_readings"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L198",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_main",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_upload_corrected_data"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "cleanup_and_reupload_firestore.py",
-      "source_location": "L48",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_48",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_upload_corrected_data"
     },
     {
       "relation": "contains",
@@ -6648,6 +6755,16 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "firebase_csv_uploader.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_24",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_firestoredatauploader"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "firebase_csv_uploader.py",
       "source_location": "L23",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -6658,11 +6775,31 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "firebase_csv_uploader.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_29",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_firestoredatauploader_init"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "firebase_csv_uploader.py",
       "source_location": "L28",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_28",
       "target": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_firestoredatauploader_init"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "firebase_csv_uploader.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_rationale_46",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_firebase_csv_uploader_firestoredatauploader_upload_with_batch_processing"
     },
     {
       "relation": "rationale_for",
@@ -6931,41 +7068,163 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_delete_all_sensor_readings"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_upload_corrected_data"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L173",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_main"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/cleanup_and_reupload_firestore.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_1",
+      "target": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_py"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "cleanup_and_reupload_firestore.py",
+      "source_location": "L194",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_main",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_delete_all_sensor_readings"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "cleanup_and_reupload_firestore.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_16",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_delete_all_sensor_readings"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "cleanup_and_reupload_firestore.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cleanup_and_reupload_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_delete_all_sensor_readings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "cleanup_and_reupload_firestore.py",
+      "source_location": "L198",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_main",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_upload_corrected_data"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "cleanup_and_reupload_firestore.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_48",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_upload_corrected_data"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "cleanup_and_reupload_firestore.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cleanup_and_reupload_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_upload_corrected_data"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "cleanup_and_reupload_firestore.py",
+      "source_location": "L173",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "cleanup_and_reupload_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_main"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "cleanup_and_reupload_firestore.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_1",
+      "target": "cleanup_and_reupload_firestore_py"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L30",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "upload_amaranthus_3rd_datasets_py",
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_locate_service_account"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L39",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "upload_amaranthus_3rd_datasets_py",
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_parse_float_safe"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L48",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "upload_amaranthus_3rd_datasets_py",
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_upload_csv_file"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L160",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "upload_amaranthus_3rd_datasets_py",
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_main"
     },
     {
@@ -6980,6 +7239,16 @@
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_locate_service_account"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "upload_amaranthus_3rd_datasets_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_locate_service_account"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -6988,6 +7257,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_upload_csv_file",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_parse_float_safe"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "upload_amaranthus_3rd_datasets_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_parse_float_safe"
     },
     {
@@ -7014,12 +7293,114 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "upload_amaranthus_3rd_datasets_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_upload_csv_file"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_3rd_datasets.py",
+      "source_location": "L160",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "upload_amaranthus_3rd_datasets_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_correct.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_float"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_correct.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_string"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_correct.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_upload_correct_data"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_correct.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_rationale_1",
+      "target": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_py"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_correct.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_upload_correct_data",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_float"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_correct.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_rationale_17",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_float"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "upload_amaranthus_correct.py",
       "source_location": "L16",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "upload_amaranthus_correct_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_float"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_correct.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_upload_correct_data",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_string"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_correct.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_rationale_26",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_string"
     },
     {
       "relation": "contains",
@@ -7052,46 +7433,24 @@
       "target": "upload_amaranthus_correct_py"
     },
     {
-      "relation": "calls",
-      "context": "call",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_correct.py",
-      "source_location": "L96",
+      "source_file": "archive/upload_amaranthus_CORRECT_INDEX.py",
+      "source_location": "L71",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_upload_correct_data",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_float"
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_index_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_index_parse_float_safe"
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_correct.py",
-      "source_location": "L17",
+      "source_file": "upload_amaranthus_CORRECT_INDEX.py",
+      "source_location": "L72",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_rationale_17",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_float"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_correct.py",
-      "source_location": "L101",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_upload_correct_data",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_string"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_correct.py",
-      "source_location": "L26",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_rationale_26",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_parse_string"
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_index_rationale_72",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_index_parse_float_safe"
     },
     {
       "relation": "contains",
@@ -7104,14 +7463,24 @@
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_index_parse_float_safe"
     },
     {
-      "relation": "rationale_for",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_CORRECT_INDEX.py",
-      "source_location": "L72",
+      "source_file": "archive/upload_amaranthus_final.py",
+      "source_location": "L16",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_index_rationale_72",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_correct_index_parse_float_safe"
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_upload_with_correct_mapping"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_final.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_rationale_1",
+      "target": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_py"
     },
     {
       "relation": "contains",
@@ -7136,6 +7505,26 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_FINAL_FIX.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_fix_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_fix_upload_data"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_FINAL_FIX.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_fix_rationale_1",
+      "target": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_fix_py"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "upload_amaranthus_FINAL_FIX.py",
       "source_location": "L16",
       "weight": 1.0,
@@ -7156,32 +7545,32 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_fixed.py",
+      "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L16",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "upload_amaranthus_fixed_py",
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_parse_value"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_fixed.py",
+      "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L25",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "upload_amaranthus_fixed_py",
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_upload_sensor_data_to_firestore"
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_fixed.py",
+      "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_rationale_1",
-      "target": "upload_amaranthus_fixed_py"
+      "target": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_py"
     },
     {
       "relation": "calls",
@@ -7205,6 +7594,16 @@
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_parse_value"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_fixed.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "upload_amaranthus_fixed_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_parse_value"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "upload_amaranthus_fixed.py",
@@ -7217,12 +7616,114 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_fixed.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "upload_amaranthus_fixed_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_upload_sensor_data_to_firestore"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_fixed.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_rationale_1",
+      "target": "upload_amaranthus_fixed_py"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_realigned.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_float"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_realigned.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_string"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_realigned.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_upload_amaranthus_data"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_realigned.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_rationale_1",
+      "target": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_py"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_realigned.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_upload_amaranthus_data",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_float"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_realigned.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_rationale_30",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_float"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "upload_amaranthus_realigned.py",
       "source_location": "L29",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "upload_amaranthus_realigned_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_float"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_realigned.py",
+      "source_location": "L139",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_upload_amaranthus_data",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_string"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_realigned.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_rationale_39",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_string"
     },
     {
       "relation": "contains",
@@ -7255,46 +7756,45 @@
       "target": "upload_amaranthus_realigned_py"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_SOLUTION.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_locate_service_account"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_SOLUTION.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_parse_float_safe"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_amaranthus_SOLUTION.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_main"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_realigned.py",
-      "source_location": "L134",
+      "source_file": "upload_amaranthus_SOLUTION.py",
+      "source_location": "L50",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_upload_amaranthus_data",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_float"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_realigned.py",
-      "source_location": "L30",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_rationale_30",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_float"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_realigned.py",
-      "source_location": "L139",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_upload_amaranthus_data",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_string"
-    },
-    {
-      "relation": "rationale_for",
-      "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_realigned.py",
-      "source_location": "L39",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_rationale_39",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_realigned_safe_string"
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_main",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_locate_service_account"
     },
     {
       "relation": "contains",
@@ -7305,6 +7805,17 @@
       "confidence_score": 1.0,
       "source": "upload_amaranthus_solution_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_locate_service_account"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_SOLUTION.py",
+      "source_location": "L130",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_main",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_parse_float_safe"
     },
     {
       "relation": "contains",
@@ -7327,56 +7838,34 @@
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_main"
     },
     {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_SOLUTION.py",
-      "source_location": "L50",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_main",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_locate_service_account"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_SOLUTION.py",
-      "source_location": "L130",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_main",
-      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_solution_parse_float_safe"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L16",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "upload_amaranthus_to_firestore_py",
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_parse_value"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L25",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "upload_amaranthus_to_firestore_py",
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_upload_sensor_data_to_firestore"
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_rationale_1",
-      "target": "upload_amaranthus_to_firestore_py"
+      "target": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_py"
     },
     {
       "relation": "calls",
@@ -7400,6 +7889,16 @@
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_parse_value"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "upload_amaranthus_to_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_parse_value"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "upload_amaranthus_to_firestore.py",
@@ -7408,6 +7907,36 @@
       "confidence_score": 1.0,
       "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_rationale_26",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_upload_sensor_data_to_firestore"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "upload_amaranthus_to_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_upload_sensor_data_to_firestore"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_amaranthus_to_firestore.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_rationale_1",
+      "target": "upload_amaranthus_to_firestore_py"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "archive/upload_knowledge_base_to_firestore.py",
+      "source_location": "L197",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_knowledge_base_to_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_knowledge_base_to_firestore_main"
     },
     {
       "relation": "contains",
@@ -7422,32 +7951,32 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L16",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "upload_sensor_data_to_firestore_py",
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_parse_value"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L27",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "upload_sensor_data_to_firestore_py",
+      "source": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_py",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_upload_sensor_data_to_firestore"
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_rationale_1",
-      "target": "upload_sensor_data_to_firestore_py"
+      "target": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_py"
     },
     {
       "relation": "calls",
@@ -7471,6 +8000,16 @@
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_parse_value"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "upload_sensor_data_to_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_parse_value"
+    },
+    {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "upload_sensor_data_to_firestore.py",
@@ -7479,6 +8018,26 @@
       "confidence_score": 1.0,
       "source": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_rationale_28",
       "target": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_upload_sensor_data_to_firestore"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "upload_sensor_data_to_firestore_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_upload_sensor_data_to_firestore"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "upload_sensor_data_to_firestore.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_rationale_1",
+      "target": "upload_sensor_data_to_firestore_py"
     },
     {
       "relation": "contains",
@@ -16673,8 +17232,38 @@
       "confidence_score": 1.0,
       "source": "raspberry_module_setup_pi_config_rationale_38",
       "target": "raspberry_module_setup_pi_config_setup_pi_config"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scratch/check_data_distribution.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scratch_check_data_distribution_py",
+      "target": "scratch_check_data_distribution_check_distribution"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scratch/count_docs.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scratch_count_docs_py",
+      "target": "scratch_count_docs_count_docs"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "scratch/verify_migration_data.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scratch_verify_migration_data_py",
+      "target": "scratch_verify_migration_data_verify_sas_migration"
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "8e6b2e672ea71d9057dc681516ead68e2d6796d0"
+  "built_at_commit": "f481e87919ba329b85064fea35bc96ba7c04a6b7"
 }

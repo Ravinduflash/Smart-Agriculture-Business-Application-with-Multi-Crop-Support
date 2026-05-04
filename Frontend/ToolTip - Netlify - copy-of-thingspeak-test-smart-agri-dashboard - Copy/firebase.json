@@ -1,7 +1,6 @@
 {
   "firestore": {
-    "database": "sasapp",
-    "location": "nam5",
+    "database": "(default)",
     "rules": "firestore.rules",
     "indexes": "firestore.indexes.json"
   }

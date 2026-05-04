@@ -1,0 +1,16 @@
+{
+  "functions": [
+    {
+      "source": ".",
+      "runtime": "python311",
+      "codebase": "default",
+      "ignore": [
+        "venv",
+        ".venv",
+        "__pycache__",
+        ".env.yaml.template",
+        "README.md"
+      ]
+    }
+  ]
+}

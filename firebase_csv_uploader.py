@@ -14,6 +14,7 @@ import pandas as pd
 from datetime import datetime
 import logging
 import math
+import time
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
@@ -78,6 +79,9 @@ class FirestoreDataUploader:
                 # Commit the batch
                 batch.commit()
                 logger.info(f"✓ Uploaded batch {i//batch_size + 1} ({len(batch_data)} records)")
+                
+                # Small delay to avoid rate limiting
+                time.sleep(1)
             
             logger.info(f"✓ Success! All {total_records} records uploaded to Firestore collection '{collection_name}'.")
             return True
