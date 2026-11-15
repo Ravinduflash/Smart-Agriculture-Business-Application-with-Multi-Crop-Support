@@ -104,7 +104,7 @@ def main():
 
     # CONFIGURATION
     CRED_PATH = 'serviceAccountKey.json'
-    PROJECT_ID = 'sas-web-app-e7cc5'
+    PROJECT_ID = 'gen-lang-client-0092156800'
     COLLECTION = 'sensorReadings'
     
     # Dataset Registry

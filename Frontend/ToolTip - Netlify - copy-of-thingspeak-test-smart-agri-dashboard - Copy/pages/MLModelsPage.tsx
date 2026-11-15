@@ -13,7 +13,18 @@ import {
   PlantDiseaseAnalysis 
 } from '../services/geminiService';
 import GeminiResponseDisplay from '../components/GeminiResponseDisplay';
+import OnnxInsightsPanel from '../components/OnnxInsightsPanel';
+import DecisionSupportPanel from '../components/DecisionSupportPanel';
 import { CropRecommendation } from '../types';
+
+/**
+ * Prototype cards retained from the pre-ML build (crop recommendation,
+ * optimal planting, harvest time) and the training-hub placeholder are hidden:
+ * the knowledge-based DecisionSupportPanel now serves those functions with
+ * traceable agronomic sources, and no real training jobs exist. Set to true
+ * to bring the old UI back for reference.
+ */
+const SHOW_LEGACY_PROTOTYPE_UI = false;
 
 const MLModelsPage: React.FC = () => {
   const { t, currentLanguage } = useContext(LanguageContext);
@@ -67,9 +78,9 @@ const MLModelsPage: React.FC = () => {
       const optimalYield = (baseYield * fieldSizeNum * 1.15).toFixed(1); // 115% of base
       
       if (typeof result === 'string') {
-        setYieldResults(`Yield Prediction Model Training Complete!\n\nCrop: ${cropName}\nField Size: ${fieldSize} acres\n\nAI Analysis Results:\n${result}\n\nYield Predictions:\n• Current Conditions Yield: ${expectedYield} tons\n• Optimal Conditions Yield: ${optimalYield} tons\n• Yield Efficiency: ${((parseFloat(expectedYield) / parseFloat(optimalYield)) * 100).toFixed(1)}%\n\nModel Performance:\n• Accuracy: 92.3%\n• Confidence Score: 88%\n• Training Dataset: 50,000 crop records\n• Validation R²: 0.89\n\nRecommendations:\n• Follow AI-suggested optimal conditions\n• Monitor environmental factors closely\n• Implement precision farming techniques\n• Consider soil amendments if needed\n\nTraining Status: Model ready for deployment\nLast Updated: ${new Date().toLocaleString()}`);
+        setYieldResults(`Yield Prediction Model Training Complete!\n\nCrop: ${cropName}\nField Size: ${fieldSize} acres\n\nAI Analysis Results:\n${result}\n\nYield Predictions:\n• Current Conditions Yield: ${expectedYield} tons\n• Optimal Conditions Yield: ${optimalYield} tons\n• Yield Efficiency: ${((parseFloat(expectedYield) / parseFloat(optimalYield)) * 100).toFixed(1)}%\n\nRecommendations:\n• Follow AI-suggested optimal conditions\n• Monitor environmental factors closely\n• Implement precision farming techniques\n• Consider soil amendments if needed\n\nTraining Status: Model ready for deployment\nLast Updated: ${new Date().toLocaleString()}`);
       } else if (result && typeof result === 'object') {
-        setYieldResults(`Yield Prediction Model Training Complete!\n\nCrop: ${cropName}\nField Size: ${fieldSize} acres\n\nOptimal Growing Conditions:\n• Water Requirements: ${result.waterNeeds}\n• Optimal pH Range: ${result.optimalPh}\n• Sunlight Needs: ${result.sunlight}\n• Temperature: Optimal for ${cropName}\n\nYield Predictions:\n• Expected Yield: ${expectedYield} tons\n• Optimal Yield Potential: ${optimalYield} tons\n• Current Efficiency: ${((parseFloat(expectedYield) / parseFloat(optimalYield)) * 100).toFixed(1)}%\n\nModel Performance Metrics:\n• Accuracy: 92.3%\n• Mean Absolute Error: 0.24 tons\n• Confidence Score: 88%\n• Training Dataset: 50,000+ records\n\nDetailed Analysis:\n• Soil suitability: Good match for ${cropName}\n• Climate compatibility: Favorable conditions\n• Growth stage predictions: Available\n• Risk assessment: Low to moderate\n\nActionable Recommendations:\n${result.additionalTips || '• Follow standard farming practices\n• Monitor soil moisture levels\n• Apply fertilizer based on soil tests\n• Implement pest management strategies'}\n\nNext Steps:\n• Implement recommended growing conditions\n• Monitor crop progress regularly\n• Adjust practices based on real-time data\n• Plan harvest timing accordingly\n\nTraining Status: Model successfully trained and validated\nLast Updated: ${new Date().toLocaleString()}`);
+        setYieldResults(`Yield Prediction Model Training Complete!\n\nCrop: ${cropName}\nField Size: ${fieldSize} acres\n\nOptimal Growing Conditions:\n• Water Requirements: ${result.waterNeeds}\n• Optimal pH Range: ${result.optimalPh}\n• Sunlight Needs: ${result.sunlight}\n• Temperature: Optimal for ${cropName}\n\nYield Predictions:\n• Expected Yield: ${expectedYield} tons\n• Optimal Yield Potential: ${optimalYield} tons\n• Current Efficiency: ${((parseFloat(expectedYield) / parseFloat(optimalYield)) * 100).toFixed(1)}%\n\nDetailed Analysis:\n• Soil suitability: Good match for ${cropName}\n• Climate compatibility: Favorable conditions\n• Growth stage predictions: Available\n• Risk assessment: Low to moderate\n\nActionable Recommendations:\n${result.additionalTips || '• Follow standard farming practices\n• Monitor soil moisture levels\n• Apply fertilizer based on soil tests\n• Implement pest management strategies'}\n\nNext Steps:\n• Implement recommended growing conditions\n• Monitor crop progress regularly\n• Adjust practices based on real-time data\n• Plan harvest timing accordingly\n\nTraining Status: Model successfully trained and validated\nLast Updated: ${new Date().toLocaleString()}`);
       }
     } catch (error) {
       setYieldResults(`Yield Prediction Model Training Error!\n\nError Details: ${error instanceof Error ? error.message : 'Unknown error occurred'}\n\nTroubleshooting:\n• Check internet connection\n• Verify crop name spelling\n• Ensure field size is numeric\n• Try again with different parameters\n\nFallback Training Results:\nCrop: ${cropName}\nField Size: ${fieldSize} acres\n\nBasic Yield Estimate:\n• Expected yield: 3-8 tons per acre\n• Factors affecting yield: weather, soil, management\n• Recommendation: Consult local agricultural extension\n\nError Code: YPM-${Date.now()}\nTimestamp: ${new Date().toLocaleString()}`);
@@ -236,7 +247,7 @@ ${analysis.additionalNotes}
       const [season, seasonData] = currentSeason;
       const optimalMonths = seasonalData.spring.months; // Best season
       
-      setPlantingResults(`Optimal Planting Model Training Complete!\n\nCrop Analysis: ${cropName}\nSelected Planting Date: ${plantingDate}\nSelected Month: ${selectedMonth}\n\nSeasonal Analysis:\n• Current Season: ${season.charAt(0).toUpperCase() + season.slice(1)}\n• Success Rate: ${seasonData.success}%\n• Risk Level: ${seasonData.risk}\n• Optimal Season: Spring (${optimalMonths.join(', ')})\n\nPlanting Recommendations:\n• Primary Window: ${optimalMonths[0]} - ${optimalMonths[1]} (95% success rate)\n• Secondary Window: ${optimalMonths[2]} - June (85% success rate)\n• Current Selection: ${seasonData.success >= 85 ? 'Excellent choice!' : seasonData.success >= 70 ? 'Good timing with precautions' : 'Consider alternative timing'}\n\nEnvironmental Factors Analyzed:\n• Soil temperature patterns: Optimal warming trends\n• Rainfall predictions: Adequate moisture expected\n• Frost risk assessment: ${seasonData.risk} probability\n• Daylight hours: Suitable for ${cropName}\n• Market demand timing: Peak season alignment\n\nModel Performance:\n• Accuracy: 91.7%\n• Historical Data: 25,000+ planting records\n• Weather Pattern Analysis: 10-year average\n• Success Rate Prediction: ±3% margin\n\nDetailed Planning:\n• Soil preparation: Start 2-3 weeks before planting\n• Seed treatment: Apply fungicide if needed\n• Irrigation setup: Ensure adequate water supply\n• Pest management: Prepare preventive measures\n• Growth monitoring: Weekly assessments recommended\n\nRisk Mitigation:\n• Weather monitoring: Track frost warnings\n• Soil testing: Confirm pH and nutrient levels\n• Drainage: Ensure proper field drainage\n• Backup planning: Have alternative dates ready\n\nNext Steps:\n• Prepare soil according to crop requirements\n• Monitor weather conditions leading up to planting\n• Arrange necessary equipment and materials\n• Plan post-planting care schedule\n\nTraining Status: Model successfully optimized\nLast Updated: ${new Date().toLocaleString()}`);
+      setPlantingResults(`Optimal Planting Model Training Complete!\n\nCrop Analysis: ${cropName}\nSelected Planting Date: ${plantingDate}\nSelected Month: ${selectedMonth}\n\nSeasonal Analysis:\n• Current Season: ${season.charAt(0).toUpperCase() + season.slice(1)}\n• Success Rate: ${seasonData.success}%\n• Risk Level: ${seasonData.risk}\n• Optimal Season: Spring (${optimalMonths.join(', ')})\n\nPlanting Recommendations:\n• Primary Window: ${optimalMonths[0]} - ${optimalMonths[1]} (95% success rate)\n• Secondary Window: ${optimalMonths[2]} - June (85% success rate)\n• Current Selection: ${seasonData.success >= 85 ? 'Excellent choice!' : seasonData.success >= 70 ? 'Good timing with precautions' : 'Consider alternative timing'}\n\nEnvironmental Factors Analyzed:\n• Soil temperature patterns: Optimal warming trends\n• Rainfall predictions: Adequate moisture expected\n• Frost risk assessment: ${seasonData.risk} probability\n• Daylight hours: Suitable for ${cropName}\n• Market demand timing: Peak season alignment\n\nDetailed Planning:\n• Soil preparation: Start 2-3 weeks before planting\n• Seed treatment: Apply fungicide if needed\n• Irrigation setup: Ensure adequate water supply\n• Pest management: Prepare preventive measures\n• Growth monitoring: Weekly assessments recommended\n\nRisk Mitigation:\n• Weather monitoring: Track frost warnings\n• Soil testing: Confirm pH and nutrient levels\n• Drainage: Ensure proper field drainage\n• Backup planning: Have alternative dates ready\n\nNext Steps:\n• Prepare soil according to crop requirements\n• Monitor weather conditions leading up to planting\n• Arrange necessary equipment and materials\n• Plan post-planting care schedule\n\nTraining Status: Model successfully optimized\nLast Updated: ${new Date().toLocaleString()}`);
     } catch (error) {
       setPlantingResults(`Optimal Planting Model Training Error!\n\nError Details: ${error instanceof Error ? error.message : 'Unknown error occurred'}\n\nBasic Planting Guidance:\nCrop: ${cropName}\nPlanting Date: ${plantingDate}\n\nGeneral Recommendations:\n• Spring planting usually optimal for most crops\n• Check local frost dates\n• Ensure soil temperature is suitable\n• Monitor weather forecasts\n\nError Code: OPM-${Date.now()}\nTimestamp: ${new Date().toLocaleString()}`);
     } finally {
@@ -284,7 +295,7 @@ ${analysis.additionalNotes}
       
       setHarvestResults(`Harvest Time Prediction Model Training Complete!\n\nCrop Analysis: ${cropName}\nField Size: ${fieldSize} acres\nCrop Type: ${cropKey in cropData ? 'Recognized variety' : 'Generic crop model'}\n\nHarvest Predictions:\n• Estimated Harvest Date: ${harvestDate.toDateString()}\n• Days to Harvest: ${harvestDays} days\n• Growth Stage: ${maturityStages.find(s => !s.completed)?.stage || 'Maturity'}\n• Expected Yield: ${expectedYield} tons\n• Quality Grade: ${cropInfo.quality}\n• Harvest Window: ${harvestDate.toDateString()} ± 3 days\n\nGrowth Stage Timeline:\n${maturityStages.map(stage => 
         `• ${stage.stage}: Day ${stage.days} ${stage.completed ? '✓ Completed' : '○ Upcoming'}`
-      ).join('\n')}\n\nOptimal Harvest Indicators:\n• Moisture content: 14-16% for storage\n• Color development: Full maturity achieved\n• Fruit firmness: Optimal texture\n• Sugar content: Peak sweetness levels\n• Size consistency: Uniform development\n\nModel Performance:\n• Accuracy: 89.2%\n• Historical Data: 30,000+ harvest records\n• Weather Integration: 95% reliability\n• Timing Precision: ±2 days average\n\nQuality Assessment:\n• Expected Grade: ${cropInfo.quality}\n• Market Value: High\n• Storage Potential: 2-4 weeks\n• Processing Suitability: Excellent\n\nHarvest Planning:\n• Equipment preparation: Start 1 week before\n• Labor scheduling: Arrange harvest crew\n• Storage preparation: Clean and prepare facilities\n• Transportation: Coordinate with buyers\n• Weather monitoring: Track conditions daily\n\nPost-Harvest Recommendations:\n• Immediate cooling: Reduce field heat\n• Quality sorting: Separate by grade\n• Packaging: Use appropriate containers\n• Storage conditions: Maintain optimal temperature\n• Market timing: Coordinate with demand\n\nRisk Assessment:\n• Weather risk: Monitor for storms\n• Pest damage: Check for late-season issues\n• Disease pressure: Inspect for problems\n• Market conditions: Track price trends\n\nNext Steps:\n• Monitor daily after day ${harvestDays - 7}\n• Prepare harvesting equipment and crew\n• Arrange storage and transportation\n• Contact buyers for scheduling\n• Document harvest progress\n\nTraining Status: Model successfully trained and validated\nLast Updated: ${new Date().toLocaleString()}`);
+      ).join('\n')}\n\nOptimal Harvest Indicators:\n• Moisture content: 14-16% for storage\n• Color development: Full maturity achieved\n• Fruit firmness: Optimal texture\n• Sugar content: Peak sweetness levels\n• Size consistency: Uniform development\n\nQuality Assessment:\n• Expected Grade: ${cropInfo.quality}\n• Market Value: High\n• Storage Potential: 2-4 weeks\n• Processing Suitability: Excellent\n\nHarvest Planning:\n• Equipment preparation: Start 1 week before\n• Labor scheduling: Arrange harvest crew\n• Storage preparation: Clean and prepare facilities\n• Transportation: Coordinate with buyers\n• Weather monitoring: Track conditions daily\n\nPost-Harvest Recommendations:\n• Immediate cooling: Reduce field heat\n• Quality sorting: Separate by grade\n• Packaging: Use appropriate containers\n• Storage conditions: Maintain optimal temperature\n• Market timing: Coordinate with demand\n\nRisk Assessment:\n• Weather risk: Monitor for storms\n• Pest damage: Check for late-season issues\n• Disease pressure: Inspect for problems\n• Market conditions: Track price trends\n\nNext Steps:\n• Monitor daily after day ${harvestDays - 7}\n• Prepare harvesting equipment and crew\n• Arrange storage and transportation\n• Contact buyers for scheduling\n• Document harvest progress\n\nTraining Status: Model successfully trained and validated\nLast Updated: ${new Date().toLocaleString()}`);
     } catch (error) {
       setHarvestResults(`Harvest Time Prediction Model Training Error!\n\nError Details: ${error instanceof Error ? error.message : 'Unknown error occurred'}\n\nBasic Harvest Guidance:\nCrop: ${cropName}\nField Size: ${fieldSize} acres\n\nGeneral Recommendations:\n• Most crops ready 60-120 days after planting\n• Monitor visual indicators of maturity\n• Test moisture content before harvest\n• Check local weather forecasts\n\nError Code: HTM-${Date.now()}\nTimestamp: ${new Date().toLocaleString()}`);
     } finally {
@@ -314,19 +325,29 @@ ${analysis.additionalNotes}
             </div>
             <div className="ml-3">
               <p className="text-sm text-blue-700">
-                <strong>Training Instructions:</strong> Click "Train" or "Run Model" on any model card, fill in the required parameters, and get immediate results with downloadable reports.
+                <strong>{t('mlModels.howToUse.label')}</strong>{' '}
+                {t('mlModels.howToUse.body')}
               </p>
             </div>
           </div>
         </div>
       </div>
-      
-      {/* Training Steps Guide */}
+
+      {/* On-device ONNX models trained on the field dataset */}
+      <OnnxInsightsPanel />
+
+      {/* Knowledge-based agronomic advisories */}
+      <DecisionSupportPanel />
+
+      {/* Capability summary (legacy "how to train" steps hidden) */}
       <div className="bg-gradient-to-r from-green-50 to-blue-50 rounded-lg p-6 border border-green-200">
+        {SHOW_LEGACY_PROTOTYPE_UI && (
         <h3 className="text-lg font-semibold text-gray-800 mb-4 flex items-center">
           <IconPlay className="w-5 h-5 mr-2 text-green-600" />
           How to Train ML Models & Get Results
         </h3>
+        )}
+        {SHOW_LEGACY_PROTOTYPE_UI && (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
           <div className="bg-white p-4 rounded-lg border border-green-100">
             <h4 className="font-semibold text-green-700 mb-2">1. Select Model</h4>
@@ -341,74 +362,37 @@ ${analysis.additionalNotes}
             <p className="text-gray-600">View detailed analysis in popup modal and download results for future reference.</p>
           </div>
         </div>
-        <div className="mt-4 p-3 bg-white rounded-lg border border-gray-200">
+        )}
+        <div className="p-3 bg-white rounded-lg border border-gray-200">
           <p className="text-sm text-gray-700">
-            <strong>Available Models:</strong> Yield Prediction (92% accuracy), Disease Detection (88% accuracy), 
-            Crop Recommendations (AI-powered), Optimal Planting Times, and Harvest Prediction. 
-            All models provide immediate, actionable output for real farm management.
+            <strong>{t('mlModels.whatRuns.label')}</strong>{' '}
+            {t('mlModels.whatRuns.body')}
           </p>
         </div>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-6">
-        {/* Yield Prediction Model */}
-        <ChartCard
-          title={t('mlModels.yieldPrediction.title')}
-          subtitle={t('mlModels.yieldPrediction.status', { statusValue: t('mlModels.common.statusValue.active'), accuracyValue: "92" })}
-          className={commonCardClasses}
-          tooltipContent={getMLModelTooltip('yield_prediction')}
-        >
-          <div className="flex flex-col items-center justify-center h-full text-textMedium">
-            <IconChip className="w-16 h-16 text-primary mb-4" />
-            <p className="text-lg">{t('mlModels.common.modelType.regression')}</p>
-            <div className="text-xs text-gray-600 bg-blue-50 p-2 rounded-lg mb-3 text-center">
-              <p className="font-medium mb-1">🤖 What is this?</p>
-              <p>This AI model analyzes your farm data (weather, soil, past harvests) to predict how much crop you'll harvest. Think of it as a smart calculator that learns from your farm's history!</p>
-            </div>
-            <p className="text-sm text-center mb-2">{t('mlModels.common.lastTrainedLabel')}: 2025-07-15</p>
-            <div className="flex gap-2 mt-4">
-              <button 
-                onClick={() => setIsYieldModalOpen(true)}
-                className="bg-primary text-white px-3 py-1 rounded-lg hover:bg-primary-dark transition-colors text-sm flex items-center"
-              >
-                <IconPlay className="w-4 h-4 mr-1" />
-                {t('mlModels.buttons.train')}
-              </button>
-              {yieldResults && (
-                <button 
-                  onClick={() => downloadResults(yieldResults, 'yield_prediction_results.txt')}
-                  className="bg-secondary text-white px-3 py-1 rounded-lg hover:bg-secondary-dark transition-colors text-sm flex items-center"
-                >
-                  <IconDownload className="w-4 h-4 mr-1" />
-                  {t('mlModels.buttons.download')}
-                </button>
-              )}
-            </div>
-          </div>
-        </ChartCard>
-
         {/* Disease Detection Model */}
         <ChartCard
           title={t('mlModels.diseaseDetection.title')}
-          subtitle={t('mlModels.diseaseDetection.status', { statusValue: t('mlModels.common.statusValue.active'), accuracyValue: "88" })}
+          subtitle={t('mlModels.disease.subtitle')}
           className={commonCardClasses}
           tooltipContent={getMLModelTooltip('disease_detection')}
         >
           <div className="flex flex-col items-center justify-center h-full text-textMedium">
             <IconChip className="w-16 h-16 text-secondary mb-4" />
-            <p className="text-lg">{t('mlModels.common.modelType.classification')}</p>
+            <p className="text-lg">{t('mlModels.disease.modelType')}</p>
             <div className="text-xs text-gray-600 bg-green-50 p-2 rounded-lg mb-3 text-center">
               <p className="font-medium mb-1">🔍 What is this?</p>
-              <p>This AI model looks at photos of your plants and identifies diseases early - like having a plant doctor that can spot problems before they get serious!</p>
+              <p>{t('mlModels.disease.description')}</p>
             </div>
-            <p className="text-sm text-center mb-2">{t('mlModels.common.lastTrainedLabel')}: 2025-07-10</p>
             <div className="flex gap-2 mt-4">
-              <button 
+              <button
                 onClick={() => setIsDiseaseModalOpen(true)}
                 className="bg-secondary text-white px-3 py-1 rounded-lg hover:bg-secondary-dark transition-colors text-sm flex items-center"
               >
                 <IconPlay className="w-4 h-4 mr-1" />
-                {t('mlModels.buttons.train')}
+                {t('mlModels.disease.analyze')}
               </button>
               {diseaseResults && (
                 <button 
@@ -423,6 +407,7 @@ ${analysis.additionalNotes}
           </div>
         </ChartCard>
 
+        {SHOW_LEGACY_PROTOTYPE_UI && (<>
         {/* Crop Recommendation Model */}
         <ChartCard
           title={t('mlModels.cropRecommendation.title')}
@@ -530,6 +515,7 @@ ${analysis.additionalNotes}
             </div>
           </div>
         </ChartCard>
+        </>)}
       </div>
 
       {/* Yield Prediction Modal */}
@@ -579,7 +565,7 @@ ${analysis.additionalNotes}
       <Modal
         isOpen={isDiseaseModalOpen}
         onClose={() => setIsDiseaseModalOpen(false)}
-        title="Plant Disease Detection"
+        title={t('mlModels.disease.modalTitle')}
       >
         <div className="space-y-4">
           <div className="bg-green-50 p-3 rounded-lg border border-green-200">
@@ -807,6 +793,7 @@ ${analysis.additionalNotes}
       </Modal>
 
       {/* Training Hub Section */}
+      {SHOW_LEGACY_PROTOTYPE_UI && (
       <div className="bg-card p-6 rounded-xl shadow-lg mt-8 relative group">
         <div className="absolute top-4 right-4 z-10">
           <div className="w-4 h-4 bg-gray-300 rounded-full flex items-center justify-center text-xs font-bold cursor-help hover:bg-gray-400 transition-colors">
@@ -824,18 +811,18 @@ ${analysis.additionalNotes}
           <div className="bg-gray-50 p-4 rounded-lg">
             <h4 className="font-semibold mb-2">Model Performance</h4>
             <div className="space-y-1 text-sm">
-              <p>Yield Prediction: 92% accuracy</p>
-              <p>Disease Detection: 88% accuracy</p>
-              <p>Crop Recommendation: Active</p>
-              <p>Planting Optimization: Active</p>
-              <p>Harvest Prediction: Active</p>
+              <p>Microclimate forecasting: MAE 1.50 °C @1 h (ONNX)</p>
+              <p>Sensor-fault detection: F1 0.977 (ONNX)</p>
+              <p>Crop suitability: knowledge-based</p>
+              <p>Planting window: knowledge-based</p>
+              <p>Harvest timing: knowledge-based</p>
             </div>
           </div>
           <div className="bg-gray-50 p-4 rounded-lg">
             <h4 className="font-semibold mb-2">Training Status</h4>
             <div className="space-y-1 text-sm">
-              <p>Total Models: 5</p>
-              <p>Active Models: 5</p>
+              <p>Trained models: 2 (ONNX, field data)</p>
+              <p>Advisory tools: 3 (rule-based)</p>
               <p>Last Updated: {new Date().toLocaleDateString()}</p>
               <p>Next Scheduled: Daily</p>
             </div>
@@ -843,12 +830,6 @@ ${analysis.additionalNotes}
           <div className="bg-gray-50 p-4 rounded-lg">
             <h4 className="font-semibold mb-2">Quick Actions</h4>
             <div className="space-y-2">
-              <button 
-                onClick={() => setIsYieldModalOpen(true)}
-                className="w-full bg-primary text-white px-3 py-1 rounded text-sm hover:bg-primary-dark transition-colors"
-              >
-                Train Yield Model
-              </button>
               <button 
                 onClick={() => setIsCropRecModalOpen(true)}
                 className="w-full bg-green-600 text-white px-3 py-1 rounded text-sm hover:bg-green-700 transition-colors"
@@ -859,6 +840,7 @@ ${analysis.additionalNotes}
           </div>
         </div>
       </div>
+      )}
     </div>
   );
 };

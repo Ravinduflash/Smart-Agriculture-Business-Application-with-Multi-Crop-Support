@@ -106,7 +106,9 @@ const DashboardCard: React.FC<DashboardCardProps> = ({
   );
 
   return finalTooltipContent ? (
-    <Tooltip content={finalTooltipContent} position="top" maxWidth="400px" delay={300}>
+    // w-full/h-full: the tooltip wrapper is inline-block by default, which
+    // collapses grid cards to content width when Tips mode is enabled.
+    <Tooltip content={finalTooltipContent} position="top" maxWidth="400px" delay={300} className="w-full h-full">
       {cardContent}
     </Tooltip>
   ) : (

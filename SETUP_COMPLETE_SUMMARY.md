@@ -4,7 +4,7 @@
 
 ### ✅ Database Setup (Firestore)
 - **Database ID**: `(default)`
-- **Project ID**: `sas-web-app-e7cc5`
+- **Project ID**: `gen-lang-client-0092156800`
 - **Collections Created**:
   - ✅ `cropProfiles` (2 documents: Amaranthus, Kangkong)
   - ✅ `piConfigs` (1 document: pi_unit_001)
@@ -94,12 +94,12 @@ netlify deploy --prod --dir=dist
 ```
 
 ### 3. Configure Security Rules (5 minutes)
-- Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/rules
+- Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/rules
 - Copy rules from `NETLIFY_DEPLOYMENT_GUIDE.md`
 - Click **Publish**
 
 ### 4. Enable Firebase Authentication (3 minutes)
-- Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/authentication/providers
+- Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/authentication/providers
 - Enable **Email/Password**
 - Add Netlify domain to **Authorized domains**
 
@@ -119,10 +119,10 @@ Data will upload every 5 minutes to Firestore!
 | Service | URL |
 |---------|-----|
 | **Local Dev** | http://localhost:5173 |
-| **Firebase Console** | https://console.firebase.google.com/project/sas-web-app-e7cc5 |
-| **Firestore DB** | https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore |
-| **Security Rules** | https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/rules |
-| **Authentication** | https://console.firebase.google.com/project/sas-web-app-e7cc5/authentication |
+| **Firebase Console** | https://console.firebase.google.com/project/gen-lang-client-0092156800 |
+| **Firestore DB** | https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore |
+| **Security Rules** | https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/rules |
+| **Authentication** | https://console.firebase.google.com/project/gen-lang-client-0092156800/authentication |
 | **Netlify Deploy** | https://app.netlify.com |
 
 ---
@@ -289,5 +289,5 @@ Your Smart Agriculture System is fully configured and ready for deployment!
 
 **Last Updated**: 2026-05-04
 **Database**: (default)
-**Project**: sas-web-app-e7cc5
+**Project**: gen-lang-client-0092156800
 **Status**: 🟢 READY FOR DEPLOYMENT

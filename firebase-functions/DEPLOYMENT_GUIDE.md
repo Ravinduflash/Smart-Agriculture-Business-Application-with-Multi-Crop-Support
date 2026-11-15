@@ -21,7 +21,7 @@ cd firebase-functions
 firebase init functions
 ```
 Select:
-- Existing project: sas-web-app-e7cc5
+- Existing project: gen-lang-client-0092156800
 - Language: JavaScript
 - Use ESLint: No (or Yes, your choice)
 - Install dependencies: Yes
@@ -56,7 +56,7 @@ firebase functions:log
 
 **URL Format**: 
 ```
-https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/getPiConfig
+https://asia-southeast1-gen-lang-client-0092156800.cloudfunctions.net/getPiConfig
 ```
 
 **Request Format**:
@@ -96,7 +96,7 @@ https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/getPiConfig
 ### 1. Test from Terminal (curl)
 ```bash
 curl -X POST \
-  https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/getPiConfig \
+  https://asia-southeast1-gen-lang-client-0092156800.cloudfunctions.net/getPiConfig \
   -H "Content-Type: application/json" \
   -d '{"data":{"piId":"raspberry_pi_01"}}'
 ```
@@ -224,7 +224,7 @@ firebase deploy --only functions
 After deployment, you'll get URLs like:
 ```
 ✔  functions[getPiConfig(asia-southeast1)]: Successful create operation.
-Function URL: https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/getPiConfig
+Function URL: https://asia-southeast1-gen-lang-client-0092156800.cloudfunctions.net/getPiConfig
 ```
 
 **Important**: Copy this URL and update it in `get_pi_config.py`:

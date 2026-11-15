@@ -20,7 +20,7 @@
 ### Step 1: Set Up `piConfigs` Collection in Firestore
 
 **Go to Firebase Console:**
-1. Open: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore
+1. Open: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore
 2. Select database: **`(default)`**
 3. Create a new collection: **`piConfigs`**
 4. Add a document:
@@ -47,7 +47,7 @@
 
 **PowerShell Command:**
 ```powershell
-curl -X POST https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/get_pi_config -H "Content-Type: application/json" -d '{\"data\": {\"pi_id\": \"raspberry_pi_01\"}}'
+curl -X POST https://asia-southeast1-gen-lang-client-0092156800.cloudfunctions.net/get_pi_config -H "Content-Type: application/json" -d '{\"data\": {\"pi_id\": \"raspberry_pi_01\"}}'
 ```
 
 **Expected Response:**
@@ -206,12 +206,12 @@ const handleCreateCrop = async () => {
 
 **1. Test ingest_sensor_data (Already working ✓):**
 ```powershell
-curl -X POST https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/ingest_sensor_data -H "Content-Type: application/json" -d '{\"timestamp\": \"2025-11-03 00:31:00\", \"crop_id\": \"test_crop_001\", \"air_temp_c\": 28.5, \"humidity_percent\": 75.0}'
+curl -X POST https://asia-southeast1-gen-lang-client-0092156800.cloudfunctions.net/ingest_sensor_data -H "Content-Type: application/json" -d '{\"timestamp\": \"2025-11-03 00:31:00\", \"crop_id\": \"test_crop_001\", \"air_temp_c\": 28.5, \"humidity_percent\": 75.0}'
 ```
 
 **2. Test get_pi_config (After setting up piConfigs):**
 ```powershell
-curl -X POST https://asia-southeast1-sas-web-app-e7cc5.cloudfunctions.net/get_pi_config -H "Content-Type: application/json" -d '{\"data\": {\"pi_id\": \"raspberry_pi_01\"}}'
+curl -X POST https://asia-southeast1-gen-lang-client-0092156800.cloudfunctions.net/get_pi_config -H "Content-Type: application/json" -d '{\"data\": {\"pi_id\": \"raspberry_pi_01\"}}'
 ```
 
 **3. Test generate_crop_profile:**
@@ -322,12 +322,12 @@ After completing these steps:
 
 Check Firebase Console logs:
 ```
-https://console.firebase.google.com/project/sas-web-app-e7cc5/functions/logs
+https://console.firebase.google.com/project/gen-lang-client-0092156800/functions/logs
 ```
 
 View Firestore data:
 ```
-https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/databases/(default)
+https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/databases/(default)
 ```
 
 ---

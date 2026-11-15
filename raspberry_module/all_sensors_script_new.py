@@ -13,8 +13,6 @@ import os
 import binascii
 import requests
 import csv # NEW: Imported the csv library for file logging
-import firebase_admin
-from firebase_admin import credentials, firestore
 
 # =================================================================================
 # --- CALIBRATION AND THRESHOLDS CONFIGURATION ---
@@ -23,11 +21,12 @@ from firebase_admin import credentials, firestore
 # crop (Kangkung), and environment for accurate readings and status reports.
 # ---------------------------------------------------------------------------------
 
-# --- Firebase/Firestore Configuration ---
-# Path to your Firebase service account JSON file
-SERVICE_ACCOUNT_PATH = "serviceAccountKey.json" # Please place the sas-web-app-e7cc5 key here
-FIRESTORE_DATABASE_ID = "(default)"  # Your Firestore database ID
-PI_DOCUMENT_ID = "raspberry_pi_01"  # Identifier for this Pi in piConfigs
+# --- Cloud Functions Configuration ---
+CLOUD_FUNCTION_INGEST_URL = "https://asia-south1-gen-lang-client-0092156800.cloudfunctions.net/ingest_sensor_data"
+CLOUD_FUNCTION_GET_CONFIG_URL = "https://asia-south1-gen-lang-client-0092156800.cloudfunctions.net/get_pi_config"
+
+# --- Raspberry Pi Configuration ---
+PI_ID = "raspberry_pi_01"  # Identifier for this Pi in piConfigs
 
 # Dynamic State (updated via Firestore listener)
 config_lock = threading.Lock()
@@ -233,40 +232,45 @@ mq135_channel = AnalogIn(ads, ADS.P1)
 rain_channel = AnalogIn(ads, ADS.P2)
 moisture_channel = AnalogIn(ads, ADS.P3)
 
-# --- Firebase/Firestore Initialization ---
-db = None
-config_watch = None
-
-def on_config_snapshot(doc_snapshot, changes, read_time):
+# --- Configuration Retrieval Function ---
+def fetch_pi_config():
+    """Fetches the latest configuration from Cloud Functions."""
     global active_crop_profile_id, active_crop_name
-    for doc in doc_snapshot:
-        config_data = doc.to_dict()
-        if config_data:
-            new_profile_id = config_data.get("activeCropProfileId")
+    
+    print(f"Fetching configuration for Pi: {PI_ID}...")
+    try:
+        # Note: get_pi_config is a Callable function, so we send the data in a 'data' wrapper
+        response = requests.post(
+            CLOUD_FUNCTION_GET_CONFIG_URL,
+            json={"data": {"piId": PI_ID}},
+            timeout=10
+        )
+        
+        if response.status_code == 200:
+            result = response.json().get("result", {})
+            if result.get("success"):
+                config = result.get("config", {})
+                new_profile_id = config.get("activeCropProfileId")
+                
+                with config_lock:
+                    if active_crop_profile_id != new_profile_id:
+                        print(f"\n[SYSTEM UPDATE] Active crop profile updated to: '{new_profile_id}'")
+                        active_crop_profile_id = new_profile_id
+                        # Use the profile ID as the crop name if explicit name not available
+                        active_crop_name = new_profile_id if new_profile_id else "unknown_crop"
+                return True
+            else:
+                print(f"Error in config response: {result.get('message')}")
+        else:
+            print(f"Failed to fetch config. Status code: {response.status_code}")
+            print(f"Response: {response.text}")
             
-            with config_lock:
-                if active_crop_profile_id != new_profile_id:
-                    print(f"\n[SYSTEM UPDATE] Active crop profile changed from '{active_crop_profile_id}' to '{new_profile_id}'")
-                    active_crop_profile_id = new_profile_id
-                    active_crop_name = new_profile_id if new_profile_id else "unknown_crop"
+    except Exception as e:
+        print(f"Error fetching config from Cloud Function: {e}")
+    return False
 
-try:
-    # Initialize Firebase Admin SDK
-    if not firebase_admin._apps:
-        cred = credentials.Certificate(SERVICE_ACCOUNT_PATH)
-        firebase_admin.initialize_app(cred)
-    
-    # Initialize Firestore client with specific database
-    db = firestore.client(database=FIRESTORE_DATABASE_ID)
-    print(f"Successfully connected to Firestore database: {FIRESTORE_DATABASE_ID}")
-    
-    # Start Pi Config Listener
-    config_ref = db.collection('piConfigs').document(PI_DOCUMENT_ID)
-    config_watch = config_ref.on_snapshot(on_config_snapshot)
-    print(f"Started real-time listener for piConfigs/{PI_DOCUMENT_ID}")
-except Exception as e:
-    print(f"Warning: Could not initialize Firestore: {e}")
-    print("Sensor data will only be sent to ThingSpeak and local CSV.")
+# Attempt initial configuration fetch
+fetch_pi_config()
 
 # --- MQ135 Gas Sensor Calibration Constants ---
 VCC = 5.0; RL = 10.0
@@ -498,20 +502,20 @@ def send_to_thingspeak(api_key, sensor_data):
     except requests.exceptions.RequestException as e:
         print(f"Error sending data to ThingSpeak: {e}")
 
-# NEW: Function to send data to Firestore
-def send_to_firestore(sensor_data):
-    """Sends collected sensor data to the Firestore database."""
+# Function to send data to Cloud Function
+def send_to_cloud_function(sensor_data):
+    """Sends collected sensor data to the ingestion Cloud Function."""
     global active_crop_profile_id, active_crop_name
-    if db is None:
-        return
-
+    
     with config_lock:
         current_crop_profile_id = active_crop_profile_id
         current_crop_name = active_crop_name
 
     if not current_crop_profile_id:
-        print("Warning: No active crop profile set. Skipping Firestore upload.")
-        return
+        print("Warning: No active crop profile set. Attempting to re-fetch config...")
+        if not fetch_pi_config():
+            print("Still no active crop profile. Skipping Cloud Function upload.")
+            return
 
     try:
         def parse_value(val):
@@ -520,15 +524,13 @@ def send_to_firestore(sensor_data):
             try:
                 return float(val)
             except (ValueError, TypeError):
-                return val  # Return as string if not numeric
+                return val
         
-        # Prepare document data with all fields
-        doc_data = {
+        # Prepare payload standardized on 'crop_id'
+        payload = {
             'timestamp': sensor_data.get('timestamp', datetime.now().strftime('%Y-%m-%d %H:%M:%S')),
-            # crop_id: Firestore cropProfiles document ID — used by the web app to filter
             'crop_id': current_crop_profile_id,
-            # crop_type: human-readable name kept for backward compatibility and CSV logging
-            'crop_type': current_crop_name,
+            'crop_type': current_crop_name, # Kept for backward compatibility
             'air_temp_c': parse_value(sensor_data.get('air_temp_c')),
             'humidity_percent': parse_value(sensor_data.get('humidity_percent')),
             'water_soil_temp_c': parse_value(sensor_data.get('water_soil_temp_c')),
@@ -551,16 +553,21 @@ def send_to_firestore(sensor_data):
             'potassium_status': sensor_data.get('potassium_status')
         }
         
-        # Generate document ID: use crop_type (human name) and timestamp for readability
-        timestamp_obj = datetime.strptime(doc_data['timestamp'], '%Y-%m-%d %H:%M:%S')
-        doc_id = f"{current_crop_name}_{timestamp_obj.strftime('%Y%m%d_%H%M%S')}"
+        print(f"Uploading data to Cloud Function for crop: {current_crop_profile_id}...")
+        response = requests.post(
+            CLOUD_FUNCTION_INGEST_URL,
+            json=payload,
+            timeout=15
+        )
         
-        # Upload to Firestore
-        db.collection('sensorReadings').document(doc_id).set(doc_data)
-        print(f"✓ Data sent to Firestore. Document ID: {doc_id}")
-        
+        if response.status_code == 200:
+            print(f"✓ Data ingested successfully. Response: {response.text}")
+        else:
+            print(f"✗ Cloud Function ingestion failed. Status: {response.status_code}")
+            print(f"Response: {response.text}")
+            
     except Exception as e:
-        print(f"Error sending data to Firestore: {e}")
+        print(f"Error sending data to Cloud Function: {e}")
 
 # NEW: Function to log data to a local CSV file
 def log_to_csv(file_path, data_dict):
@@ -625,8 +632,8 @@ def main():
         print(f"CO2: {data_copy.get('co2_ppm', 'N/A')} ppm | NH3: {data_copy.get('nh3_ppm', 'N/A')} ppm | VOC: {data_copy.get('voc_ppm', 'N/A')} ppm")
         print("-" * 50)
         
-        # --- Send initial data to all three destinations ---
-        send_to_firestore(data_copy)  # NEW: Send to Firestore first
+        # --- Send data to all three destinations ---
+        send_to_cloud_function(data_copy)  # Standardized Cloud Function ingestion
         send_to_thingspeak(THINGSPEAK_API_KEY, data_copy)
         log_to_csv(CSV_LOG_FILE, data_copy)
         
@@ -656,7 +663,7 @@ def main():
             print("-" * 50)
             
             # --- Send data to all three destinations ---
-            send_to_firestore(data_copy)  # NEW: Send to Firestore first
+            send_to_cloud_function(data_copy)  # Standardized Cloud Function ingestion
             send_to_thingspeak(THINGSPEAK_API_KEY, data_copy)
             log_to_csv(CSV_LOG_FILE, data_copy)
 

@@ -13,9 +13,53 @@ if (!API_KEY) {
   console.warn("API_KEY for Google AI is not set. AI features (Gemini, Imagen) will not work. Ensure the API_KEY environment variable is correctly configured.");
 }
 
-const ai = API_KEY ? new GoogleGenAI({ apiKey: API_KEY }) : null;
+// vertexai: true = Vertex AI express mode. The current API key is bound to
+// a service account and restricted to the Agent Platform API, so requests
+// must go to aiplatform.googleapis.com rather than the Gemini Developer API.
+const ai = API_KEY ? new GoogleGenAI({ apiKey: API_KEY, vertexai: true }) : null;
 const TEXT_MODEL = 'gemini-2.5-flash';
-const IMAGE_MODEL = 'imagen-3.0-generate-002';
+
+// Flash-class models tried in order. Hardcoded single model names have broken
+// this app twice (a retired version, then a nonexistent one), and Google load-
+// sheds individual models with 503s — so each request falls through to the
+// next candidate on availability-style failures. All three verified against
+// this project's key on 2026-08-20.
+// Both candidates verified on Vertex express with this key (2026-09-03).
+// '-latest' aliases exist only on the Developer API, so none here.
+const TEXT_MODEL_CANDIDATES = [TEXT_MODEL, 'gemini-3.1-flash-lite'];
+
+const isAvailabilityError = (msg: string): boolean =>
+  /(404|429|503|NOT_FOUND|UNAVAILABLE|RESOURCE_EXHAUSTED)|overloaded|high demand/i.test(msg);
+
+const generateTextWithFallback = async (
+  params: Record<string, unknown>,
+): Promise<GenerateContentResponse> => {
+  if (!ai) throw new Error('Google AI client not initialised (missing API key)');
+  let lastError: unknown;
+  for (const model of TEXT_MODEL_CANDIDATES) {
+    try {
+      return await ai.models.generateContent({ model, ...params } as never);
+    } catch (error) {
+      lastError = error;
+      const msg = error instanceof Error ? error.message : String(error);
+      if (isAvailabilityError(msg)) {
+        console.warn(`Gemini model '${model}' unavailable, trying next candidate...`);
+        continue;
+      }
+      throw error;
+    }
+  }
+  throw lastError;
+};
+// Image generation: primary path is the Gemini image model available on
+// Vertex express with the main key (verified 2026-09-03; the classic Imagen
+// predict models 404 in this key's region). The Developer-API key below is a
+// secondary path that activates only if the project's prepaid credits are
+// topped up in AI Studio.
+const VERTEX_IMAGE_MODEL = 'gemini-3.1-flash-lite-image';
+const IMAGE_API_KEY = process.env.GEMINI_IMAGE_API_KEY;
+const imageAi = IMAGE_API_KEY ? new GoogleGenAI({ apiKey: IMAGE_API_KEY }) : null;
+const IMAGE_MODEL_CANDIDATES = ['imagen-3.0-fast-generate-001', 'imagen-3.0-generate-002'];
 
 // Helper to get language instruction string
 const getLanguageInstruction = (lang: LanguageCode, t: (key: string) => string): string => {
@@ -69,8 +113,7 @@ export const getCropOptimalConditions = async (
   const fullPrompt = `${basePrompt}${languageInstruction}`;
 
   try {
-    const response: GenerateContentResponse = await ai.models.generateContent({
-      model: TEXT_MODEL,
+    const response: GenerateContentResponse = await generateTextWithFallback({
       contents: fullPrompt,
       config: {
         responseMimeType: "application/json",
@@ -118,8 +161,7 @@ export const generateDataInsights = async (
 
 
   try {
-    const response: GenerateContentResponse = await ai.models.generateContent({
-      model: TEXT_MODEL,
+    const response: GenerateContentResponse = await generateTextWithFallback({
       contents: fullPrompt,
     });
     return response.text || null;
@@ -148,8 +190,7 @@ export const getFarmingAdvice = async (
   const fullPrompt = `${basePrompt}${languageInstruction}`;
   
   try {
-    const response: GenerateContentResponse = await ai.models.generateContent({
-      model: TEXT_MODEL,
+    const response: GenerateContentResponse = await generateTextWithFallback({
       contents: fullPrompt, 
     });
     return response.text || null;
@@ -176,8 +217,7 @@ export const getAICropRecommendations = async (
   const fullPrompt = `${basePrompt}${languageInstruction}`;
 
   try {
-    const response: GenerateContentResponse = await ai.models.generateContent({
-      model: TEXT_MODEL,
+    const response: GenerateContentResponse = await generateTextWithFallback({
       contents: fullPrompt,
       config: {
         responseMimeType: "application/json",
@@ -230,7 +270,7 @@ export const generateCropImage = async (
     cropName: string,
     t: (key: string, replacements?: Record<string, string | number>) => string
   ): Promise<string> => { // Returns dataURI string on success, or error message string on failure
-  if (!ai) {
+  if (!ai && !imageAi) {
     console.warn("Imagen API not initialized. API_KEY missing or invalid for image generation services.");
     return t('gemini.common.error.apiKeyMissing.image');
   }
@@ -238,11 +278,41 @@ export const generateCropImage = async (
   const prompt = t('gemini.generateCropImage.prompt', { cropName: cropName || '' });
 
   try {
-    const response = await ai.models.generateImages({
-      model: IMAGE_MODEL,
-      prompt: prompt,
-      config: { numberOfImages: 1, outputMimeType: 'image/jpeg' },
-    });
+    // Primary: Gemini image model on Vertex (same key as text generation)
+    if (ai) {
+      try {
+        const r = await ai.models.generateContent({
+          model: VERTEX_IMAGE_MODEL,
+          contents: prompt,
+        });
+        const parts = r.candidates?.[0]?.content?.parts ?? [];
+        const img = parts.find((part) => part.inlineData?.data);
+        if (img?.inlineData?.data) {
+          return `data:${img.inlineData.mimeType ?? 'image/jpeg'};base64,${img.inlineData.data}`;
+        }
+        console.warn(`No inline image in ${VERTEX_IMAGE_MODEL} response, trying Imagen fallback...`);
+      } catch (err) {
+        console.warn(`${VERTEX_IMAGE_MODEL} failed, trying Imagen fallback...`, err);
+      }
+    }
+
+    // Secondary: Imagen via the Developer-API key (needs prepaid credits)
+    let response = null;
+    let lastError: unknown = null;
+    for (const model of IMAGE_MODEL_CANDIDATES) {
+      try {
+        response = await (imageAi ?? ai).models.generateImages({
+          model,
+          prompt: prompt,
+          config: { numberOfImages: 1, outputMimeType: 'image/jpeg' },
+        });
+        break;
+      } catch (err) {
+        lastError = err;
+        console.warn(`Image model '${model}' failed, trying next candidate...`);
+      }
+    }
+    if (!response) throw lastError;
 
     if (response.generatedImages && response.generatedImages.length > 0 && response.generatedImages[0].image?.imageBytes) {
       const base64ImageBytes = response.generatedImages[0].image.imageBytes;
@@ -269,8 +339,7 @@ export const getSmartHelpDeskResponse = async (
   const fullPrompt = `${basePrompt}${languageInstruction}`;
 
   try {
-    const response: GenerateContentResponse = await ai.models.generateContent({
-      model: TEXT_MODEL,
+    const response: GenerateContentResponse = await generateTextWithFallback({
       contents: fullPrompt,
     });
     return response.text || null;
@@ -365,8 +434,7 @@ export const getContextualHelpResponse = async (
   const fullPrompt = `${contextualPrompt}${languageInstruction}`;
 
   try {
-    const response: GenerateContentResponse = await ai.models.generateContent({
-      model: TEXT_MODEL,
+    const response: GenerateContentResponse = await generateTextWithFallback({
       contents: fullPrompt,
     });
     return response.text || null;
@@ -458,8 +526,7 @@ ${languageInstruction}
 
 Analyze the plant image now:`;
 
-    const response: GenerateContentResponse = await ai.models.generateContent({
-      model: TEXT_MODEL,
+    const response: GenerateContentResponse = await generateTextWithFallback({
       contents: [
         {
           role: 'user',

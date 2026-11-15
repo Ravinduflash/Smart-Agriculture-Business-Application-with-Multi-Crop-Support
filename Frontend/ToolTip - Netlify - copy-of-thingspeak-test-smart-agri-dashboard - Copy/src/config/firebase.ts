@@ -4,7 +4,7 @@ import { getAuth } from 'firebase/auth';
 import { getAnalytics } from 'firebase/analytics';
 
 // Firebase configuration for Smart Agriculture System
-// Project: sas-web-app-e7cc5
+// Project: gen-lang-client-0092156800
 // Database: (default)
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
@@ -20,8 +20,11 @@ const firebaseConfig = {
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
 
-// Initialize Firestore with default database
-export const db = getFirestore(app);
+// Initialize Firestore with specific database if configured
+const databaseId = import.meta.env.VITE_FIREBASE_DATABASE_ID;
+export const db = databaseId && databaseId !== '(default)' 
+  ? getFirestore(app, databaseId) 
+  : getFirestore(app);
 
 // Initialize Firebase Authentication
 export const auth = getAuth(app);

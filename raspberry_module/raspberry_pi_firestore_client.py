@@ -9,8 +9,7 @@ Usage:
     python raspberry_pi_firestore_client.py
 """
 
-import firebase_admin
-from firebase_admin import credentials, firestore
+import requests
 import time
 import json
 from datetime import datetime
@@ -34,67 +33,52 @@ class SmartAgriculturePiClient:
     Integrates with Cloud Firestore
     """
     
-    def __init__(self, service_account_path, pi_id='pi_unit_001'):
+    def __init__(self, pi_id='pi_unit_001', region='asia-south1', project_id='gen-lang-client-0092156800'):
         """
         Initialize the Pi client
         
         Args:
-            service_account_path: Path to service account JSON key
             pi_id: Unique identifier for this Raspberry Pi
+            region: Firebase region
+            project_id: Firebase project ID
         """
         self.pi_id = pi_id
         self.current_crop_id = None
-        self.config_watch = None
+        self.current_crop_name = "unknown_crop"
+        self.ingest_url = f"https://{region}-{project_id}.cloudfunctions.net/ingest_sensor_data"
+        self.config_url = f"https://{region}-{project_id}.cloudfunctions.net/get_pi_config"
         
+        logger.info(f"Initialized SmartAgriculturePiClient for Pi: {self.pi_id}")
+
+    def fetch_config(self):
+        """Fetches the latest configuration from Cloud Functions."""
+        logger.info(f"Fetching configuration for Pi: {self.pi_id}...")
         try:
-            # Initialize Firebase Admin SDK
-            cred = credentials.Certificate(service_account_path)
-            firebase_admin.initialize_app(cred)
+            response = requests.post(
+                self.config_url,
+                json={"data": {"piId": self.pi_id}},
+                timeout=10
+            )
             
-            self.db = firestore.client(database='(default)')
-            logger.info(f"✓ Firebase Admin SDK initialized for Pi: {pi_id}")
-            
-            # Fetch initial crop configuration
-            self.fetch_crop_config()
-            
-        except Exception as e:
-            logger.error(f"✗ Firebase initialization failed: {e}")
-            raise
-    
-    def fetch_crop_config(self):
-        """
-        Fetch the current crop profile ID from Firestore
-        """
-        try:
-            doc_ref = self.db.collection('piConfigs').document(self.pi_id)
-            doc = doc_ref.get()
-            
-            if doc.exists:
-                config = doc.to_dict()
-                self.current_crop_id = config.get('activeCropProfileId')
-                logger.info(f"✓ Fetched config: Monitoring crop '{self.current_crop_id}'")
-                
-                # Update status to online
-                doc_ref.update({
-                    'status': 'online',
-                    'lastUpdated': firestore.SERVER_TIMESTAMP
-                })
+            if response.status_code == 200:
+                result = response.json().get("result", {})
+                if result.get("success"):
+                    config = result.get("config", {})
+                    new_profile_id = config.get("activeCropProfileId")
+                    
+                    if self.current_crop_id != new_profile_id:
+                        logger.info(f"Active crop profile updated to: '{new_profile_id}'")
+                        self.current_crop_id = new_profile_id
+                        self.current_crop_name = new_profile_id if new_profile_id else "unknown_crop"
+                    return True
+                else:
+                    logger.error(f"Error in config response: {result.get('message')}")
             else:
-                logger.warning(f"✗ No configuration found for Pi: {self.pi_id}")
-                logger.info(f"Creating default configuration...")
-                # Create default config
-                doc_ref.set({
-                    'piId': self.pi_id,
-                    'activeCropProfileId': 'amaranthus',  # Default crop
-                    'status': 'online',
-                    'lastUpdated': firestore.SERVER_TIMESTAMP
-                })
-                self.current_crop_id = 'amaranthus'
-                logger.info(f"✓ Created default configuration with crop 'amaranthus'")
+                logger.error(f"Failed to fetch config. Status code: {response.status_code}")
                 
         except Exception as e:
-            logger.error(f"✗ Error fetching crop config: {e}")
-            self.current_crop_id = None
+            logger.error(f"Error fetching config from Cloud Function: {e}")
+        return False
     
     def listen_for_config_changes(self, callback=None):
         """
@@ -103,26 +87,7 @@ class SmartAgriculturePiClient:
         Args:
             callback: Optional callback function when config changes
         """
-        doc_ref = self.db.collection('piConfigs').document(self.pi_id)
-        
-        def on_snapshot(doc_snapshot, changes, read_time):
-            for doc in doc_snapshot:
-                if doc.exists:
-                    config = doc.to_dict()
-                    new_crop_id = config.get('activeCropProfileId')
-                    
-                    if new_crop_id != self.current_crop_id:
-                        logger.info(f"✓ Crop profile changed: {self.current_crop_id} → {new_crop_id}")
-                        self.current_crop_id = new_crop_id
-                        
-                        if callback:
-                            callback(new_crop_id)
-        
-        # Watch the document
-        self.config_watch = doc_ref.on_snapshot(on_snapshot)
-        logger.info(f"✓ Listening for configuration changes...")
-        
-        return self.config_watch
+        pass
     
     def read_sensors(self):
         """
@@ -276,48 +241,43 @@ class SmartAgriculturePiClient:
     
     def send_sensor_data(self, readings, statuses):
         """
-        Send sensor data to Cloud Firestore
+        Sends sensor data to the ingestion Cloud Function
         
         Args:
-            readings: dict of sensor readings
-            statuses: dict of status strings
-            
-        Returns:
-            bool: Success status
+            readings: Dictionary containing raw sensor readings
+            statuses: Dictionary containing interpreted status strings
         """
         if not self.current_crop_id:
-            logger.warning("✗ No crop profile configured. Skipping data upload.")
-            return False
-        
+            logger.warning("No active crop profile set. Attempting to fetch config...")
+            if not self.fetch_config():
+                logger.error("Still no active crop profile. Skipping data upload.")
+                return False
+
         try:
-            # Prepare the document data
-            doc_data = {
-                'piId': self.pi_id,
-                'cropProfileId': self.current_crop_id,
-                'timestamp': firestore.SERVER_TIMESTAMP,
-                'readings': readings,
-                'statuses': statuses
+            # Prepare payload standardized on 'crop_id'
+            payload = {
+                'timestamp': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
+                'crop_id': self.current_crop_id,
+                **readings,
+                **statuses
             }
             
-            # Add document to sensorReadings collection
-            doc_ref = self.db.collection('sensorReadings').document()
-            doc_ref.set(doc_data)
+            logger.info(f"Uploading data to Cloud Function for crop: {self.current_crop_id}...")
+            response = requests.post(
+                self.ingest_url,
+                json=payload,
+                timeout=15
+            )
             
-            logger.info(f"✓ Sensor data uploaded for crop: {self.current_crop_id}")
-            logger.info(f"   Temperature: {readings.get('air_temp_c')}°C, Humidity: {readings.get('humidity_percent')}%")
-            logger.info(f"   Soil Moisture: {readings.get('soil_moisture_raw')} ({statuses.get('soil_moisture_status')})")
-            return True
-            
+            if response.status_code == 200:
+                logger.info(f"✓ Data ingested successfully: {response.json().get('documentId')}")
+                return True
+            else:
+                logger.error(f"✗ Ingestion failed. Status: {response.status_code}, Response: {response.text}")
+                return False
+                
         except Exception as e:
-            logger.error(f"✗ Error uploading sensor data: {e}")
-            # Update Pi status to error
-            try:
-                self.db.collection('piConfigs').document(self.pi_id).update({
-                    'status': 'error',
-                    'lastUpdated': firestore.SERVER_TIMESTAMP
-                })
-            except:
-                pass
+            logger.error(f"Error sending data to Cloud Function: {e}")
             return False
     
     def run_data_collection(self, interval_seconds=300):
@@ -329,21 +289,19 @@ class SmartAgriculturePiClient:
         """
         logger.info(f"✓ Starting data collection (interval: {interval_seconds}s)")
         
-        # Start listening for configuration changes
-        self.listen_for_config_changes(
-            callback=lambda new_crop: logger.info(f"✓ Configuration updated to: {new_crop}")
-        )
-        
         try:
             while True:
                 try:
                     logger.info(f"--- Reading sensors at {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ---")
                     
+                    # Fetch latest config periodically (polling instead of listener)
+                    self.fetch_config()
+                    
                     # Read sensors
                     readings = self.read_sensors()
                     statuses = self.calculate_statuses(readings)
                     
-                    # Send to Firestore
+                    # Send to Cloud Function
                     success = self.send_sensor_data(readings, statuses)
                     
                     if success:
@@ -361,45 +319,30 @@ class SmartAgriculturePiClient:
                 except Exception as e:
                     logger.error(f"✗ Error in data collection loop: {e}")
                     logger.info("Waiting 30s before retrying...")
-                    time.sleep(30)  # Wait 30s before retrying
+                    time.sleep(30)
                     
         finally:
-            # Cleanup
-            if self.config_watch:
-                self.config_watch.unsubscribe()
-            
-            # Update Pi status to offline
-            try:
-                self.db.collection('piConfigs').document(self.pi_id).update({
-                    'status': 'offline',
-                    'lastUpdated': firestore.SERVER_TIMESTAMP
-                })
-            except:
-                pass
-                
             logger.info("✓ Data collection stopped")
 
 # Main execution
 if __name__ == "__main__":
     # Configuration
-    SERVICE_ACCOUNT_PATH = 'serviceAccountKey.json'
     PI_ID = 'raspberry_pi_01'
     INTERVAL = 300  # 5 minutes
     
     print("=" * 70)
-    print("Smart Agriculture Pi Client - Firestore Integration")
+    print("Smart Agriculture Pi Client - Cloud Functions Integration")
     print("=" * 70)
     print(f"Pi ID: {PI_ID}")
-    print(f"Service Account: {SERVICE_ACCOUNT_PATH}")
     print(f"Data Collection Interval: {INTERVAL} seconds (5 minutes)")
     print("=" * 70)
     print()
     
     try:
         # Initialize Pi client
-        pi_client = SmartAgriculturePiClient(SERVICE_ACCOUNT_PATH, PI_ID)
+        pi_client = SmartAgriculturePiClient(pi_id=PI_ID)
         
-        # Run data collection (sends data every 5 minutes)
+        # Run data collection
         pi_client.run_data_collection(interval_seconds=INTERVAL)
         
     except KeyboardInterrupt:

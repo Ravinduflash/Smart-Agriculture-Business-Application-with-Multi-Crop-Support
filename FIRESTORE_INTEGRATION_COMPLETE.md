@@ -351,8 +351,8 @@ function mapFirestoreDataToSensors(
 
 ## 🔗 Useful Links
 
-- **Firestore Console**: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore
-- **Functions Console**: https://console.firebase.google.com/project/sas-web-app-e7cc5/functions
+- **Firestore Console**: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore
+- **Functions Console**: https://console.firebase.google.com/project/gen-lang-client-0092156800/functions
 - **Firestore Documentation**: https://firebase.google.com/docs/firestore
 
 ## ❓ Need Help?

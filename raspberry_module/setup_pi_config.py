@@ -47,7 +47,7 @@ def setup_pi_config():
         
         if not firebase_admin._apps:
             firebase_admin.initialize_app(cred, {
-                'projectId': 'sas-web-app-e7cc5'
+                'projectId': 'gen-lang-client-0092156800'
             })
         
         print("✓ Firebase Admin SDK initialized")

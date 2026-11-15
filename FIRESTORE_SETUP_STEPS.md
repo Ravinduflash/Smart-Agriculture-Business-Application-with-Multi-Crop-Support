@@ -7,12 +7,12 @@
 ## Step 1: Enable Cloud Firestore API (2 minutes)
 
 ### Option A: Using the Direct Link (Fastest)
-1. **Click this link**: https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=sas-web-app-e7cc5
+1. **Click this link**: https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=gen-lang-client-0092156800
 2. Click the **"ENABLE"** button
 3. Wait 30-60 seconds for activation
 
 ### Option B: Through Firebase Console
-1. Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore
+1. Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore
 2. Click **"Create Database"**
 3. Choose **"Start in production mode"** (we'll add security rules later)
 4. Select location: **asia-southeast1** (Singapore)
@@ -63,7 +63,7 @@ Firestore Database Initialization
 
 ## Step 3: Verify Firestore Collections (1 minute)
 
-1. Go to Firebase Console: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore
+1. Go to Firebase Console: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore
 2. You should see 3 collections:
    - ✅ **cropProfiles** (2 documents: amaranthus, kangkong)
    - ✅ **piConfigs** (1 document: pi_unit_001)
@@ -73,7 +73,7 @@ Firestore Database Initialization
 
 ## Step 4: Get Firebase Web App Config (2 minutes)
 
-1. Go to Firebase Console: https://console.firebase.google.com/project/sas-web-app-e7cc5/settings/general
+1. Go to Firebase Console: https://console.firebase.google.com/project/gen-lang-client-0092156800/settings/general
 2. Scroll down to **"Your apps"**
 3. If you don't have a web app:
    - Click **"Add app"** → Choose **Web** icon `</>`
@@ -84,9 +84,9 @@ Firestore Database Initialization
 ```javascript
 const firebaseConfig = {
   apiKey: "AIza...",
-  authDomain: "sas-web-app-e7cc5.firebaseapp.com",
-  projectId: "sas-web-app-e7cc5",
-  storageBucket: "sas-web-app-e7cc5.firebasestorage.app",
+  authDomain: "gen-lang-client-0092156800.firebaseapp.com",
+  projectId: "gen-lang-client-0092156800",
+  storageBucket: "gen-lang-client-0092156800.firebasestorage.app",
   messagingSenderId: "123456789",
   appId: "1:123456789:web:abc123"
 };
@@ -107,9 +107,9 @@ import { getAuth } from 'firebase/auth';
 
 const firebaseConfig = {
   apiKey: "YOUR_API_KEY_HERE", // ← Paste from Step 4
-  authDomain: "sas-web-app-e7cc5.firebaseapp.com",
-  projectId: "sas-web-app-e7cc5",
-  storageBucket: "sas-web-app-e7cc5.firebasestorage.app",
+  authDomain: "gen-lang-client-0092156800.firebaseapp.com",
+  projectId: "gen-lang-client-0092156800",
+  storageBucket: "gen-lang-client-0092156800.firebasestorage.app",
   messagingSenderId: "YOUR_SENDER_ID_HERE", // ← Paste from Step 4
   appId: "YOUR_APP_ID_HERE" // ← Paste from Step 4
 };
@@ -123,7 +123,7 @@ export const auth = getAuth(app);
 
 ## Step 6: Deploy Security Rules (2 minutes)
 
-1. Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/rules
+1. Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/rules
 2. Replace existing rules with:
 
 ```javascript

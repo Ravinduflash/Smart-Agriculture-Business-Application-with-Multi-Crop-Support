@@ -2,9 +2,9 @@
 // npm install @google/generative-ai
 // npm install -D @types/node
 
-import {
-  GoogleGenerativeAI,
-} from '@google/generative-ai';
+// NOTE: the legacy @google/generative-ai SDK only supports the Gemini
+// Developer API. The current API key is restricted to the Agent Platform API
+// (Vertex), so this service calls the Vertex REST endpoint directly.
 
 export interface HelpContentMapping {
   [key: string]: {
@@ -16,19 +16,17 @@ export interface HelpContentMapping {
 
 // Advanced AI Training System with Google Gemini
 export class SmartAgricultureAITrainer {
-  private ai: GoogleGenerativeAI;
-  private model: string = 'gemini-1.5-flash';
+  private apiKey: string;
+  private model: string = 'gemini-2.5-flash';
 
   constructor() {
-    this.ai = new GoogleGenerativeAI(
-      process.env.REACT_APP_GEMINI_API_KEY || process.env.GEMINI_API_KEY || ''
-    );
+    this.apiKey =
+      process.env.REACT_APP_GEMINI_API_KEY || process.env.GEMINI_API_KEY || '';
   }
 
   async generateTrainedResponse(userQuery: string, contextData?: any): Promise<string> {
     try {
       // Get the generative model
-      const model = this.ai.getGenerativeModel({ model: this.model });
 
       // Create the prompt with training data
       const prompt = `You are an expert Smart Agriculture AI assistant with comprehensive knowledge about farming, IoT sensors, crop management, and agricultural technology. You have been trained on the complete Smart Agriculture App Knowledge Base and can provide detailed, practical advice to farmers.
@@ -97,10 +95,27 @@ ${contextData ? `Context Data: ${JSON.stringify(contextData)}` : ''}
 
 Please provide a comprehensive, practical answer based on your training knowledge about smart agriculture systems. Be conversational, helpful, and provide actionable guidance that farmers can use immediately.`;
 
-      // Generate response
-      const result = await model.generateContent(prompt);
-      const response = await result.response;
-      const text = response.text();
+      // Generate response via Vertex AI express REST endpoint
+      const res = await fetch(
+        `https://aiplatform.googleapis.com/v1/publishers/google/models/${this.model}:generateContent`,
+        {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'X-goog-api-key': this.apiKey,
+          },
+          body: JSON.stringify({
+            contents: [{ role: 'user', parts: [{ text: prompt }] }],
+          }),
+        },
+      );
+      if (!res.ok) {
+        throw new Error(`Vertex request failed: ${res.status} ${await res.text()}`);
+      }
+      const data = await res.json();
+      const text: string = (data?.candidates?.[0]?.content?.parts ?? [])
+        .map((part: { text?: string }) => part.text ?? '')
+        .join('');
 
       return text || 'I apologize, but I couldn\'t generate a response. Please try rephrasing your question.';
     } catch (error) {

@@ -1,16 +1,16 @@
 # Graph Report - Smart-Agriculture-Business-Application-with-Multi-Crop-Support  (2026-05-04)
 
 ## Corpus Check
-- 180 files · ~169,042 words
+- 181 files · ~169,521 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 735 nodes · 1027 edges · 52 communities detected
+- 743 nodes · 1037 edges · 52 communities detected
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 11 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f481e879`
+- Built from commit: `8b5bf8db`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -54,19 +54,19 @@
 - [[_COMMUNITY_Community 37|Community 37]]
 - [[_COMMUNITY_Community 38|Community 38]]
 - [[_COMMUNITY_Community 39|Community 39]]
-- [[_COMMUNITY_Community 42|Community 42]]
+- [[_COMMUNITY_Community 40|Community 40]]
+- [[_COMMUNITY_Community 41|Community 41]]
 - [[_COMMUNITY_Community 43|Community 43]]
 - [[_COMMUNITY_Community 44|Community 44]]
 - [[_COMMUNITY_Community 45|Community 45]]
 - [[_COMMUNITY_Community 46|Community 46]]
 - [[_COMMUNITY_Community 47|Community 47]]
-- [[_COMMUNITY_Community 48|Community 48]]
+- [[_COMMUNITY_Community 49|Community 49]]
+- [[_COMMUNITY_Community 50|Community 50]]
 - [[_COMMUNITY_Community 51|Community 51]]
-- [[_COMMUNITY_Community 52|Community 52]]
-- [[_COMMUNITY_Community 53|Community 53]]
-- [[_COMMUNITY_Community 57|Community 57]]
-- [[_COMMUNITY_Community 60|Community 60]]
-- [[_COMMUNITY_Community 71|Community 71]]
+- [[_COMMUNITY_Community 55|Community 55]]
+- [[_COMMUNITY_Community 58|Community 58]]
+- [[_COMMUNITY_Community 68|Community 68]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `FirestoreService` - 51 edges
@@ -92,23 +92,23 @@
 - `handleSendMessage()` --calls--> `searchKnowledgeBase()`  [INFERRED]
   Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk_Trained_Multilingual.tsx → Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/appKnowledgeBase.ts
 
-## Communities (99 total, 16 thin omitted)
+## Communities (96 total, 16 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.07
-Nodes (31): IconPlus(), IconSun(), IconWaterDrop(), loadLiveData(), fetchAdvice(), getCardUnit(), getCardValue(), getStatusTextColorClass() (+23 more)
-
-### Community 1 - "Community 1"
-Cohesion: 0.07
-Nodes (21): NavItem(), handleAddCrop(), openModal(), resetModalState(), IconAnalytics(), IconChartBar(), IconChip(), IconCrop() (+13 more)
+Nodes (30): IconPlus(), IconWaterDrop(), loadLiveData(), fetchAdvice(), getCardUnit(), getCardValue(), getStatusTextColorClass(), getTranslatedStatus() (+22 more)
 
 ### Community 2 - "Community 2"
-Cohesion: 0.1
-Nodes (23): handleKeyPress(), handleQuestionClick(), handleSubmit(), sendMessage(), useHelpMode(), useHelpableElement(), handleTrainDiseaseModel(), analyzePlantDisease() (+15 more)
+Cohesion: 0.07
+Nodes (27): NotificationItem(), NavItem(), IconAnalytics(), IconChartBar(), IconChevronDown(), IconChip(), IconCrop(), IconDashboard() (+19 more)
+
+### Community 3 - "Community 3"
+Cohesion: 0.07
+Nodes (20): handleAddCrop(), openModal(), resetModalState(), IconAnalytics(), IconChartBar(), IconChip(), IconCrop(), IconDashboard() (+12 more)
 
 ### Community 4 - "Community 4"
-Cohesion: 0.09
-Nodes (23): formattedDateTime(), getPageTitle(), handleLanguageChange(), handleNotificationClick(), changeLanguage(), fetchTranslations(), loadLocaleData(), IconAnalytics() (+15 more)
+Cohesion: 0.1
+Nodes (23): handleKeyPress(), handleQuestionClick(), handleSubmit(), sendMessage(), useHelpMode(), useHelpableElement(), handleTrainDiseaseModel(), analyzePlantDisease() (+15 more)
 
 ### Community 5 - "Community 5"
 Cohesion: 0.1
@@ -123,12 +123,12 @@ Cohesion: 0.11
 Nodes (18): calculate_crc(), calculate_true_values(), log_to_csv(), main(), Appends a row of sensor data to the specified CSV file., # IMPORTANT: Find this value by running the sensor in fresh, clean outdoor air f, # NOTE: This value is unusually high. Please double-check that the sensor was fu, read_bmp180() (+10 more)
 
 ### Community 9 - "Community 9"
-Cohesion: 0.13
-Nodes (12): NotificationItem(), IconError(), IconInfo(), IconSuccess(), IconWarning(), useTooltipContent(), handleGenerateInsights(), getMockAnalyticsMetrics() (+4 more)
-
-### Community 10 - "Community 10"
 Cohesion: 0.14
 Nodes (21): get_mock_air_pressure(), get_mock_air_temp(), get_mock_gas_ppm(), get_mock_humidity(), get_mock_ldr(), get_mock_npk(), get_mock_rain(), get_mock_soil_moisture() (+13 more)
+
+### Community 10 - "Community 10"
+Cohesion: 0.12
+Nodes (13): formattedDateTime(), getPageTitle(), handleLanguageChange(), handleNotificationClick(), ProtectedRoute(), AuthProvider(), useAuth(), changeLanguage() (+5 more)
 
 ### Community 11 - "Community 11"
 Cohesion: 0.15
@@ -175,8 +175,8 @@ Cohesion: 0.36
 Nodes (7): check_package(), check_python_version(), install_package(), main(), Check if Python version is compatible., Install a package using pip., Check if a package is installed.
 
 ### Community 22 - "Community 22"
-Cohesion: 0.43
-Nodes (6): delete_all_sensor_readings(), main(), Delete all sensor readings from Firestore and re-upload with correct column mapp, Delete all documents from sensorReadings collection, Upload sensor data with CORRECT column mapping, upload_corrected_data()
+Cohesion: 0.36
+Nodes (4): main(), Smart Agriculture System: Idempotent CSV Uploader This script prevents duplicate, Generates a deterministic ID: hash(timestamp + crop_id), SmartFirestoreUploader
 
 ### Community 23 - "Community 23"
 Cohesion: 0.43
@@ -195,28 +195,28 @@ Cohesion: 0.32
 Nodes (7): get_active_crop_id(), get_pi_config(), Raspberry Pi Config Fetcher Calls Firebase Cloud Function to get the current cr, Test the Cloud Function connection, Call the getPiConfig Cloud Function to get current crop configuration, Get just the active crop ID (simplified version)          Returns:         st, test_connection()
 
 ### Community 27 - "Community 27"
+Cohesion: 0.43
+Nodes (6): delete_all_sensor_readings(), main(), Delete all sensor readings from Firestore and re-upload with correct column mapp, Delete all documents from sensorReadings collection, Upload sensor data with CORRECT column mapping, upload_corrected_data()
+
+### Community 28 - "Community 28"
 Cohesion: 0.57
 Nodes (5): locate_service_account(), main(), parse_float_safe(), Upload a single CSV file and return (uploaded, skipped) counts., upload_csv_file()
 
-### Community 28 - "Community 28"
+### Community 29 - "Community 29"
 Cohesion: 0.43
 Nodes (5): parse_value(), Upload Amaranthus Sensor Data CSV to Firestore (Fixed Column Mapping) Handles m, Parse value handling N/A and converting to appropriate type, Upload sensor data from CSV to Firestore with correct column mapping, upload_sensor_data_to_firestore()
 
-### Community 29 - "Community 29"
+### Community 30 - "Community 30"
 Cohesion: 0.43
 Nodes (5): parse_value(), Upload Amaranthus Sensor Data CSV to Firestore Fixed version that handles the a, Parse value handling N/A and converting to appropriate type, Upload sensor data from CSV to Firestore, upload_sensor_data_to_firestore()
 
-### Community 30 - "Community 30"
+### Community 31 - "Community 31"
 Cohesion: 0.43
 Nodes (5): parse_value(), Upload Amaranthus Sensor Data CSV to Firestore Uploads historical sensor readin, Parse value handling N/A and converting to appropriate type, Upload sensor data from CSV to Firestore, upload_sensor_data_to_firestore()
 
-### Community 31 - "Community 31"
+### Community 32 - "Community 32"
 Cohesion: 0.33
 Nodes (6): find_working_sensor(), interpret_temperature(), Find the first working DS18B20 sensor, Interpret temperature based on thresholds., Read temperature from DS18B20 using the Linux 1-Wire interface., read_temperature()
-
-### Community 32 - "Community 32"
-Cohesion: 0.4
-Nodes (3): ProtectedRoute(), AuthProvider(), useAuth()
 
 ### Community 33 - "Community 33"
 Cohesion: 0.8
@@ -234,29 +234,29 @@ Nodes (4): calculate_crc(), get_nutrient_status(), main(), Get nutrient status b
 Cohesion: 0.67
 Nodes (3): main(), Return a row with values aligned to EXPECTED_COLUMNS.      The source rows con, realign_row()
 
-### Community 42 - "Community 42"
+### Community 43 - "Community 43"
 Cohesion: 0.5
 Nodes (3): Setup Script: Create piConfigs Collection in Firestore ========================, Create piConfigs document in Firestore, setup_pi_config()
 
 ## Knowledge Gaps
-- **87 isolated node(s):** `comprehensive_test.py`, `CSV Structure Diagnostic - Find out why uploads are failing`, `Complete Guide: Upload Historical CSV Data to Cloud Firestore Author: Smart Agri`, `Handles uploading historical CSV data directly into Cloud Firestore`, `Initialize Firebase Firestore connection` (+82 more)
+- **89 isolated node(s):** `comprehensive_test.py`, `CSV Structure Diagnostic - Find out why uploads are failing`, `Complete Guide: Upload Historical CSV Data to Cloud Firestore Author: Smart Agri`, `Handles uploading historical CSV data directly into Cloud Firestore`, `Initialize Firebase Firestore connection` (+84 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **16 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `FirestoreService` connect `Community 3` to `Community 0`, `Community 1`, `Community 32`, `Community 65`, `Community 41`, `Community 9`, `Community 14`, `Community 15`, `Community 50`?**
-  _High betweenness centrality (0.081) - this node is a cross-community bridge._
-- **Why does `NotificationService` connect `Community 6` to `Community 0`, `Community 1`?**
-  _High betweenness centrality (0.030) - this node is a cross-community bridge._
-- **Why does `IconLeaf()` connect `Community 1` to `Community 0`, `Community 14`?**
-  _High betweenness centrality (0.017) - this node is a cross-community bridge._
+- **Why does `FirestoreService` connect `Community 1` to `Community 0`, `Community 2`, `Community 3`, `Community 10`, `Community 14`, `Community 15`?**
+  _High betweenness centrality (0.079) - this node is a cross-community bridge._
+- **Why does `NotificationService` connect `Community 6` to `Community 0`, `Community 3`?**
+  _High betweenness centrality (0.029) - this node is a cross-community bridge._
+- **Why does `IconLeaf()` connect `Community 3` to `Community 0`, `Community 14`?**
+  _High betweenness centrality (0.016) - this node is a cross-community bridge._
 - **What connects `comprehensive_test.py`, `CSV Structure Diagnostic - Find out why uploads are failing`, `Complete Guide: Upload Historical CSV Data to Cloud Firestore Author: Smart Agri` to the rest of the system?**
-  _87 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _89 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.07 - nodes in this community are weakly interconnected._
 - **Should `Community 1` be split into smaller, more focused modules?**
-  _Cohesion score 0.07 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.04 - nodes in this community are weakly interconnected._
 - **Should `Community 2` be split into smaller, more focused modules?**
-  _Cohesion score 0.1 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07 - nodes in this community are weakly interconnected._

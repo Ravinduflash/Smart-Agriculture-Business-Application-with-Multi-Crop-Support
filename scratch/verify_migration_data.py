@@ -4,7 +4,7 @@ import os
 
 def verify_sas_migration():
     print("=" * 60)
-    print("SAS Migration Verification - Project: sas-web-app-e7cc5")
+    print("SAS Migration Verification - Project: gen-lang-client-0092156800")
     print("=" * 60)
     
     # Path to service account key in root
@@ -22,7 +22,7 @@ def verify_sas_migration():
             firebase_admin.initialize_app(cred)
         
         db = firestore.client(database='(default)')
-        print(f"✓ Connected to Firestore project: sas-web-app-e7cc5")
+        print(f"✓ Connected to Firestore project: gen-lang-client-0092156800")
         
         # 1. Check piConfigs
         print("\nChecking piConfigs collection...")

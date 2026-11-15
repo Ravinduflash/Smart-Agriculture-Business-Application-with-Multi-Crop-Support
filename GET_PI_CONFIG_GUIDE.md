@@ -30,7 +30,7 @@ firebase deploy --only functions:getPiConfig
 Expected output:
 ```
 ✔  functions[getPiConfig(us-central1)]: Successful create operation.
-Function URL: https://us-central1-sas-web-app-e7cc5.cloudfunctions.net/getPiConfig
+Function URL: https://us-central1-gen-lang-client-0092156800.cloudfunctions.net/getPiConfig
 ```
 
 **Important**: Copy the Function URL!

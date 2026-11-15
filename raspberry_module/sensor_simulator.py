@@ -11,6 +11,7 @@ The script will send data every 5 minutes (300 seconds) by default.
 Press Ctrl+C to stop the simulation.
 """
 
+import os
 import random
 import time
 from datetime import datetime
@@ -22,8 +23,8 @@ import json
 # =================================================================================
 
 # --- Cloud Functions Configuration ---
-CLOUD_FUNCTION_INGEST_URL = "https://asia-south1-sas-web-app-e7cc5.cloudfunctions.net/ingest_sensor_data"
-CLOUD_FUNCTION_GET_CONFIG_URL = "https://asia-south1-sas-web-app-e7cc5.cloudfunctions.net/get_pi_config"
+CLOUD_FUNCTION_INGEST_URL = "https://asia-south1-gen-lang-client-0092156800.cloudfunctions.net/ingest_sensor_data"
+CLOUD_FUNCTION_GET_CONFIG_URL = "https://asia-south1-gen-lang-client-0092156800.cloudfunctions.net/get_pi_config"
 
 # --- Raspberry Pi Configuration ---
 PI_ID = "raspberry_pi_01"  # Unique identifier for this Raspberry Pi
@@ -220,13 +221,15 @@ def send_to_cloud_function(sensor_data):
     This is the modern, scalable approach.
     """
     try:
+        # A cold Cloud Function start can take well over 10 s; allow for it so
+        # the first request of a run does not abort the whole upload.
         response = requests.post(
             CLOUD_FUNCTION_INGEST_URL,
             json=sensor_data,
             headers={'Content-Type': 'application/json'},
-            timeout=10
+            timeout=60
         )
-        
+
         if response.status_code == 200:
             result = response.json()
             if result.get('success'):
@@ -363,8 +366,168 @@ class SensorSimulator:
 # --- MAIN APPLICATION ---
 # =================================================================================
 
+# Replay sources.
+#
+# 'pi' is the default: the Pi's local CSV is the authoritative record with all
+# 13 channels, whereas the ThingSpeak free tier caps a channel at 8 fields, so
+# replaying that export leaves air pressure, rain and the three gas channels
+# empty on the dashboard. The chosen window is from the D3a deployment, which
+# has correctly-scaled gas readings and non-zero NPK throughout — unlike the
+# October tail (NPK reads zero) or D1/D2 (gas channels ~150x out of range).
+BACKFILL_SOURCES = {
+    "pi": {
+        "path": ("..", "amaranthus_3rd_part1_cleaned.csv"),
+        "window": ("2025-08-13 17:22:00", "2025-08-14 17:35:00"),
+        "note": "Pi log, D3a window — all 13 channels, CO2 225-644 ppm, "
+                "N 2-23 / P 52-101 / K 45-94 mg/kg",
+    },
+    "pi_latest": {
+        "path": ("..", "sensor_log_cleaned.csv"),
+        "window": None,          # most recent rows
+        "note": "Pi log tail (October deployment; NPK reads zero)",
+    },
+    "thingspeak": {
+        "path": ("..", "thingspeak", "thingspeak_mapped.csv"),
+        "window": ("2025-07-23 15:35:00", "2025-07-24 15:47:00"),
+        "note": "ThingSpeak export — only 8 channels (no pressure/rain/gas)",
+    },
+}
+
+
+def backfill_from_field_data(hours=24, step_minutes=5, dry_run=True,
+                             source="thingspeak"):
+    """Replay REAL recorded field data with timestamps shifted so the newest
+    reading lands at 'now'.
+
+    The ONNX microclimate forecasters need an uninterrupted 24-hour history
+    before they can produce a forecast; live simulation would take 24 real
+    hours to build that up. This replays a real recorded window instead of
+    random values, so the diurnal cycle the models were trained on is
+    genuinely present.
+
+    Every document is tagged `data_source: 'backfill_simulation'` so the
+    inserted rows can be identified and removed later.
+    """
+    import csv as _csv
+    from datetime import timedelta
+
+    cfg = BACKFILL_SOURCES.get(source)
+    if cfg is None:
+        print(f"✗ Unknown source '{source}'. "
+              f"Choose from: {', '.join(BACKFILL_SOURCES)}")
+        return
+
+    here = os.path.dirname(os.path.abspath(__file__))
+    source_csv = os.path.join(here, *cfg["path"])
+    if not os.path.exists(source_csv):
+        print(f"✗ Source data not found: {source_csv}")
+        if source == "thingspeak":
+            print("   Run thingspeak/map_thingspeak_fields.py first, or use "
+                  "--source pi")
+        return
+
+    print(f"Source: {source} — {cfg['note']}")
+    with open(source_csv, newline="") as fh:
+        rows = list(_csv.DictReader(fh))
+
+    needed = int((hours * 60) / step_minutes)
+    if cfg["window"]:
+        lo, hi = cfg["window"]
+        rows = [r for r in rows if lo <= r["timestamp"] <= hi][:needed]
+    else:
+        rows = rows[-needed:]
+    if len(rows) < needed:
+        print(f"⚠️  Only {len(rows)} rows available (wanted {needed})")
+
+    # shift timestamps so the last row sits at 'now'
+    now = datetime.now()
+    n = len(rows)
+    numeric = [
+        "air_temp_c", "humidity_percent", "water_soil_temp_c",
+        "air_pressure_hpa", "soil_moisture_raw", "light_level_raw",
+        "rain_level_raw", "co2_ppm", "nh3_ppm", "voc_ppm",
+        "nitrogen_mg_kg", "phosphorus_mg_kg", "potassium_mg_kg",
+    ]
+
+    absent = [c for c in numeric if rows and c not in rows[0]]
+    if absent:
+        print(f"⚠️  This source has no {', '.join(absent)} channel(s); those "
+              f"fields will be absent from the uploaded readings.")
+
+    print(f"\n{'DRY RUN: ' if dry_run else ''}Backfilling {n} readings "
+          f"({hours} h at {step_minutes}-min spacing) for crop '{CROP_ID}'")
+    print(f"Window: {now - timedelta(minutes=step_minutes * (n - 1))} -> {now}\n")
+
+    sent = skipped = failed = 0
+    for i, row in enumerate(rows):
+        ts = now - timedelta(minutes=step_minutes * (n - 1 - i))
+        payload = {"timestamp": ts.strftime("%Y-%m-%d %H:%M:%S"),
+                   "crop_id": CROP_ID,
+                   "data_source": "backfill_simulation"}
+        # Keep every 5-minute slot so the replayed series stays evenly
+        # spaced; drop only the individual fields that are missing (real
+        # sensor dropouts), which the client bridges like any short gap.
+        dropped = 0
+        for key, value in row.items():
+            if key in ("timestamp", "crop_id", "entry_id"):
+                continue
+            if key in numeric:
+                try:
+                    payload[key] = float(value)
+                except (TypeError, ValueError):
+                    dropped += 1
+            else:
+                payload[key] = value
+        if dropped:
+            skipped += 1
+
+        if dry_run:
+            sent += 1
+            continue
+
+        # Retry transient failures rather than abandoning the whole backfill;
+        # only give up on a reading after three attempts.
+        for attempt in range(3):
+            if send_to_cloud_function(payload):
+                sent += 1
+                break
+            if attempt < 2:
+                time.sleep(2 * (attempt + 1))
+        else:
+            failed += 1
+            print(f"  reading {i + 1}/{n} failed after 3 attempts")
+            if failed >= 10:
+                print("✗ Too many consecutive failures; stopping.")
+                break
+
+        if (i + 1) % 25 == 0:
+            print(f"  ... {i + 1}/{n} processed ({sent} sent)")
+
+    print(f"\n{'Would send' if dry_run else 'Sent'}: {sent} readings"
+          f"{f' ({skipped} had one or more sensor dropouts)' if skipped else ''}")
+    if dry_run:
+        print("Re-run with --execute to actually upload.")
+
+
 def main():
     """Main simulation loop"""
+    import argparse
+    parser = argparse.ArgumentParser(
+        description="Simulate the Raspberry Pi sensor node.")
+    parser.add_argument("--backfill", action="store_true",
+                        help="upload 24 h of real recorded field data with "
+                             "shifted timestamps (needed before the ONNX "
+                             "forecasters can run), then exit")
+    parser.add_argument("--hours", type=float, default=24,
+                        help="hours of history to backfill (default 24)")
+    parser.add_argument("--source", default="pi",
+                        choices=sorted(BACKFILL_SOURCES),
+                        help="which recorded dataset to replay (default 'pi': "
+                             "all 13 channels with clean gas and real NPK)")
+    parser.add_argument("--execute", action="store_true",
+                        help="actually write to Firestore (default is a dry run)")
+    args = parser.parse_args()
+
     print("=" * 60)
     print("Smart Agriculture Sensor Simulator (Cloud Functions)")
     print("=" * 60)
@@ -384,7 +547,12 @@ def main():
         CROP_ID = active_crop_id
     else:
         print(f"⚠️  Failed to fetch crop profile. Using default: {CROP_ID}")
-    
+
+    if args.backfill:
+        backfill_from_field_data(hours=args.hours, dry_run=not args.execute,
+                                 source=args.source)
+        return
+
     # Initialize simulator
     simulator = SensorSimulator()
     

@@ -4,8 +4,9 @@ import { ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid, Tool
 import DashboardCard from '../components/DashboardCard';
 import ChartCard from '../components/ChartCard';
 import { Sensor, ChartData, PieChartData, SensorType, SoilMoistureStatusType, GeneralSensorStatus, TemperatureStatusType, HumidityStatusType, generalSensorStatusValues } from '../types';
-import { getMockSensors, getMockYieldPrediction, getMockDiseaseDetection, getMockSoilQuality } from '../services/mockDataService';
-import { IconWaterDrop, IconSun, IconLeaf, IconChip, IconChevronDown } from '../constants'; 
+import { getMockSensors } from '../services/mockDataService';
+import { runOnnxInsights, FaultResult } from '../services/onnxMlService';
+import { IconWaterDrop, IconSun, IconLeaf, IconChip, IconChevronDown } from '../constants';
 import Spinner from '../components/Spinner';
 import { getFarmingAdvice } from '../services/geminiService';
 import GeminiResponseDisplay from '../components/GeminiResponseDisplay';
@@ -16,6 +17,9 @@ import { firestoreService } from '../src/services/firestoreService';
 import { mapFirestoreReadingToSensors } from '../services/firestoreSensorMapper';
 import { notificationService } from '../services/notificationService';
 
+/** Set to true to restore the "Upcoming Model Visualizations" placeholders. */
+const SHOW_UPCOMING_MODEL_PLACEHOLDERS = false;
+
 const POLLING_INTERVAL = 20000; // 20 seconds
 const AI_ADVICE_INTERVAL = 300000; // 5 minutes (300,000 ms)
 
@@ -25,8 +29,9 @@ const DashboardPage: React.FC = () => {
   const navigate = useNavigate();
   const [sensors, setSensors] = useState<Sensor[]>([]);
   const sensorsRef = useRef(sensors); // Ref to track current sensors for interval callback
-  const [yieldPrediction, setYieldPrediction] = useState<ChartData[]>([]);
-  const [diseaseData, setDiseaseData] = useState<PieChartData[]>([]);
+  const [forecastChart, setForecastChart] = useState<ChartData[]>([]);
+  const [sensorHealth, setSensorHealth] = useState<FaultResult | null>(null);
+  const [forecastNote, setForecastNote] = useState<string | null>(null);
   const [soilQualityData, setSoilQualityData] = useState<PieChartData[]>([]);
   const [farmingAdvice, setFarmingAdvice] = useState<string | null>(null);
   const [isLoadingSensors, setIsLoadingSensors] = useState<boolean>(true);
@@ -91,12 +96,32 @@ const DashboardPage: React.FC = () => {
   useEffect(() => {
     loadSensorData(true); // Initial load
 
-    setYieldPrediction(getMockYieldPrediction());
-    setDiseaseData([
-      { name: t('dashboard.healthy'), value: 95, color: '#10B981' },
-      { name: t('dashboard.diseased'), value: 5, color: '#EF4444' },
-    ]);
-    
+    // Run the field-trained ONNX models on the latest Firestore readings.
+    const loadOnnxInsights = async () => {
+      try {
+        const insights = await runOnnxInsights('crop_1762085977354');
+        setSensorHealth(insights.fault);
+        const temp = insights.forecasts.filter((f) => f.target === 'air_temp_c');
+        if (temp.length > 0) {
+          const now = temp[0].current;
+          setForecastChart([
+            ...(now != null ? [{ name: t('onnx.now'), value: Number(now.toFixed(1)) }] : []),
+            ...['1h', '6h', '24h'].map((h) => {
+              const f = temp.find((x) => x.horizon === h);
+              return f ? { name: `+${h}`, value: Number(f.value.toFixed(1)) } : null;
+            }).filter((d): d is ChartData => d !== null),
+          ]);
+        } else {
+          setForecastNote(insights.skipReason
+            ?? t('dashboard.forecast.noData'));
+        }
+      } catch (e) {
+        setForecastNote(e instanceof Error ? e.message : t('dashboard.forecast.unavailable'));
+      }
+    };
+    loadOnnxInsights();
+
+
     // Load real soil quality data from Firestore
     const loadSoilQualityData = async () => {
       setIsLoadingSoilQuality(true);
@@ -206,8 +231,13 @@ const DashboardPage: React.FC = () => {
         const moistureSensor = sensorsRef.current.find(s => s.type === SensorType.SoilMoisture);
         
         if (tempSensor && moistureSensor && moistureSensor.status && tempSensor.status) {
-          const tempValue = typeof tempSensor.currentValue === 'number' ? tempSensor.currentValue : 
-                            (typeof tempSensor.currentValue === 'string' ? parseFloatSafe(tempSensor.currentValue) : null);
+          // parseFloatSafe was referenced here but never defined, which threw
+          // a ReferenceError whenever a string temperature reached this path.
+          const parsed = typeof tempSensor.currentValue === 'string'
+            ? Number.parseFloat(tempSensor.currentValue) : null;
+          const tempValue = typeof tempSensor.currentValue === 'number'
+            ? tempSensor.currentValue
+            : (parsed != null && Number.isFinite(parsed) ? parsed : null);
           
           // The getFarmingAdvice function expects a single moistureStatusKey.
           // We can combine or prioritize. For now, let's pass soil moisture status.
@@ -408,45 +438,70 @@ const DashboardPage: React.FC = () => {
       )}
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6">
-        <div data-help-id="yield-prediction-chart">
-          <ChartCard 
-            title={t('dashboard.yieldPrediction')} 
-            subtitle={t('dashboard.yieldPrediction.subtitle')}
-            tooltipContent={getChartTooltip('YIELD_PREDICTION')}
+        {/* Real forecast from the field-trained ONNX ridge models. The former
+            "Yield Prediction" and "Disease Detection" charts here plotted
+            hardcoded placeholder values and have been removed. */}
+        <div data-help-id="microclimate-forecast-chart">
+          <ChartCard
+            title={t('dashboard.microclimateForecast')}
+            subtitle={t('dashboard.microclimateForecast.subtitle')}
           >
-            <ResponsiveContainer width="100%" height="100%">
-              <LineChart data={yieldPrediction} margin={{ top: 5, right: 20, left: -10, bottom: 5 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e0e0e0" />
-                <XAxis dataKey="name" tick={{ fill: '#6B7280', fontSize: 12 }} />
-                <YAxis tick={{ fill: '#6B7280', fontSize: 12 }} />
-                <RechartsTooltip contentStyle={{ backgroundColor: 'white', border: '1px solid #ccc', borderRadius: '4px' }} />
-                <Legend wrapperStyle={{ fontSize: '12px' }} />
-                <Line type="monotone" dataKey="value" name={t('dashboard.charts.legend.predictedYield')} stroke="#10B981" strokeWidth={2} dot={{ r: 4 }} activeDot={{ r: 6 }} />
-              </LineChart>
-            </ResponsiveContainer>
+            {forecastChart.length > 0 ? (
+              <ResponsiveContainer width="100%" height="100%">
+                <LineChart data={forecastChart} margin={{ top: 5, right: 20, left: -10, bottom: 5 }}>
+                  <CartesianGrid strokeDasharray="3 3" stroke="#e0e0e0" />
+                  <XAxis dataKey="name" tick={{ fill: '#6B7280', fontSize: 12 }} />
+                  <YAxis unit="°C" domain={['auto', 'auto']} tick={{ fill: '#6B7280', fontSize: 12 }} />
+                  <RechartsTooltip contentStyle={{ backgroundColor: 'white', border: '1px solid #ccc', borderRadius: '4px' }} />
+                  <Legend wrapperStyle={{ fontSize: '12px' }} />
+                  <Line type="monotone" dataKey="value" name={t('dashboard.forecast.legendAirTemp')} stroke="#10B981" strokeWidth={2} dot={{ r: 4 }} activeDot={{ r: 6 }} />
+                </LineChart>
+              </ResponsiveContainer>
+            ) : (
+              <div className="flex items-center justify-center h-full text-sm text-textMedium text-center px-4">
+                {forecastNote ?? t('dashboard.forecast.loading')}
+              </div>
+            )}
           </ChartCard>
         </div>
 
-        <div data-help-id="disease-detection-chart">
-          <ChartCard 
-            title={t('dashboard.diseaseDetection')} 
-            subtitle={t('dashboard.diseaseDetection.subtitle')}
-            tooltipContent={getChartTooltip('DISEASE_DETECTION')}
+        <div data-help-id="sensor-health-chart">
+          <ChartCard
+            title={t('dashboard.sensorHealth')}
+            subtitle={t('dashboard.sensorHealth.subtitle')}
           >
-            <ResponsiveContainer width="100%" height="100%">
-              <PieChart>
-                <Pie data={diseaseData} dataKey="value" nameKey="name" cx="50%" cy="50%" outerRadius={80} labelLine={false} label={({ name, percent }) => `${name}: ${(percent * 100).toFixed(0)}%`} >
-                  {diseaseData.map((entry, index) => (
-                    <Cell key={`cell-${index}`} fill={entry.color} />
-                  ))}
-                </Pie>
-                <RechartsTooltip contentStyle={{ backgroundColor: 'white', border: '1px solid #ccc', borderRadius: '4px' }} />
-                <Legend wrapperStyle={{ fontSize: '12px' }} />
-              </PieChart>
-            </ResponsiveContainer>
+            <div className="flex flex-col items-center justify-center h-full px-4 text-center">
+              {sensorHealth ? (
+                <>
+                  <p className={sensorHealth.isFault
+                    ? 'text-red-600 text-lg font-semibold'
+                    : 'text-emerald-700 text-lg font-semibold'}>
+                    {sensorHealth.isFault
+                      ? `⚠ ${t('dashboard.sensorHealth.fault')} — ${sensorHealth.worstChannel}`
+                      : `✓ ${t('dashboard.sensorHealth.ok')}`}
+                  </p>
+                  <p className="text-sm text-textMedium mt-2">
+                    {`Reconstruction error ${sensorHealth.score.toFixed(3)} vs threshold ${sensorHealth.threshold.toFixed(3)}`}
+                  </p>
+                  <p className="text-xs text-textMedium mt-1">
+                    {`Latest reading ${sensorHealth.timestamp}`}
+                  </p>
+                </>
+              ) : (
+                <p className="text-sm text-textMedium">
+                  {forecastNote ?? t('dashboard.sensorHealth.loading')}
+                </p>
+              )}
+            </div>
           </ChartCard>
         </div>
-        
+
+        {/* "Upcoming Model Visualizations" hidden: these placeholders advertised
+            planting/harvest/crop-recommendation models as "in development",
+            but those functions now ship in the ML Models page as
+            knowledge-based advisories. Several of their i18n keys were also
+            missing and rendered as raw key strings. */}
+        {SHOW_UPCOMING_MODEL_PLACEHOLDERS && (
         <div className="lg:col-span-2 bg-card p-6 rounded-xl shadow-lg">
           <button
             onClick={() => setIsUpcomingModelsOpen(!isUpcomingModelsOpen)}
@@ -533,6 +588,7 @@ const DashboardPage: React.FC = () => {
             </div>
           )}
         </div>
+        )}
 
         <div data-help-id="soil-quality-chart" className="lg:col-span-2">
           <ChartCard 

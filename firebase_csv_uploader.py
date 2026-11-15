@@ -101,8 +101,8 @@ if __name__ == "__main__":
     # Use relative paths or exact absolute paths
     CREDENTIALS_PATH = r'serviceAccountKey.json'
     
-    # Active Project: sas-web-app-e7cc5
-    PROJECT_ID = 'sas-web-app-e7cc5' 
+    # Active Project: gen-lang-client-0092156800
+    PROJECT_ID = 'gen-lang-client-0092156800' 
     
     CSV_FILE = r'amaranthus_3rd_part2_cleaned.csv'
     

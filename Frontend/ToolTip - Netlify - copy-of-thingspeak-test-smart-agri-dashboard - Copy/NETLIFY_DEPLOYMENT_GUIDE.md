@@ -92,9 +92,9 @@ netlify deploy --prod --dir=dist
    | Variable Name | Value |
    |--------------|-------|
    | `VITE_FIREBASE_API_KEY` | `YOUR_FIREBASE_API_KEY` |
-   | `VITE_FIREBASE_AUTH_DOMAIN` | `sas-web-app-e7cc5.firebaseapp.com` |
-   | `VITE_FIREBASE_PROJECT_ID` | `sas-web-app-e7cc5` |
-   | `VITE_FIREBASE_STORAGE_BUCKET` | `sas-web-app-e7cc5.firebasestorage.app` |
+   | `VITE_FIREBASE_AUTH_DOMAIN` | `gen-lang-client-0092156800.firebaseapp.com` |
+   | `VITE_FIREBASE_PROJECT_ID` | `gen-lang-client-0092156800` |
+   | `VITE_FIREBASE_STORAGE_BUCKET` | `gen-lang-client-0092156800.firebasestorage.app` |
    | `VITE_FIREBASE_MESSAGING_SENDER_ID` | `1072927979193` |
    | `VITE_FIREBASE_APP_ID` | `1:1072927979193:web:7f5be918d06db67c944d68` |
    | `VITE_FIREBASE_MEASUREMENT_ID` | `G-XK0LQHN7QS` |
@@ -109,7 +109,7 @@ netlify deploy --prod --dir=dist
 
 ## Step 5: Configure Firebase Security Rules (5 minutes)
 
-1. Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/rules
+1. Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/rules
 
 2. Replace with these rules:
 
@@ -175,7 +175,7 @@ service cloud.firestore {
 
 ## Step 6: Enable Firebase Authentication (3 minutes)
 
-1. Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/authentication/providers
+1. Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/authentication/providers
 
 2. Enable **Email/Password**:
    - Click **Email/Password**
@@ -266,7 +266,7 @@ enableIndexedDbPersistence(db).catch((err) => {
 
 For better query performance, create composite indexes:
 
-1. Go to: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/indexes
+1. Go to: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/indexes
 2. Create index for `sensorReadings`:
    - Collection: `sensorReadings`
    - Fields: `cropProfileId` (Ascending), `timestamp` (Descending)
@@ -306,9 +306,9 @@ Now every push to `main` auto-deploys! 🚀
 ## Important URLs
 
 - **Netlify Dashboard**: https://app.netlify.com
-- **Firebase Console**: https://console.firebase.google.com/project/sas-web-app-e7cc5
-- **Firestore Database**: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/databases/(default)
-- **Security Rules**: https://console.firebase.google.com/project/sas-web-app-e7cc5/firestore/rules
+- **Firebase Console**: https://console.firebase.google.com/project/gen-lang-client-0092156800
+- **Firestore Database**: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/databases/(default)
+- **Security Rules**: https://console.firebase.google.com/project/gen-lang-client-0092156800/firestore/rules
 
 ---
 

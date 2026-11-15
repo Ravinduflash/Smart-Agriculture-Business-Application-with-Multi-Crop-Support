@@ -9,7 +9,7 @@
       "source_file": "check_categorical_shifts.py",
       "source_location": "L1",
       "id": "check_categorical_shifts_py",
-      "community": 45,
+      "community": 44,
       "norm_label": "check_categorical_shifts.py"
     },
     {
@@ -18,7 +18,7 @@
       "source_file": "check_categorical_shifts.py",
       "source_location": "L4",
       "id": "smart_agriculture_business_application_with_multi_crop_support_check_categorical_shifts_is_numeric",
-      "community": 45,
+      "community": 44,
       "norm_label": "is_numeric()"
     },
     {
@@ -27,7 +27,7 @@
       "source_file": "check_categorical_shifts.py",
       "source_location": "L11",
       "id": "smart_agriculture_business_application_with_multi_crop_support_check_categorical_shifts_check_file",
-      "community": 45,
+      "community": 44,
       "norm_label": "check_file()"
     },
     {
@@ -36,7 +36,7 @@
       "source_file": "check_npk_logic.py",
       "source_location": "L1",
       "id": "check_npk_logic_py",
-      "community": 54,
+      "community": 52,
       "norm_label": "check_npk_logic.py"
     },
     {
@@ -45,7 +45,7 @@
       "source_file": "check_npk_logic.py",
       "source_location": "L3",
       "id": "smart_agriculture_business_application_with_multi_crop_support_check_npk_logic_check_npk_logic",
-      "community": 54,
+      "community": 52,
       "norm_label": "check_npk_logic()"
     },
     {
@@ -54,7 +54,7 @@
       "source_file": "clean_amaranthus_datasets.py",
       "source_location": "L1",
       "id": "clean_amaranthus_datasets_py",
-      "community": 55,
+      "community": 53,
       "norm_label": "clean_amaranthus_datasets.py"
     },
     {
@@ -63,7 +63,7 @@
       "source_file": "clean_amaranthus_datasets.py",
       "source_location": "L5",
       "id": "smart_agriculture_business_application_with_multi_crop_support_clean_amaranthus_datasets_clean_dataset",
-      "community": 55,
+      "community": 53,
       "norm_label": "clean_dataset()"
     },
     {
@@ -72,7 +72,7 @@
       "source_file": "raspberry_module/mq135gas_sensor_clean.py",
       "source_location": "L1",
       "id": "comprehensive_test_py",
-      "community": 71,
+      "community": 68,
       "norm_label": "comprehensive_test.py"
     },
     {
@@ -81,7 +81,7 @@
       "source_file": "detect_misalignment.py",
       "source_location": "L1",
       "id": "detect_misalignment_py",
-      "community": 56,
+      "community": 54,
       "norm_label": "detect_misalignment.py"
     },
     {
@@ -90,7 +90,7 @@
       "source_file": "detect_misalignment.py",
       "source_location": "L4",
       "id": "smart_agriculture_business_application_with_multi_crop_support_detect_misalignment_detect_misalignment",
-      "community": 56,
+      "community": 54,
       "norm_label": "detect_misalignment()"
     },
     {
@@ -99,7 +99,7 @@
       "source_file": "diagnose_csv.py",
       "source_location": "L1",
       "id": "diagnose_csv_py",
-      "community": 57,
+      "community": 55,
       "norm_label": "diagnose_csv.py"
     },
     {
@@ -108,7 +108,7 @@
       "source_file": "diagnose_csv.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_diagnose_csv_rationale_1",
-      "community": 57,
+      "community": 55,
       "norm_label": "csv structure diagnostic - find out why uploads are failing"
     },
     {
@@ -117,7 +117,7 @@
       "source_file": "diagnose_shifts.py",
       "source_location": "L1",
       "id": "diagnose_shifts_py",
-      "community": 58,
+      "community": 56,
       "norm_label": "diagnose_shifts.py"
     },
     {
@@ -126,7 +126,7 @@
       "source_file": "diagnose_shifts.py",
       "source_location": "L4",
       "id": "smart_agriculture_business_application_with_multi_crop_support_diagnose_shifts_check_shifts",
-      "community": 58,
+      "community": 56,
       "norm_label": "check_shifts()"
     },
     {
@@ -135,7 +135,7 @@
       "source_file": "find_shift.py",
       "source_location": "L1",
       "id": "find_shift_py",
-      "community": 59,
+      "community": 57,
       "norm_label": "find_shift.py"
     },
     {
@@ -144,7 +144,7 @@
       "source_file": "find_shift.py",
       "source_location": "L4",
       "id": "smart_agriculture_business_application_with_multi_crop_support_find_shift_find_shift",
-      "community": 59,
+      "community": 57,
       "norm_label": "find_shift()"
     },
     {
@@ -261,7 +261,7 @@
       "source_file": "initialize_firestore.py",
       "source_location": "L1",
       "id": "initialize_firestore_py",
-      "community": 60,
+      "community": 58,
       "norm_label": "initialize_firestore.py"
     },
     {
@@ -270,7 +270,7 @@
       "source_file": "initialize_firestore.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_initialize_firestore_rationale_1",
-      "community": 60,
+      "community": 58,
       "norm_label": "initialize firestore collections run this once to set up your database structur"
     },
     {
@@ -418,12 +418,84 @@
       "norm_label": "check if a package is installed."
     },
     {
+      "label": "smart_firebase_uploader.py",
+      "file_type": "code",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L1",
+      "id": "smart_firebase_uploader_py",
+      "community": 22,
+      "norm_label": "smart_firebase_uploader.py"
+    },
+    {
+      "label": "SmartFirestoreUploader",
+      "file_type": "code",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L24",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader",
+      "community": 22,
+      "norm_label": "smartfirestoreuploader"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L25",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader_init",
+      "community": 22,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".generate_unique_id()",
+      "file_type": "code",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L36",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader_generate_unique_id",
+      "community": 22,
+      "norm_label": ".generate_unique_id()"
+    },
+    {
+      "label": ".upload_csv()",
+      "file_type": "code",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L42",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader_upload_csv",
+      "community": 22,
+      "norm_label": ".upload_csv()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L99",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_main",
+      "community": 22,
+      "norm_label": "main()"
+    },
+    {
+      "label": "Smart Agriculture System: Idempotent CSV Uploader This script prevents duplicate",
+      "file_type": "rationale",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L1",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_rationale_1",
+      "community": 22,
+      "norm_label": "smart agriculture system: idempotent csv uploader this script prevents duplicate"
+    },
+    {
+      "label": "Generates a deterministic ID: hash(timestamp + crop_id)",
+      "file_type": "rationale",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L37",
+      "id": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_rationale_37",
+      "community": 22,
+      "norm_label": "generates a deterministic id: hash(timestamp + crop_id)"
+    },
+    {
       "label": "test_adafruit.py",
       "file_type": "code",
       "source_file": "test_adafruit.py",
       "source_location": "L1",
       "id": "test_adafruit_py",
-      "community": 61,
+      "community": 59,
       "norm_label": "test_adafruit.py"
     },
     {
@@ -432,7 +504,7 @@
       "source_file": "test_adafruit.py",
       "source_location": "L6",
       "id": "smart_agriculture_business_application_with_multi_crop_support_test_adafruit_test_adafruit_packages",
-      "community": 61,
+      "community": 59,
       "norm_label": "test_adafruit_packages()"
     },
     {
@@ -441,7 +513,7 @@
       "source_file": "test_firestore_connection.py",
       "source_location": "L1",
       "id": "test_firestore_connection_py",
-      "community": 46,
+      "community": 45,
       "norm_label": "test_firestore_connection.py"
     },
     {
@@ -450,7 +522,7 @@
       "source_file": "test_firestore_connection.py",
       "source_location": "L13",
       "id": "smart_agriculture_business_application_with_multi_crop_support_test_firestore_connection_test_firestore",
-      "community": 46,
+      "community": 45,
       "norm_label": "test_firestore()"
     },
     {
@@ -459,7 +531,7 @@
       "source_file": "test_firestore_connection.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_test_firestore_connection_rationale_1",
-      "community": 46,
+      "community": 45,
       "norm_label": "quick firestore connection test run this to verify firebase setup is working"
     },
     {
@@ -468,7 +540,7 @@
       "source_file": "test_imports.py",
       "source_location": "L1",
       "id": "test_imports_py",
-      "community": 72,
+      "community": 69,
       "norm_label": "test_imports.py"
     },
     {
@@ -477,7 +549,7 @@
       "source_file": "test_minimalmodbus.py",
       "source_location": "L1",
       "id": "test_minimalmodbus_py",
-      "community": 73,
+      "community": 70,
       "norm_label": "test_minimalmodbus.py"
     },
     {
@@ -486,7 +558,7 @@
       "source_file": "archive/cleanup_and_reupload_firestore.py",
       "source_location": "L1",
       "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_py",
-      "community": 22,
+      "community": 27,
       "norm_label": "cleanup_and_reupload_firestore.py"
     },
     {
@@ -495,7 +567,7 @@
       "source_file": "archive/cleanup_and_reupload_firestore.py",
       "source_location": "L15",
       "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_delete_all_sensor_readings",
-      "community": 22,
+      "community": 27,
       "norm_label": "delete_all_sensor_readings()"
     },
     {
@@ -504,7 +576,7 @@
       "source_file": "archive/cleanup_and_reupload_firestore.py",
       "source_location": "L47",
       "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_upload_corrected_data",
-      "community": 22,
+      "community": 27,
       "norm_label": "upload_corrected_data()"
     },
     {
@@ -513,7 +585,7 @@
       "source_file": "archive/cleanup_and_reupload_firestore.py",
       "source_location": "L173",
       "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_main",
-      "community": 22,
+      "community": 27,
       "norm_label": "main()"
     },
     {
@@ -522,7 +594,7 @@
       "source_file": "archive/cleanup_and_reupload_firestore.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_1",
-      "community": 22,
+      "community": 27,
       "norm_label": "delete all sensor readings from firestore and re-upload with correct column mapp"
     },
     {
@@ -531,7 +603,7 @@
       "source_file": "archive/cleanup_and_reupload_firestore.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_16",
-      "community": 22,
+      "community": 27,
       "norm_label": "delete all documents from sensorreadings collection"
     },
     {
@@ -540,7 +612,7 @@
       "source_file": "archive/cleanup_and_reupload_firestore.py",
       "source_location": "L48",
       "id": "smart_agriculture_business_application_with_multi_crop_support_cleanup_and_reupload_firestore_rationale_48",
-      "community": 22,
+      "community": 27,
       "norm_label": "upload sensor data with correct column mapping"
     },
     {
@@ -549,7 +621,7 @@
       "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L1",
       "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_py",
-      "community": 27,
+      "community": 28,
       "norm_label": "upload_amaranthus_3rd_datasets.py"
     },
     {
@@ -558,7 +630,7 @@
       "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L30",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_locate_service_account",
-      "community": 27,
+      "community": 28,
       "norm_label": "locate_service_account()"
     },
     {
@@ -567,7 +639,7 @@
       "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L39",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_parse_float_safe",
-      "community": 27,
+      "community": 28,
       "norm_label": "parse_float_safe()"
     },
     {
@@ -576,7 +648,7 @@
       "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L48",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_upload_csv_file",
-      "community": 27,
+      "community": 28,
       "norm_label": "upload_csv_file()"
     },
     {
@@ -585,7 +657,7 @@
       "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L160",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_main",
-      "community": 27,
+      "community": 28,
       "norm_label": "main()"
     },
     {
@@ -594,7 +666,7 @@
       "source_file": "archive/upload_amaranthus_3rd_datasets.py",
       "source_location": "L49",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_3rd_datasets_rationale_49",
-      "community": 27,
+      "community": 28,
       "norm_label": "upload a single csv file and return (uploaded, skipped) counts."
     },
     {
@@ -693,7 +765,7 @@
       "source_file": "archive/upload_amaranthus_final.py",
       "source_location": "L1",
       "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_py",
-      "community": 43,
+      "community": 39,
       "norm_label": "upload_amaranthus_final.py"
     },
     {
@@ -702,7 +774,7 @@
       "source_file": "archive/upload_amaranthus_final.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_upload_with_correct_mapping",
-      "community": 43,
+      "community": 39,
       "norm_label": "upload_with_correct_mapping()"
     },
     {
@@ -711,7 +783,7 @@
       "source_file": "archive/upload_amaranthus_final.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_rationale_1",
-      "community": 43,
+      "community": 39,
       "norm_label": "upload amaranthus data with data-aware column mapping the csv header is correct"
     },
     {
@@ -720,7 +792,7 @@
       "source_file": "archive/upload_amaranthus_FINAL_FIX.py",
       "source_location": "L1",
       "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_fix_py",
-      "community": 44,
+      "community": 40,
       "norm_label": "upload_amaranthus_final_fix.py"
     },
     {
@@ -729,7 +801,7 @@
       "source_file": "archive/upload_amaranthus_FINAL_FIX.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_fix_upload_data",
-      "community": 44,
+      "community": 40,
       "norm_label": "upload_data()"
     },
     {
@@ -738,7 +810,7 @@
       "source_file": "archive/upload_amaranthus_FINAL_FIX.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_final_fix_rationale_1",
-      "community": 44,
+      "community": 40,
       "norm_label": "final upload - simply skip the first two rows (header + bad first data row) the"
     },
     {
@@ -747,7 +819,7 @@
       "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L1",
       "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_py",
-      "community": 28,
+      "community": 29,
       "norm_label": "upload_amaranthus_fixed.py"
     },
     {
@@ -756,7 +828,7 @@
       "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_parse_value",
-      "community": 28,
+      "community": 29,
       "norm_label": "parse_value()"
     },
     {
@@ -765,7 +837,7 @@
       "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L25",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_upload_sensor_data_to_firestore",
-      "community": 28,
+      "community": 29,
       "norm_label": "upload_sensor_data_to_firestore()"
     },
     {
@@ -774,7 +846,7 @@
       "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_rationale_1",
-      "community": 28,
+      "community": 29,
       "norm_label": "upload amaranthus sensor data csv to firestore (fixed column mapping) handles m"
     },
     {
@@ -783,7 +855,7 @@
       "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L17",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_rationale_17",
-      "community": 28,
+      "community": 29,
       "norm_label": "parse value handling n/a and converting to appropriate type"
     },
     {
@@ -792,7 +864,7 @@
       "source_file": "archive/upload_amaranthus_fixed.py",
       "source_location": "L26",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_fixed_rationale_26",
-      "community": 28,
+      "community": 29,
       "norm_label": "upload sensor data from csv to firestore with correct column mapping"
     },
     {
@@ -900,7 +972,7 @@
       "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L1",
       "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_py",
-      "community": 29,
+      "community": 30,
       "norm_label": "upload_amaranthus_to_firestore.py"
     },
     {
@@ -909,7 +981,7 @@
       "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_parse_value",
-      "community": 29,
+      "community": 30,
       "norm_label": "parse_value()"
     },
     {
@@ -918,7 +990,7 @@
       "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L25",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_upload_sensor_data_to_firestore",
-      "community": 29,
+      "community": 30,
       "norm_label": "upload_sensor_data_to_firestore()"
     },
     {
@@ -927,7 +999,7 @@
       "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_rationale_1",
-      "community": 29,
+      "community": 30,
       "norm_label": "upload amaranthus sensor data csv to firestore fixed version that handles the a"
     },
     {
@@ -936,7 +1008,7 @@
       "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L17",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_rationale_17",
-      "community": 29,
+      "community": 30,
       "norm_label": "parse value handling n/a and converting to appropriate type"
     },
     {
@@ -945,7 +1017,7 @@
       "source_file": "archive/upload_amaranthus_to_firestore.py",
       "source_location": "L26",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_amaranthus_to_firestore_rationale_26",
-      "community": 29,
+      "community": 30,
       "norm_label": "upload sensor data from csv to firestore"
     },
     {
@@ -954,7 +1026,7 @@
       "source_file": "archive/upload_knowledge_base_to_firestore.py",
       "source_location": "L1",
       "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_knowledge_base_to_firestore_py",
-      "community": 47,
+      "community": 46,
       "norm_label": "upload_knowledge_base_to_firestore.py"
     },
     {
@@ -963,7 +1035,7 @@
       "source_file": "archive/upload_knowledge_base_to_firestore.py",
       "source_location": "L197",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_knowledge_base_to_firestore_main",
-      "community": 47,
+      "community": 46,
       "norm_label": "main()"
     },
     {
@@ -972,7 +1044,7 @@
       "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L1",
       "id": "d_lectures_research_sas_sas_smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_py",
-      "community": 30,
+      "community": 31,
       "norm_label": "upload_sensor_data_to_firestore.py"
     },
     {
@@ -981,7 +1053,7 @@
       "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L16",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_parse_value",
-      "community": 30,
+      "community": 31,
       "norm_label": "parse_value()"
     },
     {
@@ -990,7 +1062,7 @@
       "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L27",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_upload_sensor_data_to_firestore",
-      "community": 30,
+      "community": 31,
       "norm_label": "upload_sensor_data_to_firestore()"
     },
     {
@@ -999,7 +1071,7 @@
       "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L1",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_rationale_1",
-      "community": 30,
+      "community": 31,
       "norm_label": "upload amaranthus sensor data csv to firestore uploads historical sensor readin"
     },
     {
@@ -1008,7 +1080,7 @@
       "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L17",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_rationale_17",
-      "community": 30,
+      "community": 31,
       "norm_label": "parse value handling n/a and converting to appropriate type"
     },
     {
@@ -1017,7 +1089,7 @@
       "source_file": "archive/upload_sensor_data_to_firestore.py",
       "source_location": "L28",
       "id": "smart_agriculture_business_application_with_multi_crop_support_upload_sensor_data_to_firestore_rationale_28",
-      "community": 30,
+      "community": 31,
       "norm_label": "upload sensor data from csv to firestore"
     },
     {
@@ -1026,7 +1098,7 @@
       "source_file": "firebase-functions/index.js",
       "source_location": "L1",
       "id": "firebase_functions_index_js",
-      "community": 74,
+      "community": 71,
       "norm_label": "index.js"
     },
     {
@@ -1035,7 +1107,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/App.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_app_tsx",
-      "community": 75,
+      "community": 72,
       "norm_label": "app.tsx"
     },
     {
@@ -1044,7 +1116,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_constants_tsx",
-      "community": 4,
+      "community": 2,
       "norm_label": "constants.tsx"
     },
     {
@@ -1053,7 +1125,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L5",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_icondashboard",
-      "community": 4,
+      "community": 2,
       "norm_label": "icondashboard()"
     },
     {
@@ -1062,7 +1134,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L11",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconcrop",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconcrop()"
     },
     {
@@ -1071,7 +1143,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L17",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconsensor",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconsensor()"
     },
     {
@@ -1080,7 +1152,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L24",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconanalytics",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconanalytics()"
     },
     {
@@ -1089,7 +1161,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L30",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconnotification",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconnotification()"
     },
     {
@@ -1098,7 +1170,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L36",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconsettings",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconsettings()"
     },
     {
@@ -1107,7 +1179,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L43",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconchip",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconchip()"
     },
     {
@@ -1125,7 +1197,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L55",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconchevrondown",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconchevrondown()"
     },
     {
@@ -1134,7 +1206,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L61",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconusercircle",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconusercircle()"
     },
     {
@@ -1143,7 +1215,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L67",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconinfo",
-      "community": 9,
+      "community": 2,
       "norm_label": "iconinfo()"
     },
     {
@@ -1152,7 +1224,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L73",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconwarning",
-      "community": 9,
+      "community": 2,
       "norm_label": "iconwarning()"
     },
     {
@@ -1161,7 +1233,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L79",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconsuccess",
-      "community": 9,
+      "community": 2,
       "norm_label": "iconsuccess()"
     },
     {
@@ -1170,7 +1242,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L85",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconerror",
-      "community": 9,
+      "community": 2,
       "norm_label": "iconerror()"
     },
     {
@@ -1179,7 +1251,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L91",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconsun",
-      "community": 0,
+      "community": 2,
       "norm_label": "iconsun()"
     },
     {
@@ -1197,7 +1269,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L103",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconleaf",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconleaf()"
     },
     {
@@ -1206,7 +1278,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L109",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconlanguage",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconlanguage()"
     },
     {
@@ -1215,7 +1287,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/constants.tsx",
       "source_location": "L115",
       "id": "copy_of_thingspeak_test_smart_agri_dashboard_constants_iconchartbar",
-      "community": 4,
+      "community": 2,
       "norm_label": "iconchartbar()"
     },
     {
@@ -1224,7 +1296,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/index.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_index_tsx",
-      "community": 76,
+      "community": 73,
       "norm_label": "index.tsx"
     },
     {
@@ -1233,7 +1305,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/settingsPage.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_settingspage_tsx",
-      "community": 77,
+      "community": 74,
       "norm_label": "settingspage.tsx"
     },
     {
@@ -1242,7 +1314,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/types.ts",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_types_ts",
-      "community": 78,
+      "community": 75,
       "norm_label": "types.ts"
     },
     {
@@ -1251,7 +1323,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/vite.config.ts",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_vite_config_ts",
-      "community": 79,
+      "community": 76,
       "norm_label": "vite.config.ts"
     },
     {
@@ -1260,7 +1332,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/components/ChartCard.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_chartcard_tsx",
-      "community": 39,
+      "community": 41,
       "norm_label": "chartcard.tsx"
     },
     {
@@ -1269,7 +1341,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ChartCard.tsx",
       "source_location": "L15",
       "id": "components_chartcard_chartcard",
-      "community": 39,
+      "community": 41,
       "norm_label": "chartcard()"
     },
     {
@@ -1278,7 +1350,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/components/DashboardCard.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_dashboardcard_tsx",
-      "community": 48,
+      "community": 47,
       "norm_label": "dashboardcard.tsx"
     },
     {
@@ -1287,7 +1359,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/DashboardCard.tsx",
       "source_location": "L22",
       "id": "components_dashboardcard_dashboardcard",
-      "community": 48,
+      "community": 47,
       "norm_label": "dashboardcard()"
     },
     {
@@ -1296,7 +1368,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/GeminiResponseDisplay.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_geminiresponsedisplay_tsx",
-      "community": 80,
+      "community": 77,
       "norm_label": "geminiresponsedisplay.tsx"
     },
     {
@@ -1305,7 +1377,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/components/Header.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_header_tsx",
-      "community": 4,
+      "community": 2,
       "norm_label": "header.tsx"
     },
     {
@@ -1314,7 +1386,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Header.tsx",
       "source_location": "L30",
       "id": "components_header_getpagetitle",
-      "community": 4,
+      "community": 10,
       "norm_label": "getpagetitle()"
     },
     {
@@ -1323,7 +1395,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Header.tsx",
       "source_location": "L42",
       "id": "components_header_handlenotificationclick",
-      "community": 4,
+      "community": 10,
       "norm_label": "handlenotificationclick()"
     },
     {
@@ -1332,7 +1404,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Header.tsx",
       "source_location": "L54",
       "id": "components_header_handlelanguagechange",
-      "community": 4,
+      "community": 10,
       "norm_label": "handlelanguagechange()"
     },
     {
@@ -1341,7 +1413,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Header.tsx",
       "source_location": "L59",
       "id": "components_header_formatteddatetime",
-      "community": 4,
+      "community": 10,
       "norm_label": "formatteddatetime()"
     },
     {
@@ -1350,7 +1422,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Modal.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_modal_tsx",
-      "community": 62,
+      "community": 60,
       "norm_label": "modal.tsx"
     },
     {
@@ -1359,7 +1431,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Modal.tsx",
       "source_location": "L12",
       "id": "components_modal_modal",
-      "community": 62,
+      "community": 60,
       "norm_label": "modal()"
     },
     {
@@ -1368,7 +1440,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/components/NotificationItem.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_notificationitem_tsx",
-      "community": 9,
+      "community": 2,
       "norm_label": "notificationitem.tsx"
     },
     {
@@ -1377,7 +1449,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/NotificationItem.tsx",
       "source_location": "L7",
       "id": "components_notificationitem_notificationitem",
-      "community": 9,
+      "community": 2,
       "norm_label": "notificationitem()"
     },
     {
@@ -1386,7 +1458,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/components/Sidebar.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_sidebar_tsx",
-      "community": 4,
+      "community": 2,
       "norm_label": "sidebar.tsx"
     },
     {
@@ -1395,7 +1467,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Sidebar.tsx",
       "source_location": "L17",
       "id": "components_sidebar_navitem",
-      "community": 1,
+      "community": 2,
       "norm_label": "navitem()"
     },
     {
@@ -1404,7 +1476,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Spinner.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_components_spinner_tsx",
-      "community": 81,
+      "community": 78,
       "norm_label": "spinner.tsx"
     },
     {
@@ -1413,7 +1485,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/contexts/LanguageContext.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_contexts_languagecontext_tsx",
-      "community": 4,
+      "community": 10,
       "norm_label": "languagecontext.tsx"
     },
     {
@@ -1422,7 +1494,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/LanguageContext.tsx",
       "source_location": "L5",
       "id": "contexts_languagecontext_loadlocaledata",
-      "community": 4,
+      "community": 10,
       "norm_label": "loadlocaledata()"
     },
     {
@@ -1431,7 +1503,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/hooks/useTranslations.ts",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_hooks_usetranslations_ts",
-      "community": 4,
+      "community": 2,
       "norm_label": "usetranslations.ts"
     },
     {
@@ -1440,7 +1512,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/hooks/useTranslations.ts",
       "source_location": "L4",
       "id": "hooks_usetranslations_usetranslations",
-      "community": 4,
+      "community": 2,
       "norm_label": "usetranslations()"
     },
     {
@@ -1449,7 +1521,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/pages/AnalyticsPage.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_pages_analyticspage_tsx",
-      "community": 9,
+      "community": 2,
       "norm_label": "analyticspage.tsx"
     },
     {
@@ -1458,7 +1530,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/AnalyticsPage.tsx",
       "source_location": "L85",
       "id": "pages_analyticspage_handlegenerateinsights",
-      "community": 9,
+      "community": 2,
       "norm_label": "handlegenerateinsights()"
     },
     {
@@ -1629,7 +1701,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/pages/MLModelsPage.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_pages_mlmodelspage_tsx",
-      "community": 4,
+      "community": 2,
       "norm_label": "mlmodelspage.tsx"
     },
     {
@@ -1638,7 +1710,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/pages/NotificationsPage.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_pages_notificationspage_tsx",
-      "community": 9,
+      "community": 2,
       "norm_label": "notificationspage.tsx"
     },
     {
@@ -1647,7 +1719,7 @@
       "source_file": "Frontend/copy-of-thingspeak-test-smart-agri-dashboard/pages/SettingsPage.tsx",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_pages_settingspage_tsx",
-      "community": 82,
+      "community": 79,
       "norm_label": "settingspage.tsx"
     },
     {
@@ -1656,7 +1728,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/services/geminiService.ts",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_services_geminiservice_ts",
-      "community": 2,
+      "community": 4,
       "norm_label": "geminiservice.ts"
     },
     {
@@ -1665,7 +1737,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L21",
       "id": "services_geminiservice_getlanguageinstruction",
-      "community": 2,
+      "community": 4,
       "norm_label": "getlanguageinstruction()"
     },
     {
@@ -1674,7 +1746,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L25",
       "id": "services_geminiservice_parsejsonfromtext",
-      "community": 2,
+      "community": 4,
       "norm_label": "parsejsonfromtext()"
     },
     {
@@ -1683,7 +1755,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L43",
       "id": "services_geminiservice_getdetailederrormessage",
-      "community": 2,
+      "community": 4,
       "norm_label": "getdetailederrormessage()"
     },
     {
@@ -1692,7 +1764,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L59",
       "id": "services_geminiservice_getcropoptimalconditions",
-      "community": 2,
+      "community": 4,
       "norm_label": "getcropoptimalconditions()"
     },
     {
@@ -1701,7 +1773,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L97",
       "id": "services_geminiservice_generatedatainsights",
-      "community": 2,
+      "community": 4,
       "norm_label": "generatedatainsights()"
     },
     {
@@ -1710,7 +1782,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L134",
       "id": "services_geminiservice_getfarmingadvice",
-      "community": 2,
+      "community": 4,
       "norm_label": "getfarmingadvice()"
     },
     {
@@ -1719,7 +1791,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L163",
       "id": "services_geminiservice_getaicroprecommendations",
-      "community": 2,
+      "community": 4,
       "norm_label": "getaicroprecommendations()"
     },
     {
@@ -1728,7 +1800,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L229",
       "id": "services_geminiservice_generatecropimage",
-      "community": 2,
+      "community": 4,
       "norm_label": "generatecropimage()"
     },
     {
@@ -1737,7 +1809,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/mockDataService.ts",
       "source_location": "L1",
       "id": "frontend_copy_of_thingspeak_test_smart_agri_dashboard_services_mockdataservice_ts",
-      "community": 9,
+      "community": 2,
       "norm_label": "mockdataservice.ts"
     },
     {
@@ -1791,7 +1863,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/mockDataService.ts",
       "source_location": "L75",
       "id": "services_mockdataservice_getmocknotifications",
-      "community": 9,
+      "community": 2,
       "norm_label": "getmocknotifications()"
     },
     {
@@ -1800,7 +1872,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/mockDataService.ts",
       "source_location": "L83",
       "id": "services_mockdataservice_getmockanalyticsmetrics",
-      "community": 9,
+      "community": 2,
       "norm_label": "getmockanalyticsmetrics()"
     },
     {
@@ -1809,7 +1881,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/mockDataService.ts",
       "source_location": "L90",
       "id": "services_mockdataservice_getmockmonthlyyieldreport",
-      "community": 9,
+      "community": 2,
       "norm_label": "getmockmonthlyyieldreport()"
     },
     {
@@ -1818,7 +1890,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/mockDataService.ts",
       "source_location": "L97",
       "id": "services_mockdataservice_getmocksoilmoisturetrends",
-      "community": 9,
+      "community": 2,
       "norm_label": "getmocksoilmoisturetrends()"
     },
     {
@@ -1827,7 +1899,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/mockDataService.ts",
       "source_location": "L104",
       "id": "services_mockdataservice_getmockpestincidencereport",
-      "community": 9,
+      "community": 2,
       "norm_label": "getmockpestincidencereport()"
     },
     {
@@ -1971,7 +2043,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/App.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_app_tsx",
-      "community": 83,
+      "community": 80,
       "norm_label": "app.tsx"
     },
     {
@@ -1980,7 +2052,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/settingsPage.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_settingspage_tsx",
-      "community": 84,
+      "community": 81,
       "norm_label": "settingspage.tsx"
     },
     {
@@ -1989,7 +2061,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/vite.config.ts",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_vite_config_ts",
-      "community": 85,
+      "community": 82,
       "norm_label": "vite.config.ts"
     },
     {
@@ -1998,7 +2070,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/ChartCard.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_components_chartcard_tsx",
-      "community": 39,
+      "community": 41,
       "norm_label": "chartcard.tsx"
     },
     {
@@ -2007,7 +2079,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/DashboardCard.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_components_dashboardcard_tsx",
-      "community": 48,
+      "community": 47,
       "norm_label": "dashboardcard.tsx"
     },
     {
@@ -2016,7 +2088,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/Header.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_components_header_tsx",
-      "community": 4,
+      "community": 10,
       "norm_label": "header.tsx"
     },
     {
@@ -2025,7 +2097,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/NotificationItem.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_components_notificationitem_tsx",
-      "community": 9,
+      "community": 2,
       "norm_label": "notificationitem.tsx"
     },
     {
@@ -2034,7 +2106,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/components/Sidebar.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_components_sidebar_tsx",
-      "community": 1,
+      "community": 2,
       "norm_label": "sidebar.tsx"
     },
     {
@@ -2043,7 +2115,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/pages/AnalyticsPage.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_pages_analyticspage_tsx",
-      "community": 9,
+      "community": 2,
       "norm_label": "analyticspage.tsx"
     },
     {
@@ -2052,7 +2124,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/pages/CropManagementPage.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_pages_cropmanagementpage_tsx",
-      "community": 2,
+      "community": 0,
       "norm_label": "cropmanagementpage.tsx"
     },
     {
@@ -2079,7 +2151,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/pages/MLModelsPage.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_pages_mlmodelspage_tsx",
-      "community": 86,
+      "community": 83,
       "norm_label": "mlmodelspage.tsx"
     },
     {
@@ -2088,7 +2160,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/pages/NotificationsPage.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_pages_notificationspage_tsx",
-      "community": 9,
+      "community": 2,
       "norm_label": "notificationspage.tsx"
     },
     {
@@ -2097,7 +2169,7 @@
       "source_file": "Frontend/Netlify - copy-of-thingspeak-test-smart-agri-dashboard/pages/SettingsPage.tsx",
       "source_location": "L1",
       "id": "frontend_netlify_copy_of_thingspeak_test_smart_agri_dashboard_pages_settingspage_tsx",
-      "community": 87,
+      "community": 84,
       "norm_label": "settingspage.tsx"
     },
     {
@@ -2223,7 +2295,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/App.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_app_tsx",
-      "community": 88,
+      "community": 85,
       "norm_label": "app.tsx"
     },
     {
@@ -2232,7 +2304,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/App_Simple.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_app_simple_tsx",
-      "community": 89,
+      "community": 86,
       "norm_label": "app_simple.tsx"
     },
     {
@@ -2241,7 +2313,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_tsx",
-      "community": 1,
+      "community": 3,
       "norm_label": "constants.tsx"
     },
     {
@@ -2250,7 +2322,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L5",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_icondashboard",
-      "community": 1,
+      "community": 3,
       "norm_label": "icondashboard()"
     },
     {
@@ -2259,7 +2331,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L11",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconcrop",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconcrop()"
     },
     {
@@ -2268,7 +2340,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L17",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconsensor",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconsensor()"
     },
     {
@@ -2277,7 +2349,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L24",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconanalytics",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconanalytics()"
     },
     {
@@ -2286,7 +2358,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L30",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconnotification",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconnotification()"
     },
     {
@@ -2295,7 +2367,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L36",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconsettings",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconsettings()"
     },
     {
@@ -2304,7 +2376,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L43",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconchip",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconchip()"
     },
     {
@@ -2313,7 +2385,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L49",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconplus",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconplus()"
     },
     {
@@ -2322,7 +2394,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L55",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_icontrash",
-      "community": 1,
+      "community": 3,
       "norm_label": "icontrash()"
     },
     {
@@ -2331,7 +2403,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L61",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconchevrondown",
-      "community": 4,
+      "community": 10,
       "norm_label": "iconchevrondown()"
     },
     {
@@ -2340,7 +2412,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L67",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconusercircle",
-      "community": 4,
+      "community": 10,
       "norm_label": "iconusercircle()"
     },
     {
@@ -2349,7 +2421,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L73",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconinfo",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconinfo()"
     },
     {
@@ -2358,7 +2430,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L79",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconwarning",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconwarning()"
     },
     {
@@ -2367,7 +2439,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L85",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconsuccess",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconsuccess()"
     },
     {
@@ -2376,7 +2448,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L91",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconerror",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconerror()"
     },
     {
@@ -2385,7 +2457,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L97",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconsun",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconsun()"
     },
     {
@@ -2394,7 +2466,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L103",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconwaterdrop",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconwaterdrop()"
     },
     {
@@ -2403,7 +2475,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L109",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconleaf",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconleaf()"
     },
     {
@@ -2412,7 +2484,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L115",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconlanguage",
-      "community": 4,
+      "community": 10,
       "norm_label": "iconlanguage()"
     },
     {
@@ -2421,7 +2493,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L121",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconchartbar",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconchartbar()"
     },
     {
@@ -2430,7 +2502,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L127",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconhelp",
-      "community": 2,
+      "community": 4,
       "norm_label": "iconhelp()"
     },
     {
@@ -2439,7 +2511,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L133",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconclose",
-      "community": 2,
+      "community": 4,
       "norm_label": "iconclose()"
     },
     {
@@ -2448,7 +2520,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L139",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconsend",
-      "community": 2,
+      "community": 4,
       "norm_label": "iconsend()"
     },
     {
@@ -2457,7 +2529,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L145",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconplay",
-      "community": 2,
+      "community": 4,
       "norm_label": "iconplay()"
     },
     {
@@ -2466,7 +2538,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L151",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconstop",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconstop()"
     },
     {
@@ -2475,7 +2547,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L157",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_icondownload",
-      "community": 2,
+      "community": 4,
       "norm_label": "icondownload()"
     },
     {
@@ -2484,7 +2556,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/constants.tsx",
       "source_location": "L163",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_constants_iconrefresh",
-      "community": 1,
+      "community": 3,
       "norm_label": "iconrefresh()"
     },
     {
@@ -2493,7 +2565,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/example_add_forecast.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_example_add_forecast_ts",
-      "community": 41,
+      "community": 1,
       "norm_label": "example_add_forecast.ts"
     },
     {
@@ -2502,7 +2574,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/example_add_forecast.ts",
       "source_location": "L11",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_example_add_forecast_addforecastexample",
-      "community": 41,
+      "community": 1,
       "norm_label": "addforecastexample()"
     },
     {
@@ -2511,7 +2583,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/example_add_forecast.ts",
       "source_location": "L44",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_example_add_forecast_getforecasts",
-      "community": 41,
+      "community": 1,
       "norm_label": "getforecasts()"
     },
     {
@@ -2520,7 +2592,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/example_add_forecast.ts",
       "source_location": "L57",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_example_add_forecast_getlatestforecast",
-      "community": 41,
+      "community": 1,
       "norm_label": "getlatestforecast()"
     },
     {
@@ -2529,7 +2601,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/EXAMPLE_KNOWLEDGE_ITEMS.js",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_example_knowledge_items_js",
-      "community": 90,
+      "community": 87,
       "norm_label": "example_knowledge_items.js"
     },
     {
@@ -2538,7 +2610,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/index-minimal.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_index_minimal_tsx",
-      "community": 91,
+      "community": 88,
       "norm_label": "index-minimal.tsx"
     },
     {
@@ -2547,7 +2619,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/index.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_index_tsx",
-      "community": 32,
+      "community": 10,
       "norm_label": "index.tsx"
     },
     {
@@ -2556,7 +2628,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/MinimalApp.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_minimalapp_tsx",
-      "community": 63,
+      "community": 61,
       "norm_label": "minimalapp.tsx"
     },
     {
@@ -2565,7 +2637,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/MinimalApp.tsx",
       "source_location": "L3",
       "id": "tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_minimalapp_minimalapp",
-      "community": 63,
+      "community": 61,
       "norm_label": "minimalapp()"
     },
     {
@@ -2592,7 +2664,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/test-build.js",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_test_build_js",
-      "community": 92,
+      "community": 89,
       "norm_label": "test-build.js"
     },
     {
@@ -2610,7 +2682,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/types.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_types_ts",
-      "community": 93,
+      "community": 90,
       "norm_label": "types.ts"
     },
     {
@@ -2619,7 +2691,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ChartCard.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_chartcard_tsx",
-      "community": 39,
+      "community": 41,
       "norm_label": "chartcard.tsx"
     },
     {
@@ -2628,7 +2700,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/DashboardCard.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_dashboardcard_tsx",
-      "community": 9,
+      "community": 2,
       "norm_label": "dashboardcard.tsx"
     },
     {
@@ -2637,7 +2709,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/DashboardCard.tsx",
       "source_location": "L41",
       "id": "components_dashboardcard_handlecardkeydown",
-      "community": 9,
+      "community": 2,
       "norm_label": "handlecardkeydown()"
     },
     {
@@ -2646,7 +2718,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ErrorBoundary.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_errorboundary_tsx",
-      "community": 40,
+      "community": 42,
       "norm_label": "errorboundary.tsx"
     },
     {
@@ -2655,7 +2727,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ErrorBoundary.tsx",
       "source_location": "L14",
       "id": "components_errorboundary_constructor",
-      "community": 40,
+      "community": 42,
       "norm_label": "constructor()"
     },
     {
@@ -2664,7 +2736,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ErrorBoundary.tsx",
       "source_location": "L19",
       "id": "components_errorboundary_getderivedstatefromerror",
-      "community": 40,
+      "community": 42,
       "norm_label": "getderivedstatefromerror()"
     },
     {
@@ -2673,7 +2745,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/ErrorBoundary.tsx",
       "source_location": "L23",
       "id": "components_errorboundary_componentdidcatch",
-      "community": 40,
+      "community": 42,
       "norm_label": "componentdidcatch()"
     },
     {
@@ -2682,7 +2754,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/GeminiResponseDisplay.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_geminiresponsedisplay_tsx",
-      "community": 64,
+      "community": 62,
       "norm_label": "geminiresponsedisplay.tsx"
     },
     {
@@ -2691,7 +2763,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/GeminiResponseDisplay.tsx",
       "source_location": "L13",
       "id": "components_geminiresponsedisplay_formatjson",
-      "community": 64,
+      "community": 62,
       "norm_label": "formatjson()"
     },
     {
@@ -2700,7 +2772,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Header.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_header_tsx",
-      "community": 4,
+      "community": 10,
       "norm_label": "header.tsx"
     },
     {
@@ -2709,7 +2781,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Header.tsx",
       "source_location": "L46",
       "id": "components_header_handlesignout",
-      "community": 4,
+      "community": 10,
       "norm_label": "handlesignout()"
     },
     {
@@ -2718,7 +2790,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/NotificationItem.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_notificationitem_tsx",
-      "community": 1,
+      "community": 3,
       "norm_label": "notificationitem.tsx"
     },
     {
@@ -2727,7 +2799,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/NotificationItem.tsx",
       "source_location": "L9",
       "id": "components_notificationitem_geticon",
-      "community": 1,
+      "community": 3,
       "norm_label": "geticon()"
     },
     {
@@ -2736,7 +2808,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/NotificationItem.tsx",
       "source_location": "L19",
       "id": "components_notificationitem_getbordercolor",
-      "community": 1,
+      "community": 3,
       "norm_label": "getbordercolor()"
     },
     {
@@ -2745,7 +2817,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/NotificationItem.tsx",
       "source_location": "L29",
       "id": "components_notificationitem_formattimestamp",
-      "community": 1,
+      "community": 3,
       "norm_label": "formattimestamp()"
     },
     {
@@ -2754,7 +2826,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Sidebar.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_sidebar_tsx",
-      "community": 1,
+      "community": 3,
       "norm_label": "sidebar.tsx"
     },
     {
@@ -2763,7 +2835,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Sidebar_Fixed.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_sidebar_fixed_tsx",
-      "community": 1,
+      "community": 3,
       "norm_label": "sidebar_fixed.tsx"
     },
     {
@@ -2772,7 +2844,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/Sidebar_Fixed.tsx",
       "source_location": "L17",
       "id": "components_sidebar_fixed_navitem",
-      "community": 1,
+      "community": 3,
       "norm_label": "navitem()"
     },
     {
@@ -2781,7 +2853,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_smarthelpdesk_tsx",
-      "community": 2,
+      "community": 4,
       "norm_label": "smarthelpdesk.tsx"
     },
     {
@@ -2790,7 +2862,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk_Simple.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_smarthelpdesk_simple_tsx",
-      "community": 2,
+      "community": 4,
       "norm_label": "smarthelpdesk_simple.tsx"
     },
     {
@@ -2799,7 +2871,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk_Trained.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_components_smarthelpdesk_trained_tsx",
-      "community": 2,
+      "community": 4,
       "norm_label": "smarthelpdesk_trained.tsx"
     },
     {
@@ -2808,7 +2880,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk_Trained.tsx",
       "source_location": "L52",
       "id": "components_smarthelpdesk_trained_scrolltobottom",
-      "community": 2,
+      "community": 4,
       "norm_label": "scrolltobottom()"
     },
     {
@@ -2817,7 +2889,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk_Trained.tsx",
       "source_location": "L73",
       "id": "components_smarthelpdesk_trained_handlequestionclick",
-      "community": 2,
+      "community": 4,
       "norm_label": "handlequestionclick()"
     },
     {
@@ -2826,7 +2898,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk_Trained.tsx",
       "source_location": "L78",
       "id": "components_smarthelpdesk_trained_sendmessage",
-      "community": 2,
+      "community": 4,
       "norm_label": "sendmessage()"
     },
     {
@@ -2835,7 +2907,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk_Trained.tsx",
       "source_location": "L117",
       "id": "components_smarthelpdesk_trained_handlesubmit",
-      "community": 2,
+      "community": 4,
       "norm_label": "handlesubmit()"
     },
     {
@@ -2844,7 +2916,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk_Trained.tsx",
       "source_location": "L123",
       "id": "components_smarthelpdesk_trained_handlekeypress",
-      "community": 2,
+      "community": 4,
       "norm_label": "handlekeypress()"
     },
     {
@@ -2853,7 +2925,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk_Trained.tsx",
       "source_location": "L130",
       "id": "components_smarthelpdesk_trained_togglechat",
-      "community": 2,
+      "community": 4,
       "norm_label": "togglechat()"
     },
     {
@@ -2862,7 +2934,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/components/SmartHelpDesk_Trained.tsx",
       "source_location": "L134",
       "id": "components_smarthelpdesk_trained_resetchat",
-      "community": 2,
+      "community": 4,
       "norm_label": "resetchat()"
     },
     {
@@ -3042,7 +3114,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/HelpModeContext.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_contexts_helpmodecontext_tsx",
-      "community": 2,
+      "community": 4,
       "norm_label": "helpmodecontext.tsx"
     },
     {
@@ -3051,7 +3123,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/HelpModeContext.tsx",
       "source_location": "L25",
       "id": "contexts_helpmodecontext_usehelpmode",
-      "community": 2,
+      "community": 4,
       "norm_label": "usehelpmode()"
     },
     {
@@ -3060,7 +3132,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/HelpModeContext.tsx",
       "source_location": "L38",
       "id": "contexts_helpmodecontext_helpmodeprovider",
-      "community": 2,
+      "community": 4,
       "norm_label": "helpmodeprovider()"
     },
     {
@@ -3069,7 +3141,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/LanguageContext.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_contexts_languagecontext_tsx",
-      "community": 4,
+      "community": 10,
       "norm_label": "languagecontext.tsx"
     },
     {
@@ -3078,7 +3150,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/LanguageContext.tsx",
       "source_location": "L59",
       "id": "contexts_languagecontext_fetchtranslations",
-      "community": 4,
+      "community": 10,
       "norm_label": "fetchtranslations()"
     },
     {
@@ -3087,7 +3159,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/LanguageContext.tsx",
       "source_location": "L75",
       "id": "contexts_languagecontext_changelanguage",
-      "community": 4,
+      "community": 10,
       "norm_label": "changelanguage()"
     },
     {
@@ -3114,7 +3186,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/TooltipContext.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_contexts_tooltipcontext_tsx",
-      "community": 49,
+      "community": 48,
       "norm_label": "tooltipcontext.tsx"
     },
     {
@@ -3123,7 +3195,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/TooltipContext.tsx",
       "source_location": "L10",
       "id": "contexts_tooltipcontext_usetooltip",
-      "community": 49,
+      "community": 48,
       "norm_label": "usetooltip()"
     },
     {
@@ -3132,7 +3204,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/contexts/TooltipContext.tsx",
       "source_location": "L22",
       "id": "contexts_tooltipcontext_tooltipprovider",
-      "community": 49,
+      "community": 48,
       "norm_label": "tooltipprovider()"
     },
     {
@@ -3159,7 +3231,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/hooks/useHelpableElement.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_hooks_usehelpableelement_ts",
-      "community": 2,
+      "community": 4,
       "norm_label": "usehelpableelement.ts"
     },
     {
@@ -3168,7 +3240,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/hooks/useHelpableElement.ts",
       "source_location": "L4",
       "id": "hooks_usehelpableelement_usehelpableelement",
-      "community": 2,
+      "community": 4,
       "norm_label": "usehelpableelement()"
     },
     {
@@ -3195,7 +3267,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/hooks/useTooltipContent.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_hooks_usetooltipcontent_ts",
-      "community": 9,
+      "community": 2,
       "norm_label": "usetooltipcontent.ts"
     },
     {
@@ -3204,7 +3276,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/hooks/useTooltipContent.ts",
       "source_location": "L6",
       "id": "hooks_usetooltipcontent_usetooltipcontent",
-      "community": 9,
+      "community": 2,
       "norm_label": "usetooltipcontent()"
     },
     {
@@ -3231,7 +3303,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/AnalyticsPage.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_pages_analyticspage_tsx",
-      "community": 9,
+      "community": 2,
       "norm_label": "analyticspage.tsx"
     },
     {
@@ -3240,7 +3312,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/AnalyticsPage.tsx",
       "source_location": "L27",
       "id": "pages_analyticspage_loaddata",
-      "community": 9,
+      "community": 2,
       "norm_label": "loaddata()"
     },
     {
@@ -3249,7 +3321,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_pages_cropmanagementpage_tsx",
-      "community": 1,
+      "community": 3,
       "norm_label": "cropmanagementpage.tsx"
     },
     {
@@ -3258,7 +3330,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L119",
       "id": "pages_cropmanagementpage_loadcropsfromfirestore",
-      "community": 1,
+      "community": 3,
       "norm_label": "loadcropsfromfirestore()"
     },
     {
@@ -3267,7 +3339,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L160",
       "id": "pages_cropmanagementpage_handleactivatecrop",
-      "community": 1,
+      "community": 3,
       "norm_label": "handleactivatecrop()"
     },
     {
@@ -3276,7 +3348,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L167",
       "id": "pages_cropmanagementpage_handleaddcrop",
-      "community": 1,
+      "community": 3,
       "norm_label": "handleaddcrop()"
     },
     {
@@ -3285,7 +3357,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L228",
       "id": "pages_cropmanagementpage_handlefetchsuggestionsandimage",
-      "community": 1,
+      "community": 3,
       "norm_label": "handlefetchsuggestionsandimage()"
     },
     {
@@ -3294,7 +3366,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L266",
       "id": "pages_cropmanagementpage_resetmodalstate",
-      "community": 1,
+      "community": 3,
       "norm_label": "resetmodalstate()"
     },
     {
@@ -3303,7 +3375,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L275",
       "id": "pages_cropmanagementpage_openmodal",
-      "community": 1,
+      "community": 3,
       "norm_label": "openmodal()"
     },
     {
@@ -3312,7 +3384,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L280",
       "id": "pages_cropmanagementpage_handledeleteclick",
-      "community": 1,
+      "community": 3,
       "norm_label": "handledeleteclick()"
     },
     {
@@ -3321,7 +3393,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L288",
       "id": "pages_cropmanagementpage_handleconfirmdelete",
-      "community": 1,
+      "community": 3,
       "norm_label": "handleconfirmdelete()"
     },
     {
@@ -3330,7 +3402,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L319",
       "id": "pages_cropmanagementpage_handlecanceldelete",
-      "community": 1,
+      "community": 3,
       "norm_label": "handlecanceldelete()"
     },
     {
@@ -3339,7 +3411,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L325",
       "id": "pages_cropmanagementpage_handleopenharvestform",
-      "community": 1,
+      "community": 3,
       "norm_label": "handleopenharvestform()"
     },
     {
@@ -3348,7 +3420,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/CropManagementPage.tsx",
       "source_location": "L341",
       "id": "pages_cropmanagementpage_handlesaveharvestcycle",
-      "community": 1,
+      "community": 3,
       "norm_label": "handlesaveharvestcycle()"
     },
     {
@@ -3420,7 +3492,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/MLModelsPage.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_pages_mlmodelspage_tsx",
-      "community": 2,
+      "community": 4,
       "norm_label": "mlmodelspage.tsx"
     },
     {
@@ -3429,7 +3501,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/MLModelsPage.tsx",
       "source_location": "L53",
       "id": "pages_mlmodelspage_handletrainyieldmodel",
-      "community": 2,
+      "community": 4,
       "norm_label": "handletrainyieldmodel()"
     },
     {
@@ -3438,7 +3510,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/MLModelsPage.tsx",
       "source_location": "L81",
       "id": "pages_mlmodelspage_handletraindiseasemodel",
-      "community": 2,
+      "community": 4,
       "norm_label": "handletraindiseasemodel()"
     },
     {
@@ -3447,7 +3519,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/MLModelsPage.tsx",
       "source_location": "L177",
       "id": "pages_mlmodelspage_handleruncroprecommendation",
-      "community": 2,
+      "community": 4,
       "norm_label": "handleruncroprecommendation()"
     },
     {
@@ -3456,7 +3528,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/MLModelsPage.tsx",
       "source_location": "L214",
       "id": "pages_mlmodelspage_handletrainplantingmodel",
-      "community": 2,
+      "community": 4,
       "norm_label": "handletrainplantingmodel()"
     },
     {
@@ -3465,7 +3537,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/MLModelsPage.tsx",
       "source_location": "L247",
       "id": "pages_mlmodelspage_handletrainharvestmodel",
-      "community": 2,
+      "community": 4,
       "norm_label": "handletrainharvestmodel()"
     },
     {
@@ -3474,7 +3546,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/MLModelsPage.tsx",
       "source_location": "L295",
       "id": "pages_mlmodelspage_downloadresults",
-      "community": 2,
+      "community": 4,
       "norm_label": "downloadresults()"
     },
     {
@@ -3501,7 +3573,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/SettingsPage.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_pages_settingspage_tsx",
-      "community": 94,
+      "community": 91,
       "norm_label": "settingspage.tsx"
     },
     {
@@ -3510,7 +3582,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/SignUpPage.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_pages_signuppage_tsx",
-      "community": 1,
+      "community": 3,
       "norm_label": "signuppage.tsx"
     },
     {
@@ -3519,7 +3591,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/SignUpPage.tsx",
       "source_location": "L17",
       "id": "pages_signuppage_handlechange",
-      "community": 1,
+      "community": 3,
       "norm_label": "handlechange()"
     },
     {
@@ -3528,7 +3600,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/pages/SignUpPage.tsx",
       "source_location": "L25",
       "id": "pages_signuppage_handlesubmit",
-      "community": 1,
+      "community": 3,
       "norm_label": "handlesubmit()"
     },
     {
@@ -3654,7 +3726,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_services_geminiservice_ts",
-      "community": 2,
+      "community": 4,
       "norm_label": "geminiservice.ts"
     },
     {
@@ -3663,7 +3735,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L260",
       "id": "services_geminiservice_getsmarthelpdeskresponse",
-      "community": 2,
+      "community": 4,
       "norm_label": "getsmarthelpdeskresponse()"
     },
     {
@@ -3672,7 +3744,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L284",
       "id": "services_geminiservice_getcontextualhelpresponse",
-      "community": 2,
+      "community": 4,
       "norm_label": "getcontextualhelpresponse()"
     },
     {
@@ -3681,7 +3753,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/services/geminiService.ts",
       "source_location": "L403",
       "id": "services_geminiservice_analyzeplantdisease",
-      "community": 2,
+      "community": 4,
       "norm_label": "analyzeplantdisease()"
     },
     {
@@ -3987,7 +4059,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/components/ProtectedRoute.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_src_components_protectedroute_tsx",
-      "community": 32,
+      "community": 10,
       "norm_label": "protectedroute.tsx"
     },
     {
@@ -3996,7 +4068,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/components/ProtectedRoute.tsx",
       "source_location": "L9",
       "id": "components_protectedroute_protectedroute",
-      "community": 32,
+      "community": 10,
       "norm_label": "protectedroute()"
     },
     {
@@ -4005,7 +4077,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/config/firebase.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_src_config_firebase_ts",
-      "community": 95,
+      "community": 92,
       "norm_label": "firebase.ts"
     },
     {
@@ -4014,7 +4086,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/contexts/AuthContext.tsx",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_src_contexts_authcontext_tsx",
-      "community": 32,
+      "community": 10,
       "norm_label": "authcontext.tsx"
     },
     {
@@ -4023,7 +4095,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/contexts/AuthContext.tsx",
       "source_location": "L16",
       "id": "contexts_authcontext_useauth",
-      "community": 32,
+      "community": 10,
       "norm_label": "useauth()"
     },
     {
@@ -4032,7 +4104,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/contexts/AuthContext.tsx",
       "source_location": "L28",
       "id": "contexts_authcontext_authprovider",
-      "community": 32,
+      "community": 10,
       "norm_label": "authprovider()"
     },
     {
@@ -4113,7 +4185,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_src_services_firestoreservice_ts",
-      "community": 3,
+      "community": 1,
       "norm_label": "firestoreservice.ts"
     },
     {
@@ -4122,7 +4194,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L135",
       "id": "services_firestoreservice_firestoreservice",
-      "community": 3,
+      "community": 1,
       "norm_label": "firestoreservice"
     },
     {
@@ -4131,7 +4203,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L139",
       "id": "services_firestoreservice_firestoreservice_getcropprofile",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getcropprofile()"
     },
     {
@@ -4140,7 +4212,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L154",
       "id": "services_firestoreservice_firestoreservice_getallcropprofiles",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getallcropprofiles()"
     },
     {
@@ -4149,7 +4221,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L167",
       "id": "services_firestoreservice_firestoreservice_savecropprofile",
-      "community": 65,
+      "community": 1,
       "norm_label": ".savecropprofile()"
     },
     {
@@ -4158,7 +4230,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L183",
       "id": "services_firestoreservice_firestoreservice_addcropprofile",
-      "community": 65,
+      "community": 1,
       "norm_label": ".addcropprofile()"
     },
     {
@@ -4167,7 +4239,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L187",
       "id": "services_firestoreservice_firestoreservice_updatecropprofile",
-      "community": 3,
+      "community": 1,
       "norm_label": ".updatecropprofile()"
     },
     {
@@ -4176,7 +4248,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L201",
       "id": "services_firestoreservice_firestoreservice_deletecropprofile",
-      "community": 3,
+      "community": 1,
       "norm_label": ".deletecropprofile()"
     },
     {
@@ -4185,7 +4257,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L215",
       "id": "services_firestoreservice_firestoreservice_activatecropformonitoring",
-      "community": 3,
+      "community": 1,
       "norm_label": ".activatecropformonitoring()"
     },
     {
@@ -4194,7 +4266,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L230",
       "id": "services_firestoreservice_firestoreservice_listentopiconfig",
-      "community": 3,
+      "community": 1,
       "norm_label": ".listentopiconfig()"
     },
     {
@@ -4203,7 +4275,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L248",
       "id": "services_firestoreservice_firestoreservice_getlatestsensorreadings",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getlatestsensorreadings()"
     },
     {
@@ -4212,7 +4284,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L297",
       "id": "services_firestoreservice_firestoreservice_formattimestamptostring",
-      "community": 3,
+      "community": 1,
       "norm_label": ".formattimestamptostring()"
     },
     {
@@ -4221,7 +4293,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L311",
       "id": "services_firestoreservice_firestoreservice_getallsensorreadings",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getallsensorreadings()"
     },
     {
@@ -4230,7 +4302,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L345",
       "id": "services_firestoreservice_firestoreservice_subscribetosensorreadings",
-      "community": 3,
+      "community": 1,
       "norm_label": ".subscribetosensorreadings()"
     },
     {
@@ -4239,7 +4311,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L380",
       "id": "services_firestoreservice_firestoreservice_addsensorreading",
-      "community": 3,
+      "community": 1,
       "norm_label": ".addsensorreading()"
     },
     {
@@ -4248,7 +4320,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L398",
       "id": "services_firestoreservice_firestoreservice_getsensorreadingsbydaterange",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getsensorreadingsbydaterange()"
     },
     {
@@ -4257,7 +4329,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L436",
       "id": "services_firestoreservice_firestoreservice_getpiconfig",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getpiconfig()"
     },
     {
@@ -4266,7 +4338,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L451",
       "id": "services_firestoreservice_firestoreservice_updatepiconfig",
-      "community": 3,
+      "community": 1,
       "norm_label": ".updatepiconfig()"
     },
     {
@@ -4275,7 +4347,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L466",
       "id": "services_firestoreservice_firestoreservice_initializepiconfig",
-      "community": 3,
+      "community": 1,
       "norm_label": ".initializepiconfig()"
     },
     {
@@ -4284,7 +4356,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L482",
       "id": "services_firestoreservice_firestoreservice_subscribetopiconfig",
-      "community": 3,
+      "community": 1,
       "norm_label": ".subscribetopiconfig()"
     },
     {
@@ -4293,7 +4365,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L505",
       "id": "services_firestoreservice_firestoreservice_getuserprofile",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getuserprofile()"
     },
     {
@@ -4302,7 +4374,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L520",
       "id": "services_firestoreservice_firestoreservice_createuserprofile",
-      "community": 3,
+      "community": 1,
       "norm_label": ".createuserprofile()"
     },
     {
@@ -4311,7 +4383,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L534",
       "id": "services_firestoreservice_firestoreservice_updateuserselectedcrop",
-      "community": 3,
+      "community": 1,
       "norm_label": ".updateuserselectedcrop()"
     },
     {
@@ -4320,7 +4392,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L547",
       "id": "services_firestoreservice_firestoreservice_updateuserlanguage",
-      "community": 3,
+      "community": 1,
       "norm_label": ".updateuserlanguage()"
     },
     {
@@ -4329,7 +4401,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L562",
       "id": "services_firestoreservice_firestoreservice_getchatbotknowledge",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getchatbotknowledge()"
     },
     {
@@ -4338,7 +4410,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L587",
       "id": "services_firestoreservice_firestoreservice_addchatbotknowledge",
-      "community": 3,
+      "community": 1,
       "norm_label": ".addchatbotknowledge()"
     },
     {
@@ -4347,7 +4419,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L603",
       "id": "services_firestoreservice_firestoreservice_updatechatbotknowledge",
-      "community": 3,
+      "community": 1,
       "norm_label": ".updatechatbotknowledge()"
     },
     {
@@ -4356,7 +4428,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L622",
       "id": "services_firestoreservice_firestoreservice_getmlpredictions",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getmlpredictions()"
     },
     {
@@ -4365,7 +4437,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L649",
       "id": "services_firestoreservice_firestoreservice_addmlprediction",
-      "community": 3,
+      "community": 1,
       "norm_label": ".addmlprediction()"
     },
     {
@@ -4374,7 +4446,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L662",
       "id": "services_firestoreservice_firestoreservice_addharvestcycle",
-      "community": 3,
+      "community": 1,
       "norm_label": ".addharvestcycle()"
     },
     {
@@ -4383,7 +4455,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L692",
       "id": "services_firestoreservice_firestoreservice_getharvestcycles",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getharvestcycles()"
     },
     {
@@ -4392,7 +4464,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L715",
       "id": "services_firestoreservice_firestoreservice_updateharvestcycle",
-      "community": 3,
+      "community": 1,
       "norm_label": ".updateharvestcycle()"
     },
     {
@@ -4401,7 +4473,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L730",
       "id": "services_firestoreservice_firestoreservice_deleteharvestcycle",
-      "community": 3,
+      "community": 1,
       "norm_label": ".deleteharvestcycle()"
     },
     {
@@ -4410,7 +4482,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L746",
       "id": "services_firestoreservice_firestoreservice_gettotalyieldfromharvestcycles",
-      "community": 3,
+      "community": 1,
       "norm_label": ".gettotalyieldfromharvestcycles()"
     },
     {
@@ -4419,7 +4491,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L782",
       "id": "services_firestoreservice_firestoreservice_getharvestcyclesyielddata",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getharvestcyclesyielddata()"
     },
     {
@@ -4428,7 +4500,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L813",
       "id": "services_firestoreservice_firestoreservice_getsoilmoisturetrendsbycycle",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getsoilmoisturetrendsbycycle()"
     },
     {
@@ -4437,7 +4509,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L929",
       "id": "services_firestoreservice_firestoreservice_getpestlossdatabycycle",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getpestlossdatabycycle()"
     },
     {
@@ -4446,7 +4518,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L972",
       "id": "services_firestoreservice_firestoreservice_adddailyforecast",
-      "community": 3,
+      "community": 1,
       "norm_label": ".adddailyforecast()"
     },
     {
@@ -4455,7 +4527,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L987",
       "id": "services_firestoreservice_firestoreservice_getdailyforecastsbycycle",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getdailyforecastsbycycle()"
     },
     {
@@ -4464,7 +4536,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L1006",
       "id": "services_firestoreservice_firestoreservice_getlatestforecastbycycle",
-      "community": 3,
+      "community": 1,
       "norm_label": ".getlatestforecastbycycle()"
     },
     {
@@ -4473,7 +4545,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L1029",
       "id": "services_firestoreservice_firestoreservice_deletedailyforecast",
-      "community": 3,
+      "community": 1,
       "norm_label": ".deletedailyforecast()"
     },
     {
@@ -4482,7 +4554,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/services/firestoreService.ts",
       "source_location": "L1047",
       "id": "services_firestoreservice_firestoreservice_migrateharvestcyclestonewids",
-      "community": 3,
+      "community": 1,
       "norm_label": ".migrateharvestcyclestonewids()"
     },
     {
@@ -4491,7 +4563,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/utils/addSampleForecast.ts",
       "source_location": "L1",
       "id": "frontend_tooltip_netlify_copy_of_thingspeak_test_smart_agri_dashboard_copy_src_utils_addsampleforecast_ts",
-      "community": 50,
+      "community": 1,
       "norm_label": "addsampleforecast.ts"
     },
     {
@@ -4500,7 +4572,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/utils/addSampleForecast.ts",
       "source_location": "L9",
       "id": "utils_addsampleforecast_addsampleforecast",
-      "community": 50,
+      "community": 1,
       "norm_label": "addsampleforecast()"
     },
     {
@@ -4509,7 +4581,7 @@
       "source_file": "Frontend/ToolTip - Netlify - copy-of-thingspeak-test-smart-agri-dashboard - Copy/src/utils/addSampleForecast.ts",
       "source_location": "L50",
       "id": "utils_addsampleforecast_addmultiplesampleforecasts",
-      "community": 50,
+      "community": 1,
       "norm_label": "addmultiplesampleforecasts()"
     },
     {
@@ -4671,7 +4743,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L1",
       "id": "raspberry_module_all_sensors_script_mock_py",
-      "community": 10,
+      "community": 9,
       "norm_label": "all_sensors_script_mock.py"
     },
     {
@@ -4680,7 +4752,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L42",
       "id": "raspberry_module_all_sensors_script_mock_get_mock_air_temp",
-      "community": 10,
+      "community": 9,
       "norm_label": "get_mock_air_temp()"
     },
     {
@@ -4689,7 +4761,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L45",
       "id": "raspberry_module_all_sensors_script_mock_get_mock_humidity",
-      "community": 10,
+      "community": 9,
       "norm_label": "get_mock_humidity()"
     },
     {
@@ -4698,7 +4770,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L48",
       "id": "raspberry_module_all_sensors_script_mock_get_mock_soil_temp",
-      "community": 10,
+      "community": 9,
       "norm_label": "get_mock_soil_temp()"
     },
     {
@@ -4707,7 +4779,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L51",
       "id": "raspberry_module_all_sensors_script_mock_get_mock_air_pressure",
-      "community": 10,
+      "community": 9,
       "norm_label": "get_mock_air_pressure()"
     },
     {
@@ -4716,7 +4788,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L54",
       "id": "raspberry_module_all_sensors_script_mock_get_mock_soil_moisture",
-      "community": 10,
+      "community": 9,
       "norm_label": "get_mock_soil_moisture()"
     },
     {
@@ -4725,7 +4797,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L57",
       "id": "raspberry_module_all_sensors_script_mock_get_mock_ldr",
-      "community": 10,
+      "community": 9,
       "norm_label": "get_mock_ldr()"
     },
     {
@@ -4734,7 +4806,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L60",
       "id": "raspberry_module_all_sensors_script_mock_get_mock_rain",
-      "community": 10,
+      "community": 9,
       "norm_label": "get_mock_rain()"
     },
     {
@@ -4743,7 +4815,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L63",
       "id": "raspberry_module_all_sensors_script_mock_get_mock_gas_ppm",
-      "community": 10,
+      "community": 9,
       "norm_label": "get_mock_gas_ppm()"
     },
     {
@@ -4752,7 +4824,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L71",
       "id": "raspberry_module_all_sensors_script_mock_get_mock_npk",
-      "community": 10,
+      "community": 9,
       "norm_label": "get_mock_npk()"
     },
     {
@@ -4761,7 +4833,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L106",
       "id": "raspberry_module_all_sensors_script_mock_read_bmp180",
-      "community": 10,
+      "community": 9,
       "norm_label": "read_bmp180()"
     },
     {
@@ -4770,7 +4842,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L119",
       "id": "raspberry_module_all_sensors_script_mock_read_dht22",
-      "community": 10,
+      "community": 9,
       "norm_label": "read_dht22()"
     },
     {
@@ -4779,7 +4851,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L125",
       "id": "raspberry_module_all_sensors_script_mock_read_ds18b20",
-      "community": 10,
+      "community": 9,
       "norm_label": "read_ds18b20()"
     },
     {
@@ -4788,7 +4860,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L130",
       "id": "raspberry_module_all_sensors_script_mock_read_soil_moisture",
-      "community": 10,
+      "community": 9,
       "norm_label": "read_soil_moisture()"
     },
     {
@@ -4797,7 +4869,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L140",
       "id": "raspberry_module_all_sensors_script_mock_read_ldr",
-      "community": 10,
+      "community": 9,
       "norm_label": "read_ldr()"
     },
     {
@@ -4806,7 +4878,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L151",
       "id": "raspberry_module_all_sensors_script_mock_read_mq135",
-      "community": 10,
+      "community": 9,
       "norm_label": "read_mq135()"
     },
     {
@@ -4815,7 +4887,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L158",
       "id": "raspberry_module_all_sensors_script_mock_read_npk",
-      "community": 10,
+      "community": 9,
       "norm_label": "read_npk()"
     },
     {
@@ -4824,7 +4896,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L173",
       "id": "raspberry_module_all_sensors_script_mock_read_rain",
-      "community": 10,
+      "community": 9,
       "norm_label": "read_rain()"
     },
     {
@@ -4833,7 +4905,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L188",
       "id": "raspberry_module_all_sensors_script_mock_start_sensor_threads",
-      "community": 10,
+      "community": 9,
       "norm_label": "start_sensor_threads()"
     },
     {
@@ -4842,7 +4914,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L199",
       "id": "raspberry_module_all_sensors_script_mock_send_to_thingspeak",
-      "community": 10,
+      "community": 9,
       "norm_label": "send_to_thingspeak()"
     },
     {
@@ -4851,7 +4923,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L228",
       "id": "raspberry_module_all_sensors_script_mock_log_to_csv",
-      "community": 10,
+      "community": 9,
       "norm_label": "log_to_csv()"
     },
     {
@@ -4860,7 +4932,7 @@
       "source_file": "raspberry_module/all_sensors_script_mock.py",
       "source_location": "L247",
       "id": "raspberry_module_all_sensors_script_mock_main",
-      "community": 10,
+      "community": 9,
       "norm_label": "main()"
     },
     {
@@ -5211,7 +5283,7 @@
       "source_file": "raspberry_module/config.py",
       "source_location": "L1",
       "id": "raspberry_module_config_py",
-      "community": 96,
+      "community": 93,
       "norm_label": "config.py"
     },
     {
@@ -5220,7 +5292,7 @@
       "source_file": "raspberry_module/dht22sensors.py",
       "source_location": "L1",
       "id": "raspberry_module_dht22sensors_py",
-      "community": 51,
+      "community": 49,
       "norm_label": "dht22sensors.py"
     },
     {
@@ -5229,7 +5301,7 @@
       "source_file": "raspberry_module/dht22sensors.py",
       "source_location": "L25",
       "id": "raspberry_module_dht22sensors_read_sensor",
-      "community": 51,
+      "community": 49,
       "norm_label": "read_sensor()"
     },
     {
@@ -5238,7 +5310,7 @@
       "source_file": "raspberry_module/dht22sensors.py",
       "source_location": "L26",
       "id": "raspberry_module_dht22sensors_rationale_26",
-      "community": 51,
+      "community": 49,
       "norm_label": "reads sensor data, applies calibration, and prints the results."
     },
     {
@@ -5247,7 +5319,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L1",
       "id": "raspberry_module_ds18b20_temp_sensor_py",
-      "community": 31,
+      "community": 32,
       "norm_label": "ds18b20_temp_sensor.py"
     },
     {
@@ -5256,7 +5328,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L9",
       "id": "raspberry_module_ds18b20_temp_sensor_find_working_sensor",
-      "community": 31,
+      "community": 32,
       "norm_label": "find_working_sensor()"
     },
     {
@@ -5265,7 +5337,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L71",
       "id": "raspberry_module_ds18b20_temp_sensor_read_temperature",
-      "community": 31,
+      "community": 32,
       "norm_label": "read_temperature()"
     },
     {
@@ -5274,7 +5346,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L119",
       "id": "raspberry_module_ds18b20_temp_sensor_interpret_temperature",
-      "community": 31,
+      "community": 32,
       "norm_label": "interpret_temperature()"
     },
     {
@@ -5283,7 +5355,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L10",
       "id": "raspberry_module_ds18b20_temp_sensor_rationale_10",
-      "community": 31,
+      "community": 32,
       "norm_label": "find the first working ds18b20 sensor"
     },
     {
@@ -5292,7 +5364,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L72",
       "id": "raspberry_module_ds18b20_temp_sensor_rationale_72",
-      "community": 31,
+      "community": 32,
       "norm_label": "read temperature from ds18b20 using the linux 1-wire interface."
     },
     {
@@ -5301,7 +5373,7 @@
       "source_file": "raspberry_module/ds18b20_temp_sensor.py",
       "source_location": "L120",
       "id": "raspberry_module_ds18b20_temp_sensor_rationale_120",
-      "community": 31,
+      "community": 32,
       "norm_label": "interpret temperature based on thresholds."
     },
     {
@@ -5427,7 +5499,7 @@
       "source_file": "raspberry_module/hw080_soilmoisture_sensor.py",
       "source_location": "L1",
       "id": "raspberry_module_hw080_soilmoisture_sensor_py",
-      "community": 52,
+      "community": 50,
       "norm_label": "hw080_soilmoisture_sensor.py"
     },
     {
@@ -5436,7 +5508,7 @@
       "source_file": "raspberry_module/hw080_soilmoisture_sensor.py",
       "source_location": "L36",
       "id": "raspberry_module_hw080_soilmoisture_sensor_interpret_soil_moisture",
-      "community": 52,
+      "community": 50,
       "norm_label": "interpret_soil_moisture()"
     },
     {
@@ -5445,7 +5517,7 @@
       "source_file": "raspberry_module/hw080_soilmoisture_sensor.py",
       "source_location": "L37",
       "id": "raspberry_module_hw080_soilmoisture_sensor_rationale_37",
-      "community": 52,
+      "community": 50,
       "norm_label": "interpret soil moisture based on calibrated raw adc values.     - dry: value >"
     },
     {
@@ -5679,7 +5751,7 @@
       "source_file": "raspberry_module/ldrsensor.py",
       "source_location": "L1",
       "id": "raspberry_module_ldrsensor_py",
-      "community": 66,
+      "community": 63,
       "norm_label": "ldrsensor.py"
     },
     {
@@ -5688,7 +5760,7 @@
       "source_file": "raspberry_module/ldrsensor.py",
       "source_location": "L13",
       "id": "raspberry_module_ldrsensor_interpret_light_level",
-      "community": 66,
+      "community": 63,
       "norm_label": "interpret_light_level()"
     },
     {
@@ -5922,7 +5994,7 @@
       "source_file": "raspberry_module/npksensor_corrupted_backup.py",
       "source_location": "L1",
       "id": "raspberry_module_npksensor_corrupted_backup_py",
-      "community": 67,
+      "community": 64,
       "norm_label": "npksensor_corrupted_backup.py"
     },
     {
@@ -5931,7 +6003,7 @@
       "source_file": "raspberry_module/npksensor_corrupted_backup.py",
       "source_location": "L18",
       "id": "raspberry_module_npksensor_corrupted_backup_calculate_crc",
-      "community": 67,
+      "community": 64,
       "norm_label": "calculate_crc()"
     },
     {
@@ -5940,7 +6012,7 @@
       "source_file": "raspberry_module/rainsensor.py",
       "source_location": "L1",
       "id": "raspberry_module_rainsensor_py",
-      "community": 53,
+      "community": 51,
       "norm_label": "rainsensor.py"
     },
     {
@@ -5949,7 +6021,7 @@
       "source_file": "raspberry_module/rainsensor.py",
       "source_location": "L43",
       "id": "raspberry_module_rainsensor_interpret_rain_level",
-      "community": 53,
+      "community": 51,
       "norm_label": "interpret_rain_level()"
     },
     {
@@ -5958,7 +6030,7 @@
       "source_file": "raspberry_module/rainsensor.py",
       "source_location": "L44",
       "id": "raspberry_module_rainsensor_rationale_44",
-      "community": 53,
+      "community": 51,
       "norm_label": "interpret adc reading into rainfall intensity categories."
     },
     {
@@ -6381,7 +6453,7 @@
       "source_file": "raspberry_module/setup_pi_config.py",
       "source_location": "L1",
       "id": "raspberry_module_setup_pi_config_py",
-      "community": 42,
+      "community": 43,
       "norm_label": "setup_pi_config.py"
     },
     {
@@ -6390,7 +6462,7 @@
       "source_file": "raspberry_module/setup_pi_config.py",
       "source_location": "L37",
       "id": "raspberry_module_setup_pi_config_setup_pi_config",
-      "community": 42,
+      "community": 43,
       "norm_label": "setup_pi_config()"
     },
     {
@@ -6399,7 +6471,7 @@
       "source_file": "raspberry_module/setup_pi_config.py",
       "source_location": "L1",
       "id": "raspberry_module_setup_pi_config_rationale_1",
-      "community": 42,
+      "community": 43,
       "norm_label": "setup script: create piconfigs collection in firestore ========================"
     },
     {
@@ -6408,7 +6480,7 @@
       "source_file": "raspberry_module/setup_pi_config.py",
       "source_location": "L38",
       "id": "raspberry_module_setup_pi_config_rationale_38",
-      "community": 42,
+      "community": 43,
       "norm_label": "create piconfigs document in firestore"
     },
     {
@@ -6417,7 +6489,7 @@
       "source_file": "scratch/analyze_dates.py",
       "source_location": "L1",
       "id": "scratch_analyze_dates_py",
-      "community": 97,
+      "community": 94,
       "norm_label": "analyze_dates.py"
     },
     {
@@ -6426,7 +6498,7 @@
       "source_file": "scratch/check_col_counts.py",
       "source_location": "L1",
       "id": "scratch_check_col_counts_py",
-      "community": 98,
+      "community": 95,
       "norm_label": "check_col_counts.py"
     },
     {
@@ -6435,7 +6507,7 @@
       "source_file": "scratch/check_data_distribution.py",
       "source_location": "L1",
       "id": "scratch_check_data_distribution_py",
-      "community": 68,
+      "community": 65,
       "norm_label": "check_data_distribution.py"
     },
     {
@@ -6444,7 +6516,7 @@
       "source_file": "scratch/check_data_distribution.py",
       "source_location": "L5",
       "id": "scratch_check_data_distribution_check_distribution",
-      "community": 68,
+      "community": 65,
       "norm_label": "check_distribution()"
     },
     {
@@ -6453,7 +6525,7 @@
       "source_file": "scratch/count_docs.py",
       "source_location": "L1",
       "id": "scratch_count_docs_py",
-      "community": 69,
+      "community": 66,
       "norm_label": "count_docs.py"
     },
     {
@@ -6462,7 +6534,7 @@
       "source_file": "scratch/count_docs.py",
       "source_location": "L5",
       "id": "scratch_count_docs_count_docs",
-      "community": 69,
+      "community": 66,
       "norm_label": "count_docs()"
     },
     {
@@ -6471,7 +6543,7 @@
       "source_file": "scratch/verify_migration_data.py",
       "source_location": "L1",
       "id": "scratch_verify_migration_data_py",
-      "community": 70,
+      "community": 67,
       "norm_label": "verify_migration_data.py"
     },
     {
@@ -6480,7 +6552,7 @@
       "source_file": "scratch/verify_migration_data.py",
       "source_location": "L5",
       "id": "scratch_verify_migration_data_verify_sas_migration",
-      "community": 70,
+      "community": 67,
       "norm_label": "verify_sas_migration()"
     },
     {
@@ -6515,7 +6587,7 @@
       "file_type": "code",
       "source_file": "cleanup_and_reupload_firestore.py",
       "source_location": "L1",
-      "community": 22,
+      "community": 27,
       "norm_label": "cleanup_and_reupload_firestore.py",
       "id": "cleanup_and_reupload_firestore_py"
     },
@@ -6524,7 +6596,7 @@
       "file_type": "code",
       "source_file": "upload_amaranthus_3rd_datasets.py",
       "source_location": "L1",
-      "community": 27,
+      "community": 28,
       "norm_label": "upload_amaranthus_3rd_datasets.py",
       "id": "upload_amaranthus_3rd_datasets_py"
     },
@@ -6551,7 +6623,7 @@
       "file_type": "code",
       "source_file": "upload_amaranthus_final.py",
       "source_location": "L1",
-      "community": 43,
+      "community": 39,
       "norm_label": "upload_amaranthus_final.py",
       "id": "upload_amaranthus_final_py"
     },
@@ -6560,7 +6632,7 @@
       "file_type": "code",
       "source_file": "upload_amaranthus_FINAL_FIX.py",
       "source_location": "L1",
-      "community": 44,
+      "community": 40,
       "norm_label": "upload_amaranthus_final_fix.py",
       "id": "upload_amaranthus_final_fix_py"
     },
@@ -6569,7 +6641,7 @@
       "file_type": "code",
       "source_file": "upload_amaranthus_fixed.py",
       "source_location": "L1",
-      "community": 28,
+      "community": 29,
       "norm_label": "upload_amaranthus_fixed.py",
       "id": "upload_amaranthus_fixed_py"
     },
@@ -6596,7 +6668,7 @@
       "file_type": "code",
       "source_file": "upload_amaranthus_to_firestore.py",
       "source_location": "L1",
-      "community": 29,
+      "community": 30,
       "norm_label": "upload_amaranthus_to_firestore.py",
       "id": "upload_amaranthus_to_firestore_py"
     },
@@ -6605,7 +6677,7 @@
       "file_type": "code",
       "source_file": "upload_knowledge_base_to_firestore.py",
       "source_location": "L1",
-      "community": 47,
+      "community": 46,
       "norm_label": "upload_knowledge_base_to_firestore.py",
       "id": "upload_knowledge_base_to_firestore_py"
     },
@@ -6614,7 +6686,7 @@
       "file_type": "code",
       "source_file": "upload_sensor_data_to_firestore.py",
       "source_location": "L1",
-      "community": 30,
+      "community": 31,
       "norm_label": "upload_sensor_data_to_firestore.py",
       "id": "upload_sensor_data_to_firestore_py"
     }
@@ -7034,6 +7106,109 @@
       "confidence_score": 1.0,
       "source": "smart_agriculture_business_application_with_multi_crop_support_setup_check_rationale_30",
       "target": "smart_agriculture_business_application_with_multi_crop_support_setup_check_check_package"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "smart_firebase_uploader_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "smart_firebase_uploader_py",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_rationale_1",
+      "target": "smart_firebase_uploader_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader_generate_unique_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader_upload_csv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L129",
+      "weight": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_main",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader_upload_csv",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader_generate_unique_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_rationale_37",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader_generate_unique_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "smart_firebase_uploader.py",
+      "source_location": "L133",
+      "weight": 1.0,
+      "source": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_main",
+      "target": "smart_agriculture_business_application_with_multi_crop_support_smart_firebase_uploader_smartfirestoreuploader_upload_csv",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -17265,5 +17440,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "f481e87919ba329b85064fea35bc96ba7c04a6b7"
+  "built_at_commit": "8b5bf8db243d073aac1e7033f53bc477d7f2869c"
 }

@@ -179,7 +179,7 @@ class AuthService {
     const errorMessages: { [key: string]: string } = {
       'auth/email-already-in-use': 'This email is already registered. Please sign in instead.',
       'auth/invalid-email': 'Please enter a valid email address.',
-      'auth/operation-not-allowed': 'Email/password accounts are not enabled. Please contact support.',
+      'auth/operation-not-allowed': 'Email/password accounts are not enabled in the Firebase Console. Please enable them in Authentication > Sign-in method.',
       'auth/weak-password': 'Password should be at least 6 characters long.',
       'auth/user-disabled': 'This account has been disabled. Please contact support.',
       'auth/user-not-found': 'No account found with this email. Please sign up first.',
@@ -187,9 +187,15 @@ class AuthService {
       'auth/invalid-credential': 'Invalid email or password. Please try again.',
       'auth/too-many-requests': 'Too many failed attempts. Please try again later.',
       'auth/network-request-failed': 'Network error. Please check your connection.',
+      'auth/internal-error': 'Firebase internal error. Please try again later.',
+      'auth/quota-exceeded': 'Auth quota exceeded. Please try again later.',
     };
 
-    return errorMessages[errorCode] || 'An unexpected error occurred. Please try again.';
+    if (errorMessages[errorCode]) {
+      return errorMessages[errorCode];
+    }
+
+    return `An unexpected error occurred (${errorCode}). Please try again.`;
   }
 }
 

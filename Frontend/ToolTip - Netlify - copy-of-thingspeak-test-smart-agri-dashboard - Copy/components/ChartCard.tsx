@@ -27,16 +27,18 @@ const ChartCard: React.FC<ChartCardProps> = ({ title, subtitle, children, classN
     return cardContent;
   }
 
-  // Handle both string and TooltipContent object
+  // Handle both string and TooltipContent object. The wrapper must be
+  // full-width: the tooltip components default to inline-block, which
+  // collapses grid cards to their content width when Tips mode is on.
   if (typeof tooltipContent === 'string') {
     return (
-      <Tooltip content={tooltipContent} position="top" maxWidth="350px">
+      <Tooltip content={tooltipContent} position="top" maxWidth="350px" className="w-full h-full">
         {cardContent}
       </Tooltip>
     );
   } else {
     return (
-      <SmartTooltip content={tooltipContent} position="top" maxWidth="350px">
+      <SmartTooltip content={tooltipContent} position="top" maxWidth="350px" className="w-full h-full">
         {cardContent}
       </SmartTooltip>
     );

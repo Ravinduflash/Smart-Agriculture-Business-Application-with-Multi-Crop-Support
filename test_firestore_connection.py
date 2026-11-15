@@ -95,7 +95,7 @@ def test_firestore():
         if "SERVICE_DISABLED" in str(e):
             print("🔧 Fix:")
             print("   1. Enable Cloud Firestore API:")
-            print("   2. https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=sas-web-app-e7cc5")
+            print("   2. https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=gen-lang-client-0092156800")
             print("   3. Wait 1-2 minutes after enabling")
             print("   4. Run this script again\n")
         elif "Permission denied" in str(e):

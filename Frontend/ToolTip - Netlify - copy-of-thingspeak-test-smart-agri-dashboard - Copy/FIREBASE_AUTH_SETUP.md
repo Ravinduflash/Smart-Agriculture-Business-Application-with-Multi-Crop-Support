@@ -4,7 +4,7 @@
 
 ### Step 1: Go to Firebase Console
 1. Open https://console.firebase.google.com/
-2. Select your project: **sas-web-app-e7cc5**
+2. Select your project: **gen-lang-client-0092156800**
 
 ### Step 2: Enable Authentication
 1. Click **"Authentication"** in the left sidebar
