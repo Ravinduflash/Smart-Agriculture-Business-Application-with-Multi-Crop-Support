@@ -394,10 +394,77 @@ BACKFILL_SOURCES = {
 }
 
 
+TS_FMT = "%Y-%m-%d %H:%M:%S"
+# What the browser forecasters need (see onnxMlService.ts): the targets in
+# every 15-minute slot of the 24-hour window, where gaps of up to two slots
+# are bridged, and the other inputs only over the final hour.
+TARGET_CHANNELS = ("air_temp_c", "humidity_percent")
+INPUT_CHANNELS = ("water_soil_temp_c", "air_pressure_hpa",
+                  "soil_moisture_raw", "light_level_raw")
+
+
+def _pick_aligned_window(rows, hours, now, preferred_end):
+    """Choose a recorded window that ends at the same clock time as `now` and
+    has the data the forecasters need, so that shifting it by whole days keeps
+    each reading at its true time of day (the forecasters use the hour of day
+    as an input). Returns (rows, shift) or None."""
+    from datetime import timedelta
+
+    parsed = []
+    for r in rows:
+        try:
+            parsed.append((datetime.strptime(r["timestamp"], TS_FMT), r))
+        except (KeyError, TypeError, ValueError):
+            continue
+    if not parsed:
+        return None
+    parsed.sort(key=lambda p: p[0])
+
+    def slots_with(chosen, channel):
+        out = set()
+        for ts, r in chosen:
+            try:
+                v = float(r[channel])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if v == v:  # not NaN
+                out.add(int(ts.timestamp() // 900))
+        return out
+
+    def usable(chosen, window):
+        for c in TARGET_CHANNELS:
+            have, run = slots_with(chosen, c), 0
+            if window[0] not in have:
+                return False
+            for s in window:
+                run = 0 if s in have else run + 1
+                if run > 2:
+                    return False
+        return all(all(s in slots_with(chosen, c) for s in window[-4:])
+                   for c in INPUT_CHANNELS)
+
+    n_slots = int(hours * 4)
+    pref = datetime.strptime(preferred_end, TS_FMT)
+    candidates = []
+    day = parsed[0][0].date()
+    while day <= parsed[-1][0].date():
+        end = datetime.combine(day, now.time()).replace(microsecond=0)
+        start = end - timedelta(hours=hours, minutes=15)
+        chosen = [(ts, r) for ts, r in parsed if start < ts <= end]
+        if chosen:
+            last = int(max(ts for ts, _ in chosen).timestamp() // 900)
+            if usable(chosen, list(range(last - n_slots + 1, last + 1))):
+                candidates.append((abs((end - pref).total_seconds()), end, chosen))
+        day += timedelta(days=1)
+    if not candidates:
+        return None
+    _, end, chosen = min(candidates, key=lambda c: c[0])
+    return [r for _, r in chosen], timedelta(days=(now.date() - end.date()).days)
+
+
 def backfill_from_field_data(hours=24, step_minutes=5, dry_run=True,
-                             source="thingspeak"):
-    """Replay REAL recorded field data with timestamps shifted so the newest
-    reading lands at 'now'.
+                             source="thingspeak", align=True):
+    """Replay REAL recorded field data so the newest reading lands near 'now'.
 
     The ONNX microclimate forecasters need an uninterrupted 24-hour history
     before they can produce a forecast; live simulation would take 24 real
@@ -405,8 +472,14 @@ def backfill_from_field_data(hours=24, step_minutes=5, dry_run=True,
     random values, so the diurnal cycle the models were trained on is
     genuinely present.
 
-    Every document is tagged `data_source: 'backfill_simulation'` so the
-    inserted rows can be identified and removed later.
+    With align=True (default) the window is chosen to end at the current
+    clock time and is shifted by whole days, so every reading keeps its real
+    time of day and spacing. align=False restores the old behaviour (fixed
+    window re-spaced to end at 'now'), which shifts the time of day.
+
+    The payload carries `data_source: 'backfill_simulation'`, but the ingest
+    Cloud Function stores only the sensor fields, so replayed rows are
+    identified by the time range printed below.
     """
     import csv as _csv
     from datetime import timedelta
@@ -431,16 +504,24 @@ def backfill_from_field_data(hours=24, step_minutes=5, dry_run=True,
         rows = list(_csv.DictReader(fh))
 
     needed = int((hours * 60) / step_minutes)
-    if cfg["window"]:
-        lo, hi = cfg["window"]
-        rows = [r for r in rows if lo <= r["timestamp"] <= hi][:needed]
-    else:
-        rows = rows[-needed:]
-    if len(rows) < needed:
-        print(f"⚠️  Only {len(rows)} rows available (wanted {needed})")
-
-    # shift timestamps so the last row sits at 'now'
     now = datetime.now()
+    shift = None
+    if cfg["window"] and align:
+        picked = _pick_aligned_window(rows, hours, now, cfg["window"][1])
+        if picked:
+            rows, shift = picked
+        else:
+            print("⚠️  No complete recorded window ends at this clock time; "
+                  "using the fixed window (the time of day will shift).")
+    if shift is None:
+        if cfg["window"]:
+            lo, hi = cfg["window"]
+            rows = [r for r in rows if lo <= r["timestamp"] <= hi][:needed]
+        else:
+            rows = rows[-needed:]
+        if len(rows) < needed:
+            print(f"⚠️  Only {len(rows)} rows available (wanted {needed})")
+
     n = len(rows)
     numeric = [
         "air_temp_c", "humidity_percent", "water_soil_temp_c",
@@ -455,12 +536,22 @@ def backfill_from_field_data(hours=24, step_minutes=5, dry_run=True,
               f"fields will be absent from the uploaded readings.")
 
     print(f"\n{'DRY RUN: ' if dry_run else ''}Backfilling {n} readings "
-          f"({hours} h at {step_minutes}-min spacing) for crop '{CROP_ID}'")
-    print(f"Window: {now - timedelta(minutes=step_minutes * (n - 1))} -> {now}\n")
+          f"({hours} h) for crop '{CROP_ID}'")
+    if shift is not None:
+        first = datetime.strptime(rows[0]["timestamp"], TS_FMT)
+        last = datetime.strptime(rows[-1]["timestamp"], TS_FMT)
+        print(f"Recorded window: {first} -> {last}")
+        print(f"Replayed as:     {first + shift} -> {last + shift} "
+              f"(shifted {shift.days} days; clock times unchanged)\n")
+    else:
+        print(f"Window: {now - timedelta(minutes=step_minutes * (n - 1))} -> {now}\n")
 
     sent = skipped = failed = 0
     for i, row in enumerate(rows):
-        ts = now - timedelta(minutes=step_minutes * (n - 1 - i))
+        if shift is not None:
+            ts = datetime.strptime(row["timestamp"], TS_FMT) + shift
+        else:
+            ts = now - timedelta(minutes=step_minutes * (n - 1 - i))
         payload = {"timestamp": ts.strftime("%Y-%m-%d %H:%M:%S"),
                    "crop_id": CROP_ID,
                    "data_source": "backfill_simulation"}
@@ -526,6 +617,9 @@ def main():
                              "all 13 channels with clean gas and real NPK)")
     parser.add_argument("--execute", action="store_true",
                         help="actually write to Firestore (default is a dry run)")
+    parser.add_argument("--no-align", action="store_true",
+                        help="replay the fixed window re-spaced to end at 'now' "
+                             "(old behaviour; shifts the time of day)")
     args = parser.parse_args()
 
     print("=" * 60)
@@ -550,7 +644,7 @@ def main():
 
     if args.backfill:
         backfill_from_field_data(hours=args.hours, dry_run=not args.execute,
-                                 source=args.source)
+                                 source=args.source, align=not args.no_align)
         return
 
     # Initialize simulator
