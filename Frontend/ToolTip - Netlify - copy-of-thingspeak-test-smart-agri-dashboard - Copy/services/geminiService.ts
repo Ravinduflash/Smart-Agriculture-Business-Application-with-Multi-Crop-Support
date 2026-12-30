@@ -201,6 +201,77 @@ export const getFarmingAdvice = async (
   }
 };
 
+// --- Plain-language explanation of the on-device ML outputs ---
+// Step 4 of the inference workflow: the ONNX models make every forecast and
+// the sensor-health decision; Gemini only explains those validated outputs.
+export interface MlExplanationInput {
+  forecasts: { target: string; horizon: string; value: number; current: number | null }[];
+  fault: { score: number; threshold: number; isFault: boolean; worstChannel: string } | null;
+  dataThrough: string | null;
+}
+
+const ML_TARGET_NAMES: Record<string, string> = {
+  air_temp_c: 'Air temperature inside the sensor enclosure (°C)',
+  humidity_percent: 'Relative humidity inside the sensor enclosure (%)',
+};
+
+export const explainMlInsights = async (
+  input: MlExplanationInput,
+  lang: LanguageCode,
+  t: (key: string, replacements?: Record<string, string | number>) => string
+): Promise<string | null> => {
+  if (!ai) return t('gemini.common.error.apiKeyMissing');
+
+  const fmt = (v: number | null | undefined): string =>
+    v == null || !Number.isFinite(v) ? 'n/a' : v.toFixed(1);
+  const forecastLines = Object.keys(ML_TARGET_NAMES).flatMap((target) => {
+    const rows = input.forecasts.filter((f) => f.target === target);
+    if (rows.length === 0) return [];
+    const ahead = ['1h', '6h', '24h']
+      .map((h) => `in ${h}: ${fmt(rows.find((r) => r.horizon === h)?.value)}`)
+      .join('; ');
+    return [`- ${ML_TARGET_NAMES[target]}: now ${fmt(rows[0].current)}; ${ahead}`];
+  });
+  if (forecastLines.length === 0 && !input.fault) return null;
+
+  const errorText = input.fault
+    ? `reconstruction error ${input.fault.score.toFixed(3)} vs threshold ${input.fault.threshold.toFixed(3)}`
+    : '';
+  const healthLine = !input.fault
+    ? '- Sensor-health check: not available.'
+    : input.fault.isFault
+      ? `- Sensor-health check (autoencoder) on the newest reading: POSSIBLE FAULT, largest deviation on the "${input.fault.worstChannel}" channel (${errorText}).`
+      : `- Sensor-health check (autoencoder) on the newest reading: all channels within learned normal behaviour (${errorText}).`;
+
+  const prompt = [
+    'You help a smallholder farmer who grows leafy vegetables (Amaranthus and Kangkong) in Payagala, Sri Lanka.',
+    'Explain the outputs of our on-device machine-learning models below in plain, simple language.',
+    'Rules:',
+    '- Use only the numbers given below. Do not invent other numbers, forecasts or diagnoses.',
+    '- The values are measured inside the sensor enclosure, which heats up in the sun, so daytime readings are higher than the open-field air.',
+    '- The 1-hour forecast is the most useful one. The 6-hour and 24-hour values are rough guides, about as good as "same time yesterday".',
+    '- If the sensor-health check reports a possible fault, say that this sensor should be checked before its readings are trusted.',
+    '- Answer in 3 to 5 short bullet points, with at most two practical suggestions.',
+    '',
+    `Model outputs (data through ${input.dataThrough ?? 'unknown'}):`,
+    ...forecastLines,
+    healthLine,
+  ].join('\n');
+
+  // English needs no instruction (and t() would return the key for an empty value).
+  const languageInstruction = lang === 'en' ? '' : `\n${getLanguageInstruction(lang, t)}`;
+  try {
+    const response: GenerateContentResponse = await generateTextWithFallback({
+      contents: `${prompt}${languageInstruction}`,
+    });
+    return response.text || null;
+  } catch (error) {
+    console.error("Error explaining ML insights:", error);
+    const detail = getDetailedErrorMessage(error);
+    return `${t('gemini.common.error.fetchError')} Details: ${detail}`;
+  }
+};
+
 export const getAICropRecommendations = async (
     conditions: { temperature: number; moisture: number; ph: number },
     lang: LanguageCode,

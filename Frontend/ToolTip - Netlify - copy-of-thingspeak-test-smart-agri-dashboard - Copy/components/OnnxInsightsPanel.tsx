@@ -1,8 +1,10 @@
 import React, { useContext, useState } from 'react';
 import { LanguageContext } from '../contexts/LanguageContext';
 import Spinner from './Spinner';
+import GeminiResponseDisplay from './GeminiResponseDisplay';
 import { IconChip, IconPlay } from '../constants';
 import { runOnnxInsights, OnnxInsights, ForecastResult } from '../services/onnxMlService';
+import { explainMlInsights } from '../services/geminiService';
 
 const TARGET_LABELS: Record<string, { label: string; unit: string }> = {
   air_temp_c: { label: 'Air Temperature', unit: '°C' },
@@ -16,21 +18,38 @@ function cell(forecasts: ForecastResult[], target: string, horizon: string): str
 }
 
 const OnnxInsightsPanel: React.FC = () => {
-  const { t } = useContext(LanguageContext);
+  const { t, currentLanguage } = useContext(LanguageContext);
   const [isRunning, setIsRunning] = useState(false);
   const [insights, setInsights] = useState<OnnxInsights | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [explanation, setExplanation] = useState<string | null>(null);
+  const [isExplaining, setIsExplaining] = useState(false);
 
   const handleRun = async () => {
     setIsRunning(true);
     setError(null);
+    setExplanation(null);
+    let result: OnnxInsights | null = null;
     try {
       // same active crop profile the dashboard reads
-      setInsights(await runOnnxInsights('crop_1762085977354'));
+      result = await runOnnxInsights('crop_1762085977354');
+      setInsights(result);
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Inference failed');
     } finally {
       setIsRunning(false);
+    }
+    if (!result) return;
+
+    // The validated model outputs go to Gemini, which only explains them in
+    // plain language; it never changes the forecasts or the health result.
+    setIsExplaining(true);
+    try {
+      setExplanation(await explainMlInsights(result, currentLanguage, t));
+    } catch {
+      setExplanation(null);
+    } finally {
+      setIsExplaining(false);
     }
   };
 
@@ -48,7 +67,7 @@ const OnnxInsightsPanel: React.FC = () => {
         </div>
         <button
           onClick={handleRun}
-          disabled={isRunning}
+          disabled={isRunning || isExplaining}
           className="bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition-colors text-sm flex items-center disabled:opacity-50 whitespace-nowrap"
         >
           {isRunning ? <Spinner size="sm" color="text-white" /> : (
@@ -148,6 +167,20 @@ const OnnxInsightsPanel: React.FC = () => {
               results saved to mlPredictions
             </p>
           </div>
+        </div>
+      )}
+
+      {insights && (isExplaining || explanation) && (
+        <div className="mt-4 bg-emerald-50 border border-emerald-200 rounded-lg p-4">
+          <h4 className="font-semibold text-sm mb-2 text-textDark">
+            {t('onnx.explain.title')}
+          </h4>
+          {isExplaining ? (
+            <Spinner size="sm" color="text-emerald-600" />
+          ) : (
+            <GeminiResponseDisplay response={explanation} />
+          )}
+          <p className="text-xs text-textMedium mt-2">{t('onnx.explain.note')}</p>
         </div>
       )}
     </div>

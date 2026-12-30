@@ -349,6 +349,8 @@
   "onnx.now": "Now",
   "onnx.airTemp": "Air Temperature",
   "onnx.humidity": "Relative Humidity",
+  "onnx.explain.title": "Gemini explanation of these results",
+  "onnx.explain.note": "Gemini only explains the model outputs above; it does not change them.",
   "advisory.title": "Agronomic Decision Support (knowledge-based)",
   "advisory.subtitle": "Crop suitability, planting windows, and harvest timing derived from published HORDI / Department of Agriculture parameters combined with this site's measured sensor history. These are traceable rule-based advisories, not trained statistical models.",
   "advisory.run": "Run Advisory",
