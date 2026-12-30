@@ -283,8 +283,6 @@
   "settings.notifications.email.description": "முக்கியமான எச்சரிக்கைகள் மற்றும் புதுப்பிப்புகள் குறித்து மின்னஞ்சல் மூலம் அறிவிப்பைப் பெறுங்கள்.",
   "settings.notifications.push.label": "புஷ் அறிவிப்புகள் (மொபைல் ஆப்)",
   "settings.notifications.push.description": "உங்கள் மொபைல் சாதனத்தில் நிகழ்நேர எச்சரிக்கைகளைப் பெறுங்கள் (ஆப் தேவை).",
-  "settings.apiKey.title": "API விசை மேலாண்மை",
-  "settings.apiKey.description": "Gemini API விசை process.env.API_KEY சூழல் மாறி மூலம் கட்டமைக்கப்படுகிறது. ThingSpeak API விசை (REDACTED_SECRET) மற்றும் சேனல் ஐடி (2989974) ஆகியவை சென்சார் தரவைப் பெறுவதற்கு நேரடியாகப் பயன்படுத்தப்படுகின்றன; आदर्शமாக, இவையும் சூழல் மாறிகளாக (THINGSPEAK_READ_API_KEY, THINGSPEAK_CHANNEL_ID) இருக்க வேண்டும். பயன்பாட்டு வழிகாட்டுதல்களின்படி இந்த விசைகளுக்கு UI கட்டமைப்பு வழங்கப்படவில்லை.",
   "settings.footer.moreSettings": "எதிர்காலப் புதுப்பிப்புகளில் கூடுதல் அமைப்புகள் கிடைக்கும்.",
   "gemini.common.error.apiKeyMissing": "Gemini API தொடங்கப்படவில்லை. API_KEY இல்லை.",
   "gemini.common.error.fetchError": "தரவைப் பெறுவதில் பிழை. மீண்டும் முயற்சிக்கவும்.",

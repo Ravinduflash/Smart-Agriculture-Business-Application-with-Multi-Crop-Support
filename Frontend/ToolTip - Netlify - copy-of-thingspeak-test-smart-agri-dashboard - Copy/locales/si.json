@@ -283,8 +283,6 @@
   "settings.notifications.email.description": "වැදගත් ඇඟවීම් සහ යාවත්කාලීන කිරීම් පිළිබඳව විද්‍යුත් තැපෑලෙන් දැනුම් දෙන්න.",
   "settings.notifications.push.label": "තල්ලු දැනුම්දීම් (ජංගම යෙදුම)",
   "settings.notifications.push.description": "ඔබගේ ජංගම උපාංගයේ තත්‍ය කාලීන ඇඟවීම් ලබා ගන්න (යෙදුම අවශ්‍යයි).",
-  "settings.apiKey.title": "API යතුරු කළමනාකරණය",
-  "settings.apiKey.description": "Gemini API යතුර process.env.API_KEY පරිසර විචල්‍යය හරහා වින්‍යාස කර ඇත. ThingSpeak API යතුර (REDACTED_SECRET) සහ නාලිකා ID (2989974) සංවේදක දත්ත ලබාගැනීම සඳහා සෘජුවම භාවිතා වේ; මේවාද පරිසර විචල්‍යයන් (THINGSPEAK_READ_API_KEY, THINGSPEAK_CHANNEL_ID) වීම වඩාත් සුදුසුය. යෙදුම් මාර්ගෝපදේශ අනුව මෙම යතුරු සඳහා UI වින්‍යාසයක් සපයා නොමැත.",
   "settings.footer.moreSettings": "අනාගත යාවත්කාලීන කිරීම් වලදී තවත් සැකසුම් ලබා ගත හැක.",
   "gemini.common.error.apiKeyMissing": "Gemini API ආරම්භ කර නොමැත. API_KEY අස්ථානගත වී ඇත.",
   "gemini.common.error.fetchError": "දත්ත ලබා ගැනීමේ දෝෂයකි. කරුණාකර නැවත උත්සාහ කරන්න.",

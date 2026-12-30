@@ -283,8 +283,6 @@
   "settings.notifications.email.description": "Get notified by email about important alerts and updates.",
   "settings.notifications.push.label": "Push Notifications (Mobile App)",
   "settings.notifications.push.description": "Receive real-time alerts on your mobile device (requires app).",
-  "settings.apiKey.title": "API Key Management",
-  "settings.apiKey.description": "The Gemini API key is configured via the process.env.API_KEY environment variable. The ThingSpeak API key (REDACTED_SECRET) and Channel ID (2989974) are used directly for fetching sensor data; ideally, these should also be environment variables (THINGSPEAK_READ_API_KEY, THINGSPEAK_CHANNEL_ID). No UI configuration is provided for these keys as per application guidelines.",
   "settings.footer.moreSettings": "More settings will be available in future updates.",
   "gemini.common.error.apiKeyMissing": "Gemini API not initialized. API_KEY missing.",
   "gemini.common.error.fetchError": "Error fetching data. Please try again.",

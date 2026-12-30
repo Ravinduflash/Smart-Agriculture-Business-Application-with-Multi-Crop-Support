@@ -53,13 +53,6 @@ const SettingsPage: React.FC = () => {
         </div>
       </div>
       )}
-      
-      <div className="pt-3 sm:pt-4">
-        <h3 className="text-sm sm:text-lg font-medium text-gray-900">{t('settings.apiKey.title')}</h3>
-        <p className="mt-1 text-xs sm:text-sm text-gray-600 break-words">
-            {t('settings.apiKey.description')}
-        </p>
-      </div>
 
        <p className="text-textMedium mt-6 sm:mt-8 text-center text-xs sm:text-sm">
         {t('settings.footer.moreSettings')}
