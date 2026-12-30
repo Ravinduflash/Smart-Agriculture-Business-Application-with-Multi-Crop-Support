@@ -70,8 +70,11 @@ def main():
     df = df.sort_values("timestamp").drop_duplicates(subset="timestamp").reset_index(drop=True)
 
     # Data-driven operating bands for uncalibrated gas channels, from the
-    # well-calibrated deployments. ds1/ds2 gas readings sit ~150x above these
-    # bands due to a firmware scaling bug -> systematic calibration fault.
+    # D3a-D4 deployments, whose gas values above 10,000 were divided by 350 in an
+    # earlier cleaning step (../clean_amaranthus_datasets.py). ds1/ds2 enter raw:
+    # after the 22 June 2025 re-wiring their gas readings sit far above these
+    # bands (50-100x the pre-event level, rising) -> systematic gas fault.
+    # See RESULTS.md, "Corrections (November 2026)".
     good = df[df.source_dataset.isin(["ds3_part1", "ds3_part2", "ds4"])]
     for c in ["co2_ppm", "nh3_ppm", "voc_ppm"]:
         lo = max(0.0, good[c].quantile(0.001) * 0.5)

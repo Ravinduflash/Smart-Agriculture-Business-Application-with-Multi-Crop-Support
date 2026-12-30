@@ -28,7 +28,9 @@ plt.rcParams.update({
 W = 3.45
 C = {"blue": "#0072B2", "orange": "#E69F00", "green": "#009E73",
      "verm": "#D55E00", "gray": "#6E6E6E"}
-EVENT = pd.Timestamp("2025-06-22 11:44")
+# Logging restarted at 11:44 after the loose-wire crash with the channels still correct (to 11:51); the faulty
+# re-wiring happened during the 11:51-12:34 stop, and both faults start when logging resumes at 12:34.
+EVENT = pd.Timestamp("2025-06-22 12:34")
 
 df = pd.read_csv(HERE / "data" / "master_dataset.csv", low_memory=False,
                  parse_dates=["timestamp"]).sort_values("timestamp")
@@ -53,7 +55,7 @@ for ax, (col, label, color, log) in zip(axs, panels):
     if log:
         ax.set_yscale("log")
         ax.set_ylim(10, 2e5)
-axs[0].text(EVENT, axs[0].get_ylim()[1], " re-wiring, 22 Jun 11:44",
+axs[0].text(EVENT, axs[0].get_ylim()[1], " re-wiring, 22 Jun 12:34",
             fontsize=6, va="top")
 day_axis(axs[-1], fmt="%d")
 axs[-1].set_xlabel("June 2025")
@@ -80,7 +82,9 @@ X, y, y_naive = build_supervised(g, "air_temp_c", 24)
 tr, te = make_split(X.index, "within")
 m = Ridge(alpha=1.0).fit(X[tr], y[tr].values - y_naive[tr].values)
 pred = y_naive[te].values + m.predict(X[te])
-idx = X.index[te]
+# rows are indexed by forecast-issue time t; the target is the value at t + 6 h,
+# so plot everything at the target time (when the temperature is observed)
+idx = X.index[te] + pd.Timedelta("6h")
 win = idx >= idx.max() - pd.Timedelta("3D")
 fig, ax = plt.subplots(figsize=(W, 1.9))
 ax.plot(idx[win], y[te][win], color="#333333", lw=1.1, label="Observed")

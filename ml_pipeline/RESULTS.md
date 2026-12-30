@@ -9,7 +9,71 @@ python forecasting.py            # baselines, ridge, RF, XGBoost (+ figure 4)
 python lstm_forecasting.py       # LSTM comparison (appends to results table)
 python anomaly_detection.py      # fault detection experiment (+ figure 5)
 python export_onnx.py            # deployment models for the Netlify dashboard
+python common_subset_eval.py     # like-for-like comparison = paper Table III
+python significance_extra.py     # extra bootstrap CIs cited in the revised paper
+python robustness_checks.py      # light-feature ablation + detector threshold sensitivity
 ```
+
+## Corrections (November 2026, revised camera-ready of Paper 176)
+
+These supersede statements further down where they conflict.
+
+- **Gas-channel rescaling (data).** `../clean_amaranthus_datasets.py` divides every
+  CO2/NH3/VOC value above 10,000 by 350 in the D3a, D3b and D4 source logs only; D1 and
+  D2 enter the master dataset raw. Raw CO2 medians: D1 75,517, D2 131,897, D3a 172,079,
+  D3b 208,493, D4 439,093 ppm (pre-event D1 about 431 ppm), so the gas channel never
+  recovered after the 22 June 2025 re-wiring. The gas operating bands behind the rule
+  flags are estimated from the rescaled D3a-D4 values, so the near-zero D3a-D4 fault
+  rates, the detectors' "clean" training data (D3) and the D4 false-alarm data all rest on
+  this rescaling. Forecasting uses no gas channel and is unaffected. Counting the stuck
+  light channel and raw D3a-D4 gas, about 82% of rows carry a faulty value (46.9% carry
+  a rule flag).
+- **LSTM early-stopping bug (fixed).** `lstm_forecasting.py` stored `model.state_dict()`
+  without copying, so the "best" state was overwritten and every LSTM was scored with
+  its last-epoch weights. Fixed by cloning the tensors. `tables/forecast_results_common.csv`
+  (paper Table III) and the LSTM rows of `tables/forecast_results.csv` were regenerated
+  with the fixed code. Within deployments at 1 h the LSTM improves from 2.06 to 1.82 C
+  and from 5.20 to 4.81 %RH; ridge is still more accurate, but significantly so only for
+  humidity (day-block 95% CI for temperature -0.64 to +0.02 C).
+- **Extra significance tests.** `significance_extra.py` (new) writes
+  `tables/forecast_significance_extra.csv`: day-block bootstrap CIs for ridge vs the best
+  naive baseline, XGBoost vs ridge and XGBoost vs the best naive baseline, on the same
+  common test timestamps. At 1 h within deployments, ridge's gain over the naive baseline
+  is significant for humidity but not for temperature; XGBoost's edge over ridge is not
+  significant; XGBoost's gain over the naive baseline is significant for both targets.
+- **Fig. 8 time axis.** `make_camera_ready_figs.py` plotted each 6-h forecast at its issue
+  time; it now plots at the target time (issue + 6 h). `figures/cr/fig_forecast.png`
+  was regenerated.
+- **Detector training data.** 7,428 of the 7,448 D3 rows (the rule flags remove 20),
+  about 26 days of data; missing inputs are set to the training median.
+- **Robustness checks.** `robustness_checks.py` (new) writes two tables.
+  `tables/robustness_light_ablation.csv`: refitting ridge without the stuck light
+  channel's features changes temperature and humidity MAE by at most 0.6% (Table III's
+  common timestamps, both splits, all horizons).
+  `tables/robustness_threshold_sensitivity.csv`: the autoencoder keeps 100% recall on the
+  D1+D2 faults at alarm percentiles from the 99th to the 99.9th (D4 false alarms 9.7% at
+  the 99th, 1.7% at the 99.5th, 0.2% at the 99.9th). The calibrated z-score keeps 99.96%
+  recall up to the 99.8th; at the 99.9th, with the channels still calibrated at the
+  99.5th, rare light-channel spikes in the D3 training rows set the alarm threshold
+  (10.9) and recall falls to 0.2%. Calibrating the channels at the same percentile as the
+  alarm keeps recall at 99.96%.
+  `tables/robustness_ae_seeds.csv`: the reported autoencoder is one training seed (42). With
+  seeds 0-29 its D1+D2 recall stays at or above 99.46% and its ROC AUC is 0.907-1.000 (median
+  0.995), but its D4 false-alarm rate varies widely: median 6.3%, range 0.3-22.5%, under 2%
+  for only 10 of 30 seeds (seed 42: 1.7%, 10th lowest of 31). The z-score is deterministic
+  (0.28%). The paper now says so next to the 1.7%.
+- **22 June 2025 timeline.** Logging restarted at 11:44 after the loose-wire crash with the
+  channels still correctly wired (readings to 11:51); the faulty re-wiring happened during the
+  11:51-12:34 stop, and both faults start at 12:34. `make_camera_ready_figs.py` now marks the
+  event at 12:34 (Fig. 6); the pre-event shares in IV-D are unchanged (85% / 53%).
+- **Unflagged spikes.** The range checks (0-32,766 for the analog channels) flag only int16
+  saturation (11 rows) and three negative light readings; 65 in-range bit-pattern spikes
+  (4,095/8,191/16,383/24,575 counts, 0.28% of rows) are not flagged, and 31 of them are in the
+  rule-clean D3 training rows.
+- **Browser models.** `export_onnx.py` refits ridge on all deployments and the
+  autoencoder on rule-clean D3a-D4 rows; these copies were not re-evaluated, so the
+  paper's metrics describe the evaluated models. Model files total about 14 kB
+  (21.6 kB with `model_spec.json`).
 
 ## 1. Data
 

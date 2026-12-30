@@ -1,14 +1,17 @@
 """Sensor-fault / anomaly detection experiment for the SAS paper.
 
-Setup (avoids label circularity):
-  * Detectors are UNSUPERVISED, trained only on clean "commissioning" data:
-    fault-free rows of deployments D3a + D3b (Aug 7 - Sep 7).
+Setup:
+  * Detectors are unsupervised, trained only on "commissioning" data: the
+    rule-clean rows of deployments D3a + D3b (Aug 7 - Sep 7; 7,428 of 7,448 rows).
+    These rows still contain the stuck light channel, and their gas values were
+    divided by 350 in an earlier cleaning step (see RESULTS.md, Corrections).
   * Reference labels are the physical-plausibility flags from
-    build_master_dataset.py (never shown to the detectors).
+    build_master_dataset.py. They are never detector inputs or targets, but they
+    select the training rows (the 20 flagged D3 rows are dropped).
   * Test sets:
-      - D1 + D2 (Jun 19 - Aug 6): dominated by the systematic gas
-        calibration fault (~150x scaling) -> measures fault recall
-      - D4 (Sep 18 - Oct 11): clean deployment -> measures false-alarm rate
+      - D1 + D2 (Jun 19 - Aug 6): unrescaled gas readings, far above the band
+        estimated from the rescaled D3a-D4 data -> measures fault recall
+      - D4 (Sep 18 - Oct 11): rule-clean after gas rescaling -> false-alarm rate
 
 Models: robust z-score baseline, Isolation Forest, MLP autoencoder.
 Output: tables/anomaly_results.csv, figures/fig5_anomaly_scores.png

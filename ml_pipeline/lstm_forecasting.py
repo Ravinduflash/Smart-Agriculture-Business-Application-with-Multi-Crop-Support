@@ -92,7 +92,11 @@ def train_eval(Xtr, rtr, Xte, scale):
         with torch.no_grad():
             vl = lossf(model(Xva_t), rva_t).item()
         if vl < best - 1e-5:
-            best, best_state, patience = vl, model.state_dict(), 0
+            # copy: state_dict() returns views of the live weights, which the
+            # optimizer keeps updating, so an uncopied "best" is the last epoch
+            best_state = {k: v.detach().clone()
+                          for k, v in model.state_dict().items()}
+            best, patience = vl, 0
         else:
             patience += 1
             if patience >= 6:

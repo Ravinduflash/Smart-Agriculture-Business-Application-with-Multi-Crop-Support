@@ -51,8 +51,8 @@ box(9.6, 3.1, "Tier 1 \u2014 Field Sensor Node",
     "#e8f1f8")
 arrow(9.5, 8.4, "Wi-Fi / REST ingest")
 box(5.3, 3.0, "Tier 2 \u2014 Google Firebase (serverless)",
-    ["Realtime DB / Firestore (sensorReadings,",
-     "piConfigs, predictions)", "Auth \u00b7 security rules \u00b7 Cloud Functions"],
+    ["Cloud Firestore (sensorReadings,",
+     "piConfigs, mlPredictions)", "Auth \u00b7 security rules \u00b7 Cloud Functions"],
     "#e6f4ee")
 arrow(5.2, 4.1, "REST / onSnapshot")
 box(0.7, 3.3, "Tier 3 \u2014 Web Application (Netlify CDN)",
