@@ -48,8 +48,8 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
     id: 'crop-003',
     category: 'crop-management',
     question: 'How do I get crop recommendations for my farm?',
-    answer: 'Get crop recommendations using our dual recommendation system:\n\n**Option 1: AI-Based Recommendations (Available Now)**\n1. Go to ML Models → "AI Crop Recommendations"\n2. Input your farm parameters (soil type, climate, size)\n3. Review AI suggestions based on:\n   • Soil analysis\n   • Climate compatibility\n   • Market trends\n   • Historical yield data\n4. Compare multiple crop options\n5. Get profitability analysis\n\n**Option 2: Custom Recommendation Engine (Coming Soon)**\n• Personalized to your specific farm history\n• Customizable criteria weighting\n• Local market integration\n• Advanced crop rotation planning\n\n**Best Practice:**\n• Start with AI recommendations for immediate planning\n• Keep detailed farm records for future custom recommendations\n• Consider both systems for comprehensive crop planning\n\nBoth systems help optimize crop selection for maximum yield and profitability.',
-    keywords: ['crop recommendations', 'crop selection', 'AI recommendations', 'custom recommendations', 'farm planning'],
+    answer: 'Use the rule-based crop advice on the ML Models page:\n1. Go to "ML Models"\n2. Find "Agronomic Decision Support (knowledge-based)"\n3. Choose a crop and, if you want a harvest estimate, a planting date\n4. Click "Run Advisory"\n\nYou get:\n• A suitability score for each crop, with the reasons\n• The recommended planting months\n• An estimated harvest window\n\nThe advice comes from fixed rules based on published farming guides and your sensor history. It is not a trained model, and the score is not a measure of accuracy.',
+    keywords: ['crop recommendations', 'crop selection', 'rule-based advice', 'farm planning'],
     relatedTopics: ['ai-recommendations', 'crop-planning', 'farm-optimization'],
     difficulty: 'intermediate'
   },
@@ -57,8 +57,8 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
   {
     id: 'crop-004',
     category: 'crop-management',
-    question: 'How do I plan crop rotation with the recommendation engines?',
-    answer: 'Plan effective crop rotation using both recommendation engines:\n\n**Using AI-Based Engine:**\n1. Go to ML Models → "AI Crop Recommendations"\n2. Select "Crop Rotation Planning"\n3. Input your current/previous crops\n4. Get suggestions for:\n   • Compatible next crops\n   • Soil health improvement\n   • Pest and disease management\n   • Nutrient balance optimization\n\n**Preparing for Custom Engine:**\n• Record detailed crop rotation history\n• Track soil health changes between rotations\n• Monitor pest and disease patterns\n• Document yield improvements from rotation\n\n**Rotation Planning Tips:**\n• Rotate crop families (legumes → grains → vegetables)\n• Consider soil nutrient needs and contributions\n• Plan for pest and disease interruption\n• Balance high and low input crops\n• Consider market demand timing\n\n**Benefits of Good Rotation:**\n• Improved soil health\n• Reduced pest and disease pressure\n• Better nutrient utilization\n• Increased overall farm profitability\n\nThe custom engine will provide even more personalized rotation strategies when available.',
+    question: 'How do I plan crop rotation?',
+    answer: 'The app does not plan crop rotation for you. These general tips can help:\n\n• Rotate crop families (legumes → grains → vegetables)\n• Consider what each crop takes from the soil and gives back\n• Break pest and disease cycles by not repeating the same crop family\n• Balance crops that need many inputs with crops that need few\n• Keep a record of what you grew, and when\n\nYou can check whether a crop suits your field with "Run Advisory" on the ML Models page. That advice comes from fixed rules based on published farming guides.',
     keywords: ['crop rotation', 'rotation planning', 'soil health', 'pest management', 'nutrient management'],
     relatedTopics: ['soil-management', 'pest-control', 'farm-optimization'],
     difficulty: 'advanced'
@@ -100,7 +100,7 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
     id: 'dash-001',
     category: 'dashboard',
     question: 'What information is shown on the dashboard?',
-    answer: 'The Dashboard provides an overview of your entire farm:\n• Real-time sensor readings (soil moisture, temperature, humidity)\n• Crop health status and growth stages\n• Yield prediction charts\n• Disease detection alerts\n• Soil quality analysis\n• AI farming recommendations\n• Weather conditions\n• Recent notifications\n\nThis gives you a complete picture of your farm status at a glance.',
+    answer: 'The Dashboard provides an overview of your farm:\n• Sensor readings (soil moisture, temperature, humidity and others)\n• Temperature forecast for the next hours\n• Sensor health check for possible faults\n• Soil quality overview\n• Farming advice written by Google Gemini (not evaluated)\n\nThe app has no yield prediction, and the dashboard does not detect diseases.',
     keywords: ['dashboard', 'overview', 'farm status', 'summary', 'monitoring'],
     relatedTopics: ['sensors', 'crops', 'analytics'],
     difficulty: 'beginner'
@@ -109,9 +109,9 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
   {
     id: 'dash-002',
     category: 'dashboard',
-    question: 'How do I understand the yield prediction charts?',
-    answer: 'Yield prediction charts show:\n1. Expected harvest quantities over time\n2. Comparison with historical data\n3. Confidence intervals (prediction accuracy)\n4. Factors affecting yield:\n   • Weather conditions\n   • Soil quality\n   • Crop health\n   • Irrigation efficiency\n\nThe predictions update daily based on current conditions and machine learning models trained on your farm data.',
-    keywords: ['yield prediction', 'harvest', 'charts', 'forecasting', 'analytics'],
+    question: 'Does the app predict my yield?',
+    answer: 'The app does not predict yield. We had too few real harvests to train and test a yield model, so none is used.\n\nWhat you can see instead:\n• Analytics & Reports: the yield you recorded for each harvest cycle\n• ML Models → "Run Advisory": an estimated harvest window from fixed rules based on published farming guides',
+    keywords: ['yield prediction', 'harvest', 'charts', 'analytics'],
     relatedTopics: ['analytics', 'machine-learning', 'harvest-planning'],
     difficulty: 'intermediate'
   },
@@ -120,7 +120,7 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
     id: 'dash-003',
     category: 'dashboard',
     question: 'Where can I see crop recommendations on the dashboard?',
-    answer: 'Access crop recommendations from the dashboard:\n\n**Dashboard Widgets:**\n• "Recommended Crops" widget shows top 3 AI suggestions\n• "Seasonal Planning" widget displays planting recommendations\n• "Market Insights" widget shows profitable crop options\n• "Rotation Suggestions" widget for crop rotation planning\n\n**Quick Access:**\n1. View recommendation summary cards\n2. Click "View All Recommendations" for detailed analysis\n3. Access both AI and custom recommendation engines\n4. See recommendation confidence scores\n\n**Dashboard Integration:**\n• Recommendations update based on current conditions\n• Integration with sensor data for soil-based suggestions\n• Weather-based planting time recommendations\n• Market price integration for profitability analysis\n\n**Getting Started:**\n• Click any recommendation card for details\n• Use "Get Recommendations" button for full analysis\n• Access ML Models section for advanced features\n\nThe dashboard provides a quick overview, while the ML Models section offers detailed recommendation analysis.',
+    answer: 'Crop recommendations are not on the dashboard. Go to "ML Models" and click "Run Advisory" under "Agronomic Decision Support (knowledge-based)".\n\nThe advice comes from fixed rules based on published farming guides and your sensor history. It is not a trained model.',
     keywords: ['dashboard recommendations', 'crop suggestions', 'recommendation widgets', 'quick access'],
     relatedTopics: ['ml-models', 'crop-recommendations', 'dashboard-navigation'],
     difficulty: 'beginner'
@@ -152,8 +152,8 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
     id: 'ml-001',
     category: 'machine-learning',
     question: 'How do I use the machine learning models in the ML Models section?',
-    answer: 'The ML Models section contains 5 fully functional models:\n\n**1. Yield Prediction Model**\n• Click "Train Model" to analyze crop yield potential\n• Input crop name and field size\n• Get detailed yield predictions and recommendations\n• Download results for record keeping\n\n**2. Disease Detection Model**\n• Upload plant images for disease analysis\n• Uses computer vision to identify diseases\n• Get treatment recommendations\n• Track disease patterns over time\n\n**3. Crop Recommendation Engine**\n• Input environmental conditions (temperature, moisture, pH)\n• Get AI-powered crop suggestions\n• Compare multiple crop options\n• Download recommendations as JSON\n\n**4. Optimal Planting Model**\n• Analyze best planting times for crops\n• Input crop type and planned planting date\n• Get seasonal recommendations\n• Plan crop rotations effectively\n\n**5. Harvest Prediction Model**\n• Predict optimal harvest timing\n• Input crop details and field information\n• Get harvest date estimates and quality predictions\n• Plan harvesting logistics\n\nAll models provide downloadable results and integrate with your farm data.',
-    keywords: ['ML models', 'machine learning', 'train model', 'yield prediction', 'disease detection', 'crop recommendations', 'planting model', 'harvest prediction'],
+    answer: 'The ML Models page has three parts:\n\n**1. On-device models (trained on our field data)**\n• Click "Run On-Device Models"\n• One set of models forecasts temperature and humidity for 1, 6 and 24 hours ahead\n• Another model checks the newest sensor reading for faults\n• Google Gemini then explains the results in simple words. It does not make the forecasts.\n\n**2. Agronomic decision support (fixed rules)**\n• Click "Run Advisory" for crop suitability, planting months and a harvest window\n• The rules come from published farming guides. This is not a trained model.\n\n**3. Plant disease check (Google Gemini)**\n• Upload a photo and Gemini suggests a likely disease and treatment options\n• We did not train or evaluate this. Ask an agriculture officer before you treat your crop.\n\nThe app does not use a yield prediction model.',
+    keywords: ['ML models', 'machine learning', 'temperature forecast', 'humidity forecast', 'sensor faults', 'disease check', 'rule-based advice'],
     relatedTopics: ['ai-recommendations', 'crop-planning', 'disease-management'],
     difficulty: 'intermediate'
   },
@@ -161,9 +161,9 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
   {
     id: 'ml-002',
     category: 'machine-learning',
-    question: 'How do I train and run the ML models to get actual results?',
-    answer: 'Train and run ML models to get real outputs:\n\n**Training Process:**\n1. Go to ML Models section\n2. Click "Train Model" on any model card\n3. Fill in required parameters:\n   • Crop name, field size, environmental conditions\n   • Upload images for disease detection\n   • Set planting dates for timing models\n4. Click train/run button and wait for processing\n5. View detailed results in the modal\n6. Download results for future reference\n\n**Available Models:**\n• **Yield Prediction**: Analyzes crop potential and provides yield forecasts\n• **Disease Detection**: Computer vision analysis of plant health\n• **Crop Recommendations**: AI-powered crop selection based on conditions\n• **Optimal Planting**: Seasonal timing analysis for best planting periods\n• **Harvest Prediction**: Timing and quality predictions for harvest planning\n\n**Getting Results:**\n• Models provide immediate output after training\n• Results include detailed analysis and recommendations\n• Download capability for all model outputs\n• Integration with farm management workflows\n\n**Training Hub:**\n• Central dashboard showing all model performance\n• Quick access to frequently used models\n• Training status and scheduling information\n\nAll models are fully functional and provide actionable insights for farm management.',
-    keywords: ['train models', 'ML training', 'model results', 'machine learning output', 'model training', 'AI results'],
+    question: 'How do I run the ML models?',
+    answer: 'You cannot train models in the app. The forecasting and fault-check models were trained before, on data from our field tests.\n\n**To run them:**\n1. Go to "ML Models"\n2. Click "Run On-Device Models"\n3. Read the forecast table and the sensor health result\n4. Read the short explanation from Google Gemini below them\n\nThe models need enough recent sensor readings. If there are too few, the page tells you that no forecast is available.',
+    keywords: ['run models', 'model results', 'forecast', 'sensor health'],
     relatedTopics: ['ml-models', 'farm-optimization', 'ai-analysis'],
     difficulty: 'intermediate'
   },
@@ -171,9 +171,9 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
   {
     id: 'ml-003',
     category: 'machine-learning',
-    question: 'How do I use the AI-based crop recommendation engine?',
-    answer: 'Use the AI-based crop recommendation engine:\n1. Go to "ML Models" section\n2. Select "AI Crop Recommendations"\n3. The AI analyzes multiple factors:\n   • Soil composition and quality\n   • Climate patterns and weather data\n   • Historical yield data\n   • Market trends and prices\n   • Regional crop performance\n4. Get recommendations for:\n   • Best crops for your soil type\n   • Optimal planting times\n   • Expected yield predictions\n   • Profitability analysis\n5. View detailed analysis with confidence scores\n6. Compare multiple crop options side-by-side\n\nThe AI uses machine learning trained on agricultural datasets to provide data-driven crop selection guidance.',
-    keywords: ['AI crop recommendations', 'crop selection', 'machine learning', 'soil analysis', 'yield prediction', 'crop planning'],
+    question: 'How does the crop advice work?',
+    answer: 'The crop advice on the ML Models page does not come from a trained AI model. It uses fixed rules based on published farming guides, together with your sensor history.\n\n1. Go to "ML Models"\n2. Click "Run Advisory"\n3. Compare the suitability scores and read the reasons under each crop\n\nThe score shows how well the conditions match the published ranges. It is not a confidence or accuracy value. The app does not predict yield, prices or profit.',
+    keywords: ['crop recommendations', 'crop selection', 'rule-based advice', 'soil analysis', 'crop planning'],
     relatedTopics: ['crop-planning', 'soil-analysis', 'yield-forecasting', 'profitability'],
     difficulty: 'intermediate'
   },
@@ -182,7 +182,7 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
     id: 'ml-004',
     category: 'machine-learning',
     question: 'What is the custom crop recommendation engine?',
-    answer: 'The custom crop recommendation engine is an advanced feature currently in development:\n\n**Planned Features:**\n• Personalized recommendations based on your specific farm history\n• Integration with your local agricultural conditions\n• Customizable criteria weighting (yield vs. profitability vs. sustainability)\n• Local market integration for price predictions\n• Seasonal planning with crop rotation optimization\n• Resource requirement analysis (water, fertilizer, labor)\n\n**Current Status:**\n• Feature is under development\n• Will be available in a future update\n• You can use the AI-based recommendation engine in the meantime\n\n**How it will differ from AI engine:**\n• More personalized to your specific farm\n• Customizable recommendation criteria\n• Integration with your historical data\n• Local market and supplier integration\n\nStay tuned for updates on this exciting feature!',
+    answer: 'The custom crop recommendation engine is an advanced feature currently in development:\n\n**Planned Features:**\n• Personalized recommendations based on your specific farm history\n• Integration with your local agricultural conditions\n• Customizable criteria weighting (yield vs. profitability vs. sustainability)\n• Local market integration for price predictions\n• Seasonal planning with crop rotation optimization\n• Resource requirement analysis (water, fertilizer, labor)\n\n**Current Status:**\n• Feature is under development\n• Will be available in a future update\n• Until then, use the rule-based "Run Advisory" on the ML Models page\n\n**How it will differ from the rule-based advice:**\n• More personalized to your specific farm\n• Customizable recommendation criteria\n• Integration with your historical data\n• Local market and supplier integration\n\nStay tuned for updates on this exciting feature!',
     keywords: ['custom crop recommendations', 'personalized recommendations', 'farm-specific', 'custom engine', 'future feature', 'development'],
     relatedTopics: ['crop-planning', 'farm-optimization', 'ai-recommendations'],
     difficulty: 'advanced'
@@ -191,9 +191,9 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
   {
     id: 'ml-005',
     category: 'machine-learning',
-    question: 'What is the difference between AI-based and custom crop recommendation engines?',
-    answer: 'Comparison of the two crop recommendation engines:\n\n**AI-Based Recommendation Engine (Available Now):**\n• Uses general agricultural AI models\n• Analyzes standard factors (soil, climate, market)\n• Provides broad recommendations\n• Works with generic agricultural datasets\n• Good for general crop selection guidance\n• Immediate availability\n\n**Custom Recommendation Engine (Coming Soon):**\n• Personalized to your specific farm\n• Learns from your historical data\n• Customizable recommendation criteria\n• Integration with local suppliers/markets\n• Considers your specific goals (profit, sustainability, etc.)\n• Advanced crop rotation optimization\n• Resource-specific recommendations\n\n**When to use which:**\n• Use AI-based for: General crop selection, new farm setups, quick decisions\n• Use custom for: Long-term planning, farm-specific optimization, advanced strategies\n\n**Current Recommendation:**\nStart with the AI-based engine now, and prepare for the custom engine release by maintaining good historical data records.',
-    keywords: ['crop recommendation comparison', 'AI vs custom', 'recommendation engines', 'crop selection', 'farm planning'],
+    question: 'What is the difference between the current crop advice and the custom engine?',
+    answer: '**Crop advice in the app now:**\n• Uses fixed rules based on published farming guides and your sensor history\n• Shows the reasons for each score\n• Is not a trained model\n\n**Custom recommendation engine:**\n• This is planned, but it is not in the app.',
+    keywords: ['crop recommendation comparison', 'rule-based advice', 'custom engine', 'crop selection', 'farm planning'],
     relatedTopics: ['crop-planning', 'ai-recommendations', 'farm-optimization'],
     difficulty: 'intermediate'
   },
@@ -245,8 +245,8 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
     id: 'trouble-002',
     category: 'troubleshooting',
     question: 'Why are my crop recommendations not showing or seem inaccurate?',
-    answer: 'Crop recommendation issues can be caused by:\n\n**Common Issues:**\n1. **Insufficient Farm Data:**\n   • Ensure soil testing data is complete\n   • Verify climate/location information\n   • Check that farm size and type are accurate\n\n2. **Sensor Data Problems:**\n   • Confirm all sensors are working properly\n   • Check soil moisture, temperature, and NPK readings\n   • Verify sensor calibration is current\n\n3. **Profile Configuration:**\n   • Go to Settings → Farm Profile\n   • Update farm location and climate zone\n   • Verify crop history and preferences\n\n4. **AI Engine Issues:**\n   • Try refreshing the ML Models page\n   • Check internet connection for AI processing\n   • Clear browser cache and reload\n\n**Improving Recommendation Accuracy:**\n• Provide detailed soil analysis results\n• Maintain consistent sensor data\n• Update farm goals and constraints\n• Record detailed crop performance history\n\n**If Custom Engine Shows "Coming Soon":**\n• This feature is still in development\n• Use AI-based recommendations in the meantime\n• Keep collecting farm data for future custom recommendations\n\nFor persistent issues, contact support with your farm profile details.',
-    keywords: ['crop recommendations', 'recommendation problems', 'inaccurate suggestions', 'AI issues', 'troubleshooting'],
+    answer: 'Crop advice on the ML Models page can be missing or look wrong for these reasons:\n\n1. **Too few sensor readings:** check that the sensor node is on and sending data\n2. **Wrong sensor values:** look at the sensor health check on the dashboard for a possible fault\n3. **Connection problems:** check your internet connection and reload the page\n4. **Limits of the rules:** the advice uses general published ranges, so your own field can be different\n\nOur soil moisture and NPK sensors were not calibrated in a laboratory. Use their values only as trends.',
+    keywords: ['crop recommendations', 'recommendation problems', 'inaccurate suggestions', 'troubleshooting'],
     relatedTopics: ['crop-recommendations', 'farm-profile', 'sensor-calibration'],
     difficulty: 'intermediate'
   },
@@ -254,8 +254,8 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
   {
     id: 'trouble-003',
     category: 'troubleshooting',
-    question: 'How do I improve the accuracy of my crop recommendations?',
-    answer: 'Improve crop recommendation accuracy with these steps:\n\n**Data Quality Improvements:**\n1. **Comprehensive Soil Testing:**\n   • Conduct annual soil tests\n   • Include pH, NPK, organic matter, and micronutrients\n   • Test different field zones separately\n   • Update results in Settings → Farm Profile\n\n2. **Accurate Farm Information:**\n   • Precise location and climate zone\n   • Correct farm size and field characteristics\n   • Accurate irrigation and drainage information\n   • Proper crop history records\n\n3. **Quality Sensor Data:**\n   • Ensure sensors are properly calibrated\n   • Maintain consistent readings over time\n   • Replace faulty sensors promptly\n   • Keep sensors clean and well-maintained\n\n**Historical Data Management:**\n• Record detailed crop performance\n• Track input costs and yields\n• Document weather impacts\n• Note any unusual conditions or events\n\n**System Optimization:**\n• Regularly update your farm profile\n• Provide feedback on recommendation accuracy\n• Use both AI and future custom engines\n• Keep the system updated with current data\n\n**Long-term Benefits:**\n• More accurate recommendations over time\n• Better yield predictions\n• Improved profitability analysis\n• Personalized farming strategies\n\nThe custom recommendation engine will use this data for even more accurate, personalized suggestions.',
+    question: 'How accurate is the crop advice, and how can I improve it?',
+    answer: 'We have not measured how accurate the crop advice is. It comes from fixed rules based on published farming guides, and it does not learn from your data.\n\nYou can still give it better inputs:\n• Keep the sensors clean and connected\n• Check the sensor health result on the dashboard\n• Enter the correct planting date for the harvest estimate\n• Do a laboratory soil test, because the soil sensors in the app show only trends\n\nBefore big decisions, ask your local agriculture officer.',
     keywords: ['recommendation accuracy', 'data quality', 'soil testing', 'farm profile', 'improvement'],
     relatedTopics: ['data-management', 'soil-analysis', 'farm-optimization'],
     difficulty: 'advanced'
@@ -264,9 +264,9 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
   {
     id: 'ml-006',
     category: 'machine-learning',
-    question: 'How do I train ML models in the ML Models section?',
-    answer: 'To train ML models in the ML Models section:\n\n**Step-by-Step Training Process:**\n1. **Navigate to ML Models page**\n2. **Select the model you want to train:**\n   • Yield Prediction Model\n   • Disease Detection Model\n   • Crop Recommendation Model\n   • Optimal Planting Model\n   • Harvest Time Model\n\n3. **Click "Train" or "Run Model" button**\n4. **Enter required parameters:**\n   • Crop name (required for most models)\n   • Environmental conditions (temperature, moisture, pH)\n   • Field size and planting dates\n   • Upload images for disease detection\n\n5. **Wait for training to complete**\n6. **Review detailed results in modal popup**\n7. **Download training reports and results**\n\n**Training Tips:**\n• Each model has specific input requirements\n• Results include accuracy metrics and recommendations\n• Training data is processed using AI and historical patterns\n• Results can be downloaded for record keeping\n• Models improve with more training data\n\n**Expected Outputs:**\n• Detailed analysis reports\n• Actionable recommendations\n• Confidence scores and accuracy metrics\n• Downloadable results files\n\nAll models provide immediate, runnable output with practical insights for farm management.',
-    keywords: ['ML training', 'model training', 'yield prediction', 'disease detection', 'training steps', 'ML Models page'],
+    question: 'Can I train ML models in the ML Models section?',
+    answer: 'You cannot train models in the ML Models section. There are no training jobs in the app.\n\n• The forecasting and fault-check models were trained before, on data from our five field deployments (23,166 readings in total)\n• After the sensor node moves to a new place, the models need new training data. This is done outside the app.\n• The plant disease check uses Google Gemini, which we did not train\n• The crop, planting and harvest advice uses fixed rules, so it needs no training',
+    keywords: ['ML training', 'model training', 'field data', 'ML Models page'],
     relatedTopics: ['ml-models', 'training-procedures', 'model-parameters'],
     difficulty: 'intermediate'
   },
@@ -274,9 +274,9 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
   {
     id: 'ml-007',
     category: 'machine-learning',
-    question: 'What models are available in ML Models section and how do I get runnable output?',
-    answer: 'The ML Models section contains 5 fully functional models with runnable output:\n\n**1. Yield Prediction Model (92% accuracy)**\n• **Input:** Crop name, field size, environmental conditions\n• **Output:** Expected yield forecasts, optimal growing conditions\n• **Training:** Uses AI analysis of crop requirements and conditions\n• **Results:** Downloadable yield predictions and recommendations\n\n**2. Disease Detection Model (88% accuracy)**\n• **Input:** Plant images, crop type, symptoms\n• **Output:** Disease identification, treatment recommendations\n• **Training:** Computer vision analysis of plant health\n• **Results:** Disease classification with confidence scores\n\n**3. Crop Recommendation Model**\n• **Input:** Temperature, moisture, pH, soil conditions\n• **Output:** Optimal crop suggestions with reasoning\n• **Training:** AI-powered analysis of environmental suitability\n• **Results:** JSON format crop recommendations\n\n**4. Optimal Planting Model**\n• **Input:** Crop type, planting date, location\n• **Output:** Best planting periods, seasonal recommendations\n• **Training:** Analysis of weather patterns and growth cycles\n• **Results:** Detailed planting schedule recommendations\n\n**5. Harvest Time Model**\n• **Input:** Crop name, field size, planting date\n• **Output:** Harvest timing predictions, quality estimates\n• **Training:** Growth cycle analysis and maturity prediction\n• **Results:** Harvest scheduling with quality metrics\n\n**Getting Runnable Output:**\n• All models provide immediate results after training\n• Results include detailed analysis and actionable insights\n• Download capabilities for all model outputs\n• Integration with farm management workflows\n\n**Training Process:**\n1. Click model training button\n2. Fill required parameters\n3. Wait for processing\n4. View results in popup modal\n5. Download results for future reference\n\nEvery model provides practical, actionable output for real farm management decisions.',
-    keywords: ['ML models', 'yield prediction', 'disease detection', 'crop recommendation', 'planting model', 'harvest prediction', 'runnable output', 'model results'],
+    question: 'What models are available in the ML Models section?',
+    answer: '**Models trained on our field data**\n• **Forecasts:** temperature and humidity for 1, 6 and 24 hours ahead\n• **Sensor check:** looks for faults in the newest sensor reading\n\n**Not trained by us**\n• **Plant disease check:** Google Gemini looks at your photo. We have not evaluated it, so we cannot say how accurate it is.\n• **Crop, planting and harvest advice:** fixed rules based on published farming guides\n\n**Not in the app**\n• **Yield prediction:** we had too few real harvests to train and test a yield model\n\n**What we measured in our field tests**\n• Temperature, 1 hour ahead: average error 1.53 °C\n• Humidity, 1 hour ahead: average error 3.76 percentage points\n• 6 and 24 hours ahead: no clear gain over "the same as yesterday at this time"\n\nThe models in the app were trained again on the field data, and these copies were not tested again.',
+    keywords: ['ML models', 'temperature forecast', 'humidity forecast', 'sensor faults', 'disease check', 'yield prediction', 'model results'],
     relatedTopics: ['ml-models', 'farm-optimization', 'ai-analysis'],
     difficulty: 'intermediate'
   },
@@ -284,9 +284,9 @@ export const APP_KNOWLEDGE_BASE: KnowledgeItem[] = [
   {
     id: 'ml-008',
     category: 'machine-learning',
-    question: 'How do I get actual training output and results from ML models?',
-    answer: 'Get actual training output and results from ML models:\n\n**Training Execution:**\n1. **Go to ML Models page**\n2. **Select any model card**\n3. **Click "Train Model" button**\n4. **Fill in the training form:**\n   • Crop name (e.g., "Tomatoes", "Rice", "Wheat")\n   • Environmental parameters (temperature, moisture, pH)\n   • Field information (size, planting date)\n   • Upload images for disease detection\n\n5. **Click "Start Training" and wait for processing**\n6. **View comprehensive results in modal popup**\n\n**What You Get:**\n• **Detailed Analysis Reports:** Complete breakdown of model predictions\n• **Actionable Recommendations:** Specific advice for your farm\n• **Accuracy Metrics:** Confidence scores and reliability indicators\n• **Visual Data:** Charts and graphs showing predictions\n• **Download Options:** Save results as text files or JSON\n\n**Real Training Examples:**\n• **Yield Model:** "Yield Prediction for Tomatoes: Expected 85-95% optimal yield"\n• **Disease Model:** "Disease Detection: 87% confidence of Leaf Blight detected"\n• **Crop Rec:** "Recommended crops: Beans (8 weeks), Lettuce (6 weeks)"\n• **Planting:** "Optimal planting: March-April for best results"\n• **Harvest:** "Harvest in 65 days with Premium (A+) quality grade"\n\n**Training Features:**\n• **Real AI Integration:** Models use actual Google Gemini AI\n• **Live Processing:** Real-time analysis of your input data\n• **Immediate Results:** No waiting for offline processing\n• **Downloadable Reports:** Save all training results\n• **Integration Ready:** Results connect to farm management workflows\n\nAll models provide immediately actionable, real-world training output for effective farm management.',
-    keywords: ['ML training output', 'model results', 'training execution', 'actual results', 'download reports', 'training process'],
+    question: 'What results do I get from the ML Models page?',
+    answer: '**Run On-Device Models** shows:\n• A table with temperature and humidity now and in 1, 6 and 24 hours\n• The sensor health result: normal, or a possible fault and the sensor to check\n• A short explanation from Google Gemini\n\nThe 1-hour forecast is the most useful one. Use the 6-hour and 24-hour values only as a rough guide.\n\n**Run Advisory** shows crop suitability, planting months and a harvest window from fixed rules.\n\n**Analyze Photo** shows a likely plant disease and treatment options from Google Gemini. You can download this report. We have not evaluated these answers, so check them with an agriculture officer.',
+    keywords: ['model results', 'forecast table', 'sensor health', 'disease report', 'download reports'],
     relatedTopics: ['ml-models', 'training-procedures', 'farm-optimization'],
     difficulty: 'intermediate'
   },

@@ -116,7 +116,6 @@ const MLModelsPage: React.FC = () => {
 📋 DIAGNOSIS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Disease Identified: ${analysis.diseaseName}
-Confidence Level: ${analysis.confidence}%
 Severity: ${analysis.severity}
 Affected Parts: ${analysis.affectedParts.join(', ')}
 
@@ -160,7 +159,7 @@ ${analysis.estimatedRecoveryTime}
 ${analysis.additionalNotes}
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🤖 Analysis powered by Smart Agriculture Inteligence
+🤖 Analysis by Google Gemini. We have not evaluated its accuracy.
 📅 Analysis Date: ${new Date().toLocaleString()}
 🖼️ Image: ${selectedImageFile.name}
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,7 @@ ${analysis.additionalNotes}
         setDiseaseResults(formattedResults);
         
         // Show success notification
-        console.log('✅ Disease analysis completed:', analysis.diseaseName, `(${analysis.confidence}% confidence)`);
+        console.log('✅ Disease analysis completed:', analysis.diseaseName);
       }
     } catch (error) {
       console.error('❌ Unexpected error during disease analysis:', error);
@@ -570,11 +569,11 @@ ${analysis.additionalNotes}
         <div className="space-y-4">
           <div className="bg-green-50 p-3 rounded-lg border border-green-200">
             <p className="text-sm text-green-800 font-medium mb-2">
-              🤖 Powered by Smart Agriculture Intelligence
+              🤖 Powered by Google Gemini
             </p>
             <p className="text-xs text-green-700">
-              Upload a clear photo of your plant showing any symptoms. The AI will identify diseases, 
-              assess severity, and provide specific treatment recommendations.
+              Upload a clear photo of your plant showing any symptoms. Gemini suggests a likely disease,
+              its severity and treatment options. We have not evaluated its accuracy.
             </p>
           </div>
           

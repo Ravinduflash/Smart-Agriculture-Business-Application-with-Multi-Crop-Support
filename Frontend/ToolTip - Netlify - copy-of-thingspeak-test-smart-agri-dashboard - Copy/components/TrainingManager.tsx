@@ -137,7 +137,7 @@ const TrainingManager: React.FC<TrainingManagerProps> = ({ onClose }) => {
           <div className="flex justify-between items-center">
             <div className="min-w-0 flex-1 mr-4">
               <h2 className="text-lg sm:text-2xl font-bold truncate">🧠 Smart Agriculture Knowledge Base Manager</h2>
-              <p className="text-blue-100 mt-1 text-xs sm:text-sm">Train your chatbot with app-specific knowledge</p>
+              <p className="text-blue-100 mt-1 text-xs sm:text-sm">Help texts about this app. The chatbot does not use them, and changes are lost when you reload.</p>
             </div>
             <button
               onClick={onClose}

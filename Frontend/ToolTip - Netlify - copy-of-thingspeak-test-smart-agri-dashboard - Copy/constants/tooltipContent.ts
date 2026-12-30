@@ -694,7 +694,7 @@ export const ML_MODELS_TOOLTIPS: TooltipContentByLanguage = {
     },
     DISEASE_DETECTION: {
       title: "Disease Detection Model",
-      content: "This AI model analyzes plant images to detect diseases early before they spread. It can identify various plant diseases and suggest treatments. Early detection saves crops and reduces losses."
+      content: "Google Gemini looks at your plant photo and suggests a likely disease and treatment options. We did not train it, and we have not evaluated its accuracy. Check the result with an agriculture officer before you treat your crop."
     },
     CROP_RECOMMENDATION: {
       title: "Crop Recommendation Model",
@@ -721,7 +721,7 @@ export const ML_MODELS_TOOLTIPS: TooltipContentByLanguage = {
     },
     DISEASE_DETECTION: {
       title: "நோய் கண்டறிதல் மாதிரி",
-      content: "இந்த AI மாதிரி தாவர படங்களை பகுப்பாய்வு செய்து நோய்கள் பரவும் முன்பு ஆரம்பத்தில் கண்டறிகிறது. இது பல்வேறு தாவர நோய்களை அடையாளம் காண மற்றும் சிகிச்சைகளை பரிந்துரைக்க முடியும். ஆரம்பகால கண்டறிதல் பயிர்களை காப்பாற்றுகிறது மற்றும் இழப்புகளை குறைக்கிறது."
+      content: "Google Gemini உங்கள் தாவரப் புகைப்படத்தைப் பார்த்து, சாத்தியமான நோயையும் சிகிச்சை விருப்பங்களையும் பரிந்துரைக்கிறது. இதை நாங்கள் பயிற்றுவிக்கவில்லை, இதன் துல்லியத்தை மதிப்பிடவும் இல்லை. சிகிச்சை செய்வதற்கு முன் ஒரு விவசாய அலுவலரிடம் உறுதிப்படுத்திக் கொள்ளுங்கள்."
     },
     CROP_RECOMMENDATION: {
       title: "பயிர் பரிந்துரை மாதிரி",
@@ -748,7 +748,7 @@ export const ML_MODELS_TOOLTIPS: TooltipContentByLanguage = {
     },
     DISEASE_DETECTION: {
       title: "රෝග හඳුනාගැනීමේ ආකෘතිය",
-      content: "මෙම AI ආකෘතිය ශාක පින්තූර විශ්ලේෂණය කර රෝග පැතිරීමට පෙර කලින් හඳුනා ගනී. එයට විවිධ ශාක රෝග හඳුනාගෙන ප්‍රතිකාර යෝජනා කළ හැකිය. කලින් හඳුනාගැනීම භෝග බේරා ගෙන අලාභ අඩු කරයි."
+      content: "Google Gemini ඔබේ ශාක ඡායාරූපය බලා විය හැකි රෝගයක් සහ ප්‍රතිකාර විකල්ප යෝජනා කරයි. අප එය පුහුණු කර නැති අතර එහි නිරවද්‍යතාව ඇගයීමට ලක් කර නැත. ප්‍රතිකාර කිරීමට පෙර කෘෂිකර්ම නිලධාරියෙකුගෙන් තහවුරු කරගන්න."
     },
     CROP_RECOMMENDATION: {
       title: "භෝග නිර්දේශ ආකෘතිය",

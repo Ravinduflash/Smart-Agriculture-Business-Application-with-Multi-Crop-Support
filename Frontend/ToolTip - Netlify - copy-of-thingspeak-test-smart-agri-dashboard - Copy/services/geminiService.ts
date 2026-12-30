@@ -522,7 +522,6 @@ export const getContextualHelpResponse = async (
  */
 export interface PlantDiseaseAnalysis {
   diseaseName: string;
-  confidence: number;
   severity: 'Low' | 'Moderate' | 'High' | 'Critical';
   affectedParts: string[];
   symptoms: string[];
@@ -567,7 +566,7 @@ Analyze this plant image carefully and provide a comprehensive disease analysis.
 
 Instructions:
 1. Identify the primary disease or health issue visible in the image
-2. Assess the severity and confidence level of your diagnosis
+2. Assess the severity, and do not state any confidence or accuracy percentage
 3. Identify specific symptoms and affected plant parts
 4. Provide detailed, actionable treatment recommendations
 5. Include both organic and chemical treatment options
@@ -576,7 +575,6 @@ Instructions:
 Respond ONLY with a valid JSON object in this exact format (no markdown, no explanation):
 {
   "diseaseName": "Name of the disease or 'Healthy Plant' if no disease detected",
-  "confidence": 85,
   "severity": "Low/Moderate/High/Critical",
   "affectedParts": ["leaves", "stems", "roots"],
   "symptoms": ["yellowing leaves", "brown spots", "wilting"],
