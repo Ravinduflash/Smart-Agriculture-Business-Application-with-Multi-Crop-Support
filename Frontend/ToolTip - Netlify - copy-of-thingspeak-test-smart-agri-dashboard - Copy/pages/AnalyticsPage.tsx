@@ -2,7 +2,7 @@
 import React, { useState, useEffect, useContext } from 'react';
 import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip as RechartsTooltip, Legend, LineChart, Line } from 'recharts';
 import { AnalyticsMetric, MonthlyReportData } from '../types';
-import { getMockAnalyticsMetrics, getMockMonthlyYieldReport, getMockSoilMoistureTrends, getMockPestIncidenceReport } from '../services/mockDataService';
+import { IconLeaf } from '../constants';
 import ChartCard from '../components/ChartCard';
 import DashboardCard from '../components/DashboardCard';
 import { generateDataInsights } from '../services/geminiService';
@@ -21,65 +21,31 @@ export default function AnalyticsPage(): JSX.Element {
   const [pestIncidence, setPestIncidence] = useState<MonthlyReportData[]>([]);
   const [insights, setInsights] = useState<string | null>(null);
   const [isLoadingInsights, setIsLoadingInsights] = useState(false);
-  const [firestoreTotalYield, setFirestoreTotalYield] = useState<number | null>(null);
 
   useEffect(() => {
+    // Only recorded data is shown. These calls return 0 or an empty list when nothing
+    // is recorded or Firestore cannot be reached, and the page then says "No Data".
     const loadData = async () => {
-      // Load mock data first
-      const mockMetrics = getMockAnalyticsMetrics();
-      setMetrics(mockMetrics);
-
-      // Fetch total yield from Firestore harvest_cycles
-      try {
-        const { totalYieldKg } = await firestoreService.getTotalYieldFromHarvestCycles();
-        setFirestoreTotalYield(totalYieldKg);
-        
-        // Update the first metric (Total Yield YTD) with Firestore data
-        const updatedMetrics = [...mockMetrics];
-        updatedMetrics[0] = {
-          ...updatedMetrics[0],
-          value: totalYieldKg.toFixed(0),
-          unit: 'kg',
-          status: totalYieldKg > 0 ? 'On Target' : 'No Data'
-        };
-        setMetrics(updatedMetrics);
-
-        // Fetch harvest cycles yield data for chart
-        const cyclesYieldData = await firestoreService.getHarvestCyclesYieldData();
-        if (cyclesYieldData.length > 0) {
-          setMonthlyYield(cyclesYieldData);
-        } else {
-          // Fallback to mock data if no Firestore data
-          setMonthlyYield(getMockMonthlyYieldReport());
-        }
-
-        // Fetch soil moisture trends data by cycle
-        const moistureTrendsData = await firestoreService.getSoilMoistureTrendsByCycle();
-        if (moistureTrendsData.length > 0) {
-          setSoilMoisture(moistureTrendsData);
-        } else {
-          // Fallback to mock data if no Firestore data
-          setSoilMoisture(getMockSoilMoistureTrends());
-        }
-
-        // Fetch pest loss data from harvest cycles
-        const pestLossData = await firestoreService.getPestLossDataByCycle();
-        if (pestLossData.length > 0) {
-          setPestIncidence(pestLossData);
-        } else {
-          // Fallback to mock data if no Firestore data
-          setPestIncidence(getMockPestIncidenceReport());
-        }
-      } catch (error) {
-        console.error('Error fetching Firestore data:', error);
-        // Fallback to mock data on error
-        setMonthlyYield(getMockMonthlyYieldReport());
-        setSoilMoisture(getMockSoilMoistureTrends());
-        setPestIncidence(getMockPestIncidenceReport());
-      }
+      const [{ totalYieldKg }, yieldByCycle, moistureByDay, pestLossByCycle] = await Promise.all([
+        firestoreService.getTotalYieldFromHarvestCycles(),
+        firestoreService.getHarvestCyclesYieldData(),
+        firestoreService.getSoilMoistureTrendsByCycle(),
+        firestoreService.getPestLossDataByCycle(),
+      ]);
+      setMetrics([{
+        key: 'analytics.metric.totalYieldYTD',
+        label: 'Total Yield (YTD)',
+        value: totalYieldKg.toFixed(1),
+        unit: 'kg',
+        status: totalYieldKg > 0 ? undefined : 'No Data',
+        icon: React.createElement(IconLeaf, { className: 'w-6 h-6' }),
+      }]);
+      setMonthlyYield(yieldByCycle);
+      setSoilMoisture(moistureByDay);
+      setPestIncidence(pestLossByCycle);
     };
 
-    loadData();
+    loadData().catch(error => console.error('Error loading analytics data:', error));
   }, []);
 
   const handleGenerateInsights = async () => {
@@ -92,6 +58,11 @@ export default function AnalyticsPage(): JSX.Element {
     setInsights(fetchedInsights);
     setIsLoadingInsights(false);
   };
+
+  const hasData = monthlyYield.length > 0 || soilMoisture.length > 0 || pestIncidence.length > 0;
+  const noData = (
+    <div className="h-full flex items-center justify-center text-sm text-textMedium">{t('analytics.status.nodata')}</div>
+  );
 
   return (
     <div className="space-y-6">
@@ -124,7 +95,7 @@ export default function AnalyticsPage(): JSX.Element {
           <h3 className="text-lg font-semibold text-textDark mb-2 sm:mb-0">{t('analytics.intelligenceDataAnalyst.title')}</h3>
           <button
             onClick={handleGenerateInsights}
-            disabled={isLoadingInsights}
+            disabled={isLoadingInsights || !hasData}
             className="bg-primary text-white px-4 py-2 rounded-lg shadow hover:bg-primary-dark transition-colors disabled:opacity-50 flex items-center justify-center self-start sm:self-center"
           >
             {isLoadingInsights ? <Spinner size="sm" color="text-white" /> : t('analytics.intelligenceDataAnalyst.button')}
@@ -141,6 +112,7 @@ export default function AnalyticsPage(): JSX.Element {
           subtitle={monthlyYield.length > 0 && monthlyYield[0].name.includes('Cycle') ? t('analytics.harvestCycles.subtitle') : t('analytics.monthlyYield.subtitle')}
           tooltipContent={getAnalyticsTooltip('monthly_yield')}
         >
+          {monthlyYield.length > 0 ? (
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={monthlyYield} margin={{ top: 5, right: 20, left: -10, bottom: 5 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="#e0e0e0" />
@@ -151,6 +123,7 @@ export default function AnalyticsPage(): JSX.Element {
               <Bar dataKey="value" name={t('analytics.monthlyYield.legend')} fill="#10B981" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
+          ) : noData}
         </ChartCard>
 
         <ChartCard 
@@ -158,6 +131,7 @@ export default function AnalyticsPage(): JSX.Element {
           subtitle={soilMoisture.length > 0 && soilMoisture[0].name.includes('Aug') ? t('analytics.soilMoistureCycle.subtitle') : t('analytics.soilMoisture.subtitle')}
           tooltipContent={getAnalyticsTooltip('soil_moisture_trends')}
         >
+          {soilMoisture.length > 0 ? (
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={soilMoisture} margin={{ top: 5, right: 20, left: -10, bottom: 5 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="#e0e0e0" />
@@ -168,6 +142,7 @@ export default function AnalyticsPage(): JSX.Element {
               <Line type="monotone" dataKey="value" name={soilMoisture.length > 0 && soilMoisture[0].name.includes('Aug') ? t('analytics.soilMoistureCycle.legend') : t('analytics.soilMoisture.legend')} stroke="#3B82F6" strokeWidth={2} />
             </LineChart>
           </ResponsiveContainer>
+          ) : noData}
         </ChartCard>
         
         <ChartCard 
@@ -176,6 +151,7 @@ export default function AnalyticsPage(): JSX.Element {
           className="lg:col-span-2"
           tooltipContent={getAnalyticsTooltip('pest_incidence')}
         >
+            {pestIncidence.length > 0 ? (
             <ResponsiveContainer width="100%" height="100%">
                 <LineChart data={pestIncidence} margin={{ top: 5, right: 20, left: -10, bottom: 5 }}>
                     <CartesianGrid strokeDasharray="3 3" stroke="#e0e0e0" />
@@ -186,6 +162,7 @@ export default function AnalyticsPage(): JSX.Element {
                     <Line type="monotone" dataKey="value" name={pestIncidence.length > 0 && pestIncidence[0].name.includes('Cycle') ? t('analytics.pestLossCycle.legend') : t('analytics.pestIncidence.legend')} stroke="#EF4444" strokeWidth={2} />
                 </LineChart>
             </ResponsiveContainer>
+            ) : noData}
         </ChartCard>
       </div>
 

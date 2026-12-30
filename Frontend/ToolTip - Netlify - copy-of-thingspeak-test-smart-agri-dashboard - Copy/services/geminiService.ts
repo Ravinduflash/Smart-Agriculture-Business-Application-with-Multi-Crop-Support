@@ -144,11 +144,11 @@ export const generateDataInsights = async (
   ): Promise<string | null> => {
   if (!ai) return t('gemini.common.error.apiKeyMissing');
   
-  const yieldDataString = request.yieldData.map(d => `${d.name}: ${d.value} tons`).join(', ');
-  const moistureDataString = request.moistureData.map(d => `${d.name}: ${d.value}%`).join(', ');
+  const yieldDataString = request.yieldData.map(d => `${d.name}: ${d.value} kg`).join(', ');
+  const moistureDataString = request.moistureData.map(d => `${d.name}: ${d.value}`).join(', ');
   let pestDataString = "";
   if (request.pestData && request.pestData.length > 0) {
-    pestDataString = "Pest Incidence: " + request.pestData.map(d => `${d.month}: ${d.incidenceRate}%`).join(', ');
+    pestDataString = "Pest loss (share of the possible harvest): " + request.pestData.map(d => `${d.month}: ${d.incidenceRate}%`).join(', ');
   }
   
   const languageInstruction = getLanguageInstruction(lang, t);
@@ -398,6 +398,20 @@ export const generateCropImage = async (
   }
 };
 
+// Real facts for the help chatbot, so that it does not invent features or accuracy
+// figures. The numbers come from README.md and ml_pipeline/RESULTS.md.
+const HELP_DESK_FACTS = [
+  'Facts about this app. Never contradict them:',
+  '- Models that run in the browser forecast air temperature and humidity 1, 6 and 24 hours ahead. Another model checks the newest sensor reading for faults.',
+  '- Measured in our field tests, 1 hour ahead: average error 1.53 °C for temperature and 3.76 percentage points for humidity. At 6 and 24 hours there was no clear gain over "the same as yesterday at this time". There are no other accuracy figures for the forecasts.',
+  '- The copies of the models in this app were trained again on the field data and were not tested again.',
+  '- The app has no yield prediction. The plant disease check and your own answers come from Google Gemini and were not evaluated.',
+  '- The crop, planting and harvest advice comes from fixed rules based on published farming guides.',
+  '- Alerts appear in the app and as browser notifications. The app does not send SMS or e-mail alerts and does not control irrigation.',
+  '- The soil moisture and NPK sensors were not calibrated in a laboratory, so their values only show trends.',
+  'If you are asked for any other accuracy or confidence figure, say that it was not measured. If you do not know whether the app has a feature, say so instead of guessing.',
+].join('\n');
+
 export const getSmartHelpDeskResponse = async (
     question: string,
     lang: LanguageCode,
@@ -407,7 +421,7 @@ export const getSmartHelpDeskResponse = async (
 
   const languageInstruction = getLanguageInstruction(lang, t);
   const basePrompt = t('gemini.smartHelpDesk.prompt', { question: question || '' });
-  const fullPrompt = `${basePrompt}${languageInstruction}`;
+  const fullPrompt = `${basePrompt}\n\n${HELP_DESK_FACTS}\n\n${languageInstruction}`;
 
   try {
     const response: GenerateContentResponse = await generateTextWithFallback({
