@@ -1,6 +1,7 @@
 
 import React, { useContext } from 'react';
 import { LanguageContext } from '../contexts/LanguageContext';
+import { SHOW_UNFINISHED_FEATURES } from '../constants';
 
 const SettingsPage: React.FC = () => {
   const { t } = useContext(LanguageContext);
@@ -26,6 +27,7 @@ const SettingsPage: React.FC = () => {
         </div>
       </div>
 
+      {SHOW_UNFINISHED_FEATURES && (
       <div className="border-b border-gray-200 pb-3 sm:pb-4 pt-3 sm:pt-4">
         <h3 className="text-sm sm:text-base lg:text-lg font-medium text-gray-900">{t('settings.notifications.title')}</h3>
         <p className="mt-1 text-xs sm:text-sm text-gray-600">{t('settings.notifications.description')}</p>
@@ -50,6 +52,7 @@ const SettingsPage: React.FC = () => {
             </div>
         </div>
       </div>
+      )}
       
       <div className="pt-3 sm:pt-4">
         <h3 className="text-sm sm:text-lg font-medium text-gray-900">{t('settings.apiKey.title')}</h3>

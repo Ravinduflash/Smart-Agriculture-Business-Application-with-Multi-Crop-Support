@@ -13,6 +13,7 @@ import LoginPage from './pages/LoginPage';
 import SignUpPage from './pages/SignUpPage';
 import SmartHelpDesk_Trained from './components/SmartHelpDesk_Trained';
 import TrainingManager from './components/TrainingManager';
+import { SHOW_UNFINISHED_FEATURES } from './constants';
 import ProtectedRoute from './src/components/ProtectedRoute';
 
 const App: React.FC = () => {
@@ -69,11 +70,12 @@ const App: React.FC = () => {
               <SmartHelpDesk_Trained />
               
               {/* Training Manager Modal */}
-              {showTrainingManager && (
+              {SHOW_UNFINISHED_FEATURES && showTrainingManager && (
                 <TrainingManager onClose={() => setShowTrainingManager(false)} />
               )}
               
               {/* Admin Training Access - Press Ctrl+Shift+T */}
+              {SHOW_UNFINISHED_FEATURES && (
               <div 
                 className="fixed bottom-2 sm:bottom-4 left-2 sm:left-4 z-40"
                 onKeyDown={(e) => {
@@ -93,6 +95,7 @@ const App: React.FC = () => {
                   <span className="xs:hidden sm:hidden">🧠</span>
                 </button>
               </div>
+              )}
             </div>
           </ProtectedRoute>
         }

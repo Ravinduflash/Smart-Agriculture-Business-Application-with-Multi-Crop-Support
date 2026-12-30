@@ -1,5 +1,10 @@
 import React from 'react';
 
+// Controls that are not connected to anything yet: the "Train Bot" window, the
+// e-mail and mobile alert switches in Settings, and the report downloads in
+// Analytics. Set to true to show them again.
+export const SHOW_UNFINISHED_FEATURES = false;
+
 export const APP_TITLE = "Smart Agri Dashboard"; // This will be handled by i18n
 
 export const IconDashboard = (props: React.SVGProps<SVGSVGElement>) => (

@@ -2,7 +2,7 @@
 import React, { useState, useEffect, useContext } from 'react';
 import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip as RechartsTooltip, Legend, LineChart, Line } from 'recharts';
 import { AnalyticsMetric, MonthlyReportData } from '../types';
-import { IconLeaf } from '../constants';
+import { IconLeaf, SHOW_UNFINISHED_FEATURES } from '../constants';
 import ChartCard from '../components/ChartCard';
 import DashboardCard from '../components/DashboardCard';
 import { generateDataInsights } from '../services/geminiService';
@@ -166,6 +166,7 @@ export default function AnalyticsPage(): JSX.Element {
         </ChartCard>
       </div>
 
+      {SHOW_UNFINISHED_FEATURES && (
       <div className="bg-card p-6 rounded-xl shadow-lg text-center">
         <h3 className="text-lg font-semibold text-textDark mb-4">{t('analytics.downloadReports.title')}</h3>
         <div className="space-x-0 space-y-2 sm:space-x-3 sm:space-y-0">
@@ -173,6 +174,7 @@ export default function AnalyticsPage(): JSX.Element {
           <button className="bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition-colors w-full sm:w-auto">{t('analytics.downloadReports.yearlyCsv')}</button>
         </div>
       </div>
+      )}
     </div>
   );
 }
