@@ -59,7 +59,7 @@ All methods, tables and corrections are in [`ml_pipeline/RESULTS.md`](ml_pipelin
 ## What did not work, and known limits
 
 - **Harvest and yield model.** We had too few real harvests, so [`CYP Model.ipynb`](CYP%20Model.ipynb) uses 200 simulated fields. Its high score (R² of 0.99) only shows that it learned our simulation, so the app does not use this model.
-- **Two sensor faults.** After a loose wire was repaired on 22 June 2025, the gas sensor gave values 50 to 100 times too high, and the light sensor was stuck. Our fault detectors learned the stuck light sensor as normal, because the fault was already in the training data.
+- **Two sensor faults.** After a loose wire was repaired on 22 June 2025, the gas sensor gave wrong values: about 50 to 100 times too high in the first week, and about 170 to 370 times too high by early August. The light sensor was stuck. Our fault detectors learned the stuck light sensor as normal, because the fault was already in the training data. In the later deployments the gas values were still too high, so we divided them by 350 before training and testing. The false-alarm results depend on this step.
 - **New place, new training.** After we moved the sensor node, the 24-hour forecasts were much worse than a simple forecast. The models need new data after every move.
 - **Values from inside the box.** The cover of the sensor node gets hot in the sun, so its temperature and humidity are not the same as in the open air.
 - **Soil values are only trends.** We did not calibrate the soil moisture and NPK sensors in a laboratory.
